@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q4",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "3fb9d249af343c8d501ad4805025c55572d35f5fe467d912fbb19c0229b95ad1",
+    "input_file": "data/processed/agent_inputs/main/2025Q4_inflation.json",
+    "cache_keys": [
+      "305ce432c1b827eecdd953e4cb754626c66d599ac8101c1063edc07d182aadad"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:39:31Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4035,
+      "completion_tokens": 185
+    },
+    "latency_s": 192.6,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q4",
+    "sub_answers": [
+      "Prices are rising, largely driven by a 4.1% increase in gasoline prices.",
+      "The Federal Reserve is expected to hold its interest rates, with no indication of a cut.",
+      "There are supply shocks, tariffs, and wage pressures that would change prices next quarter."
+    ],
+    "inflation_pressure": 0.5,
+    "direction": "up",
+    "confidence": 0.7,
+    "key_drivers": [
+      "rising prices",
+      "tariffs and wage pressures"
+    ],
+    "evidence_article_ids": [
+      3,
+      6,
+      10
+    ],
+    "rationale": "Price pressures are rising, driven by supply shocks and tariffs. The Federal Reserve is expected to hold its interest rates, and there are ongoing supply shocks and wage pressures that would change prices next quarter."
+  }
+}

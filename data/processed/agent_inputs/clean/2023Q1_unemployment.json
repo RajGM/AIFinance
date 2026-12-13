@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2023Q1",
+  "agent": "unemployment",
+  "query": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+  "window": [
+    "2023-01-01",
+    "2023-03-31"
+  ],
+  "built_at": "2026-12-13T20:35:30Z",
+  "counts": {
+    "total_available": 375,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 37,
+    "dropped_no_us_marker": 4,
+    "n_after_filter": 59,
+    "n_given_to_agent": 8,
+    "date_min": "2023-01-06",
+    "date_max": "2023-03-22"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2023/feb/03/us-jobs-report-january-2023-unemployment-rate",
+      "date": "2023-02-03",
+      "url": "https://www.theguardian.com/business/2023/feb/03/us-jobs-report-january-2023-unemployment-rate",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US adds 517,000 jobs in January in huge gain for labor market",
+      "text": "US adds 517,000 jobs in January in huge gain for labor market - Total is far higher than what economists expected even as Federal Reserve continues to raise interest rates to bring down inflation"
+    },
+    {
+      "n": 2,
+      "id": "business/2023/mar/10/us-jobs-report-february-2023",
+      "date": "2023-03-10",
+      "url": "https://www.theguardian.com/business/2023/mar/10/us-jobs-report-february-2023",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "US hiring boom continued in February with 311,000 added jobs",
+      "text": "US hiring boom continued in February with 311,000 added jobs - Number is lower than January’s 504,000 jobs but comes as Fed signals aggressive interest rate hikes in bid to tame inflation"
+    },
+    {
+      "n": 3,
+      "id": "business/2023/jan/06/us-jobs-report-december-2022-economy",
+      "date": "2023-01-06",
+      "url": "https://www.theguardian.com/business/2023/jan/06/us-jobs-report-december-2022-economy",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "US adds 223,000 jobs in December, ending 2022 on high note",
+      "text": "US adds 223,000 jobs in December, ending 2022 on high note - Continued strength of jobs market comes as Fed struggles to cool hiring and bring down inflation by raising interest rates"
+    },
+    {
+      "n": 4,
+      "id": "business/live/2023/jan/06/uk-house-prices-fall-us-jobs-eurozone-inflation-train-strikes-business-live",
+      "date": "2023-01-06",
+      "url": "https://www.theguardian.com/business/live/2023/jan/06/uk-house-prices-fall-us-jobs-eurozone-inflation-train-strikes-business-live",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "Markets rally as US jobs report beats forecasts; UK house prices drop again – as it happened",
+      "text": "Markets rally as US jobs report beats forecasts; UK house prices drop again – as it happened - 223,000 new jobs created in US last month, more than expected, while slowing wage growth cheers Wall Street"
+    },
+    {
+      "n": 5,
+      "id": "business/live/2023/mar/22/uk-inflation-cost-of-living-crisis-february-house-prices-rent-us-federal-reserve-interest-rates-jerome-powell-business-live",
+      "date": "2023-03-22",
+      "url": "https://www.theguardian.com/business/live/2023/mar/22/uk-inflation-cost-of-living-crisis-february-house-prices-rent-us-federal-reserve-interest-rates-jerome-powell-business-live",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "US Federal Reserve raises interest rate by a quarter point – business live",
+      "text": "US Federal Reserve raises interest rate by a quarter point – business live - US central bankers must decide whether to push on with monetary tightening, or pause rate hikes amid banking turmoil"
+    },
+    {
+      "n": 6,
+      "id": "business/live/2023/feb/03/cost-of-living-crisis-bank-of-england-governor-inflation-tech-us-jobs-business-live",
+      "date": "2023-02-03",
+      "url": "https://www.theguardian.com/business/live/2023/feb/03/cost-of-living-crisis-bank-of-england-governor-inflation-tech-us-jobs-business-live",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "FTSE 100 hits all-time high after US jobs report beats forecasts – as it happened",
+      "text": "FTSE 100 hits all-time high after US jobs report beats forecasts – as it happened - UK’s blue-chip index has hit a new record high of 7906 points, helped by weak pound, and hopes that interest rates may be near their peak"
+    },
+    {
+      "n": 7,
+      "id": "business/2023/mar/16/unemployment-rate-in-australia-falls-back-to-35-despite-interest-rate-rises",
+      "date": "2023-03-16",
+      "url": "https://www.theguardian.com/business/2023/mar/16/unemployment-rate-in-australia-falls-back-to-35-despite-interest-rate-rises",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Unemployment rate in Australia falls back to 3.5% despite interest rate rises",
+      "text": "Unemployment rate in Australia falls back to 3.5% despite interest rate rises - Economy adds almost 64,000 jobs, a figure that will be closely examined by the RBA as it decides whether to pause further interest rate increases"
+    },
+    {
+      "n": 8,
+      "id": "business/2023/mar/14/us-inflation-slows-banking-crisis",
+      "date": "2023-03-14",
+      "url": "https://www.theguardian.com/business/2023/mar/14/us-inflation-slows-banking-crisis",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "US inflation slows to 6% annual rate amid looming banking crisis",
+      "text": "US inflation slows to 6% annual rate amid looming banking crisis - The Fed’s target of bringing inflation to 2% could see dramatic change in tumultuous aftermath of Silicon Valley Bank collapse"
+    }
+  ],
+  "text_block": "[1] (2023-02-03) US adds 517,000 jobs in January in huge gain for labor market - Total is far higher than what economists expected even as Federal Reserve continues to raise interest rates to bring down inflation\n[2] (2023-03-10) US hiring boom continued in February with 311,000 added jobs - Number is lower than January’s 504,000 jobs but comes as Fed signals aggressive interest rate hikes in bid to tame inflation\n[3] (2023-01-06) US adds 223,000 jobs in December, ending 2022 on high note - Continued strength of jobs market comes as Fed struggles to cool hiring and bring down inflation by raising interest rates\n[4] (2023-01-06) Markets rally as US jobs report beats forecasts; UK house prices drop again – as it happened - 223,000 new jobs created in US last month, more than expected, while slowing wage growth cheers Wall Street\n[5] (2023-03-22) US Federal Reserve raises interest rate by a quarter point – business live - US central bankers must decide whether to push on with monetary tightening, or pause rate hikes amid banking turmoil\n[6] (2023-02-03) FTSE 100 hits all-time high after US jobs report beats forecasts – as it happened - UK’s blue-chip index has hit a new record high of 7906 points, helped by weak pound, and hopes that interest rates may be near their peak\n[7] (2023-03-16) Unemployment rate in Australia falls back to 3.5% despite interest rate rises - Economy adds almost 64,000 jobs, a figure that will be closely examined by the RBA as it decides whether to pause further interest rate increases\n[8] (2023-03-14) US inflation slows to 6% annual rate amid looming banking crisis - The Fed’s target of bringing inflation to 2% could see dramatic change in tumultuous aftermath of Silicon Valley Bank collapse"
+}

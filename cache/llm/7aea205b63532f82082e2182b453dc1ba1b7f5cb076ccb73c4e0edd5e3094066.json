@@ -1,0 +1,27 @@
+{
+  "cache_key": "7aea205b63532f82082e2182b453dc1ba1b7f5cb076ccb73c4e0edd5e3094066",
+  "model": "llama2:7b-chat",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an economics knowledge test. Answer from memory only. If you do not know, say 'unknown'. Return ONLY a JSON object: {\"quarter\": \"...\", \"us_cpi_yoy_percent\": a number or \"unknown\", \"comment\": \"one short sentence\"}"
+      },
+      {
+        "role": "user",
+        "content": "What was the US CPI inflation rate year-on-year (percent, quarterly average) in 2023Q3? Answer with a number or 'unknown'."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 120
+  },
+  "raw_output": "{\n\"quarter\": \"2023Q3\",\n\"us_cpi_yoy_percent\": 5.3,\n\"comment\": \"The US CPI inflation rate increased by 5.3% year-over-year in 2023Q3, driven by rising prices for housing, food, and energy.\"\n}",
+  "usage": {
+    "prompt_tokens": 119,
+    "completion_tokens": 79
+  },
+  "finish_reason": "stop",
+  "latency_s": 7.12,
+  "created": "2026-12-13T20:36:19Z"
+}

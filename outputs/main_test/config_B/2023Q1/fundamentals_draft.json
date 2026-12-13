@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q1",
+    "agent": "fundamentals_draft",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2023Q1_fundamentals.json",
+    "cache_keys": [
+      "85a54b8fc16f8388f82df79e1b4f89f0cf9fc79f6409a6e3ab3c8a6df3319fc5"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:23:22Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 775,
+      "completion_tokens": 195
+    },
+    "latency_s": 38.78,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "forecast": "down",
+    "probability_up": 0.2,
+    "weight_on_sentiment": 0.4,
+    "weight_on_data": 0.6,
+    "allocation": "nominal_duration",
+    "rationale": "Although the Inflation Sentiment Agent suggests a decrease in inflation pressure, its confidence is lower than the Unemployment Sentiment Agent's. The Unemployment Sentiment Agent's implied inflation pressure is high, indicating a tight labour market and potential wage growth, which could lead to rising price pressure. However, the data shows a decrease in the inflation rate this quarter (-1.36 pp), and the last three monthly CPI year-on-year readings have been declining. The weight on data is higher due to the official US CPI data, which suggests a decrease in inflation pressure. Therefore, the forecast is down, and the allocation is nominal_duration."
+  }
+}

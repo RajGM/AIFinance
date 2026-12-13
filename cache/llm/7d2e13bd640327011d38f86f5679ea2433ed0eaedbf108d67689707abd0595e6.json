@@ -1,0 +1,27 @@
+{
+  "cache_key": "7d2e13bd640327011d38f86f5679ea2433ed0eaedbf108d67689707abd0595e6",
+  "model": "llama2:7b-chat",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a labour-market analyst at a central bank. Today is the last day of 2023Q2 (2023-06-30). Use ONLY the numbered headlines in the user message.\n\nQuestion: how tight is the US labour market, and does it imply higher (\"up\") or lower (\"down\") US CPI inflation next quarter than in 2023Q2? A tight market raises wages and services inflation; layoffs and rising unemployment ease it.\n\nReply ONLY with a JSON object with exactly these keys:\n{\"quarter\": \"2023Q2\", \"labour_tightness\": number from -1 (loosening) to 1 (tightening), \"implied_inflation_pressure\": number from -1 (easing) to 1 (rising), \"direction\": \"up\" or \"down\", \"confidence\": number from 0 to 1, \"key_drivers\": [\"phrase\", \"phrase\"], \"evidence_article_ids\": [numbers], \"rationale\": \"one sentence\"}\n"
+      },
+      {
+        "role": "user",
+        "content": "US NEWS ARTICLES PUBLISHED IN 2023Q2 (numbered, Guardian relevance order):\n[1] (2023-04-07) US adds 236,000 jobs in March as labor market weakens - March saw fewer jobs added to economy compared with February as effects of Fed’s interest rate increases are felt\n[2] (2023-05-05) US economy beats forecasts with 253,000 new jobs in April, as jobless rate falls to 3.4% – as it happened - Latest US jobs report beats forecasts, although February and March’s data has been revised down\n[3] (2023-06-14) Federal Reserve officials announce pause in US interest-rate hikes - Even with the pause, Fed officials suggest further increases may come depending on how close economy gets to 2% inflation target\n[4] (2023-05-05) US employers added 253,000 jobs in April showing jobs market remains robust - April broke downward trend in growth of labor market, which has been slowing over the last few months\n[5] (2023-05-03) US Federal Reserve votes to increase interest rates to 16-year high - Rise in benchmark interest rate is 10th hike since March 2022, when the Fed started its rapid inflation-fighting campaign\n[6] (2023-06-02) FTSE 100 posts biggest jump since March as US economy adds 339,000 new jobs – as it happened - US economy added more jobs than forecast last month, with March and April’s data revised higher too, but unemployment rate has jumped to 3.7%\n[7] (2023-06-02) US jobs market remains strong despite high interest rates and debt ceiling fight - US adds 339,000 jobs in May, surpassing forecasts, as unemployment rate increases slightly to 3.7%\n[8] (2023-06-08) Eurozone falls into recession; US jobless claims jump; storm clouds over UK housing – business live - Eurozone economy shrank by 0.1% in the final quarter of last year, and the first three months of 2023, putting it into technical recession"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 300
+  },
+  "raw_output": "{\n\"quarter\": \"2023Q2\",\n\"labour_tightness\": -0.5,\n\"implied_inflation_pressure\": 0.5,\n\"direction\": \"up\",\n\"confidence\": 0.8,\n\"key_drivers\": [\"Fed's interest rate hikes\", \"robust jobs market\"],\n\"evidence_article_ids\": [1, 3, 5, 7],\n\"rationale\": \"The US labour market remains tight, with the unemployment rate increasing slightly to 3.7% in May, despite the Federal Reserve's interest rate hikes. This suggests that wages and services inflation may continue to rise, which could lead to higher inflation pressures in the next quarter. However, the pace of job growth has slowed down in recent months, which could be a sign of a cooling off in the labour market. The confidence level is high, indicating that the labour market is expected to continue to tighten in the next quarter.\"\n}",
+  "usage": {
+    "prompt_tokens": 835,
+    "completion_tokens": 230
+  },
+  "finish_reason": "stop",
+  "latency_s": 65.33,
+  "created": "2026-12-13T20:40:32Z"
+}

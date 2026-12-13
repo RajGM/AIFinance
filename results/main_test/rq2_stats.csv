@@ -1,0 +1,8 @@
+x,y,description,n,pearson_r,pearson_p,spearman_rho,spearman_p
+infl_pressure,d_pi_next,news -> next change (forecasting),2,,,,
+infl_pressure,d_pi,news vs change just printed (reaction),2,,,,
+infl_pressure,pi_yoy,news vs inflation LEVEL,2,,,,
+labour_tight,d_pi_next,labour tightness -> next change,2,,,,
+implied_pressure,d_pi_next,unemployment-implied pressure -> next change,2,,,,
+labour_tight,unrate_avg,labour tightness vs unemployment level (should be negative),2,,,,
+labour_tight,d_unrate,labour tightness vs change in unemployment (should be negative),2,,,,

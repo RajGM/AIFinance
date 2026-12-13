@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q4",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "3f0a56e0b04ffce92973aca59a103c47496a11d43554d170e0bcedaeb9736fcb"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:14:46Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 854,
+      "completion_tokens": 178
+    },
+    "latency_s": 23.22,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q4",
+    "forecast": "down",
+    "probability_up": 0.45,
+    "allocation": "nominal_duration",
+    "rationale": "Taking into account the objections, the Inflation Sentiment Agent's revised inflation pressure (-0.2) suggests a slightly weaker signal, while the Unemployment Sentiment Agent's revised implied inflation pressure (-0.8) reinforces the notion of a loosening labour market. The labour-market link to prices is indeed weak and lagged, and the Unemployment Sentiment Agent's low confidence level remains a concern. The revised inflation pressure from the Inflation Sentiment Agent does not outweigh the Unemployment Sentiment Agent's signal, leading to a forecast of lower inflation in the next quarter. The increased probability up reflects a slightly more nuanced view of the inflation pressure, but the overall forecast remains cautious.",
+    "debate_round": true
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q4",
+    "agent": "debate_unemployment",
+    "config": "B",
+    "prompt_file": "prompts/debate_unemployment_v1.txt",
+    "prompt_sha256": "97f29fb88629a81c626edb4670ebdab96eac53ccb324731e68bee63167749df5",
+    "input_file": null,
+    "cache_keys": [
+      "9bd8404795d79a27b469fbedeff7dabf8b3c5e6610fd3ece04f022434fefd46e"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:23:56Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 491,
+      "completion_tokens": 96
+    },
+    "latency_s": 12.64,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q4",
+    "agent": "unemployment_sentiment",
+    "agree": false,
+    "objection": "The draft under-weights the labour market cooling signal, which is a key driver of the earlier signal. The draft's emphasis on official data and steady monthly CPI readings may be overstating the significance of data, while under-emphasizing the labour market cooling trend.",
+    "revised_implied_inflation_pressure": -0.8
+  }
+}

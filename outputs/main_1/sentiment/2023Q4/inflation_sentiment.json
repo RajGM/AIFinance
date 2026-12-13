@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q4",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "3fb9d249af343c8d501ad4805025c55572d35f5fe467d912fbb19c0229b95ad1",
+    "input_file": "data/processed/agent_inputs/main/2023Q4_inflation.json",
+    "cache_keys": [
+      "823b5d99d6d7bb1a1181e6768bd81027c5877581de06cb094f3d52f07e26cf14"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:49:03Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4153,
+      "completion_tokens": 186
+    },
+    "latency_s": 201.15,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q4",
+    "sub_answers": [
+      "Prices are easing, with energy costs dropping in a boost to America’s drivers.",
+      "The Federal Reserve is expected to cut interest rates three times next year as inflation continues to fade.",
+      "There are no supply shocks, tariffs, or wage pressures mentioned in the articles."
+    ],
+    "inflation_pressure": -0.2,
+    "direction": "down",
+    "confidence": 0.8,
+    "key_drivers": [
+      "easing prices",
+      "expected rate cuts"
+    ],
+    "evidence_article_ids": [
+      1,
+      3,
+      10
+    ],
+    "rationale": "The articles suggest that inflation is easing, with energy costs dropping, and the Federal Reserve is expected to cut interest rates next year. This indicates a downward pressure on inflation rates, with prices expected to continue slowing."
+  }
+}

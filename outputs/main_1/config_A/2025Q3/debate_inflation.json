@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q3",
+    "agent": "debate_inflation",
+    "config": "A",
+    "prompt_file": "prompts/debate_inflation_v1.txt",
+    "prompt_sha256": "10bfaba17f10a352c95a8e4d7b28f85e201c38f60014997f382d6343a525e20a",
+    "input_file": null,
+    "cache_keys": [
+      "b098e4038e6cab1033e915754ae3e041e7f2b748e1a83bb70a11c19964c866a4"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:12:27Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 474,
+      "completion_tokens": 95
+    },
+    "latency_s": 22.37,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q3",
+    "agent": "inflation_sentiment",
+    "agree": false,
+    "objection": "The draft under-weights the significance of the Fed's decision to hold rates, which is a key driver of the inflation sentiment signal. The draft also gives more weight to the Unemployment Sentiment Agent's signal, which is not directly related to the Fed's decision.",
+    "revised_inflation_pressure": -0.1
+  }
+}

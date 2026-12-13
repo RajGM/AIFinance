@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2025Q3",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1_short.txt",
+    "prompt_sha256": "0c6bdcbf86d74bef13fb8100e8680021841d626c883707cc96be081caa9eb52e",
+    "input_file": null,
+    "cache_keys": [
+      "71d89592da0483a66d24fcde36d45ce277a46dab3f5143c7ab5f8d27353016ad"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:40:07Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 537,
+      "completion_tokens": 138
+    },
+    "latency_s": 43.2,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q3",
+    "forecast": "up",
+    "probability_up": 0.8,
+    "allocation": "inflation_hedge",
+    "rationale": "The recent cut in interest rates by the Federal Reserve suggests that there is a growing concern about the impact of Trump's tariffs on inflation. While inflation remains low, the combination of tariffs and political pressure on the central bank is likely to keep price pressures in check. With a confidence level of 0.8, the likelihood of inflation rising in the next quarter is relatively low.",
+    "debate_round": false
+  }
+}

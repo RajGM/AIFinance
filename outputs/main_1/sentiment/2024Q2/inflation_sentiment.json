@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q2",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "3fb9d249af343c8d501ad4805025c55572d35f5fe467d912fbb19c0229b95ad1",
+    "input_file": "data/processed/agent_inputs/main/2024Q2_inflation.json",
+    "cache_keys": [
+      "2ae980eeaa0c924e4495b56ddb5a5520ece58318cc805f399b0d53b3c4d0947f"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:01:42Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4014,
+      "completion_tokens": 249
+    },
+    "latency_s": 188.3,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q2",
+    "sub_answers": [
+      "Stubborn US inflation dents hopes for imminent Fed interest rate cut - The consumer-price index, driven by fuel and housing costs, rose 0.4% from February, higher than the 0.3% expected",
+      "The Federal Reserve held interest rates at two-decade high as it waits for inflation to cool - Officials at the US central bank expect to cut rates just once this year, according to projections released on Wednesday after their latest two-day meeting",
+      "There is no explicit mention of supply shocks, tariffs or wage pressures that would change prices next quarter in the provided articles"
+    ],
+    "inflation_pressure": 0.0,
+    "direction": "down",
+    "confidence": 0.8,
+    "key_drivers": [
+      "inflation remains above target",
+      "Fed keeps interest rates high"
+    ],
+    "evidence_article_ids": [
+      1,
+      4
+    ],
+    "rationale": "The Fed keeps interest rates high, and inflation remains above target, indicating a strong downward pressure on inflation. The Fed's expectation of cutting rates just once this year also suggests a decrease in inflationary pressures."
+  }
+}

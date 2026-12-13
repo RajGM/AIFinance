@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q2",
+    "agent": "debate_inflation",
+    "config": "A",
+    "prompt_file": "prompts/debate_inflation_v1.txt",
+    "prompt_sha256": "10bfaba17f10a352c95a8e4d7b28f85e201c38f60014997f382d6343a525e20a",
+    "input_file": null,
+    "cache_keys": [
+      "725aad22d8a65e0869cc0d5abad9023ef1fe1c4d5c57e5e0e61a3ccada16d49a"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:58:09Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 465,
+      "completion_tokens": 105
+    },
+    "latency_s": 23.18,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q2",
+    "agent": "inflation_sentiment",
+    "agree": false,
+    "objection": "The draft over-weights the Unemployment Sentiment Agent's forecast, under-weights the Inflation Sentiment Agent's confidence, and misinterprets the confidence level as a direct comparison to the Unemployment Sentiment Agent's. The Inflation Sentiment Agent's confidence is not a direct measure of its forecast accuracy.",
+    "revised_inflation_pressure": -0.1
+  }
+}

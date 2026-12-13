@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2023Q4",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1_short.txt",
+    "prompt_sha256": "0c6bdcbf86d74bef13fb8100e8680021841d626c883707cc96be081caa9eb52e",
+    "input_file": null,
+    "cache_keys": [
+      "6555d5cc78cbef4f9db76a02b0d7201a64193878720e8c37d44c6a83ad313e2d"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:35:24Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 513,
+      "completion_tokens": 101
+    },
+    "latency_s": 1805.82,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q4",
+    "forecast": "up",
+    "probability_up": 0.8,
+    "allocation": "inflation_hedge",
+    "rationale": "The inflation sentiment agent indicates a decrease in inflation pressure, while the labour market sentiment agent suggests a tightening of the labour market. This suggests that inflation will be higher in the next quarter than in the current quarter.",
+    "debate_round": false
+  }
+}

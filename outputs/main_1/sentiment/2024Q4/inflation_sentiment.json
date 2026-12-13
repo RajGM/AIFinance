@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q4",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "3fb9d249af343c8d501ad4805025c55572d35f5fe467d912fbb19c0229b95ad1",
+    "input_file": "data/processed/agent_inputs/main/2024Q4_inflation.json",
+    "cache_keys": [
+      "575fa4858c01bee0d3555bff4aa0c34202ba26b7cc834d8a81395f15c3c9de3f"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:14:16Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4036,
+      "completion_tokens": 120
+    },
+    "latency_s": 185.43,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q4",
+    "sub_answers": [
+      "rising",
+      "holding",
+      "no significant supply shocks or tariffs mentioned"
+    ],
+    "inflation_pressure": 0.2,
+    "direction": "down",
+    "confidence": 0.8,
+    "key_drivers": [
+      "slowing inflation",
+      "Federal Reserve's stance"
+    ],
+    "evidence_article_ids": [
+      1,
+      5
+    ],
+    "rationale": "Although inflation is still above the Fed's target, the rate of inflation has been falling, and the Fed is holding its stance, indicating a decrease in price pressure."
+  }
+}

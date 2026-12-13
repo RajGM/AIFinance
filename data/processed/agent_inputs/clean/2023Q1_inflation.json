@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2023Q1",
+  "agent": "inflation",
+  "query": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+  "window": [
+    "2023-01-01",
+    "2023-03-31"
+  ],
+  "built_at": "2026-12-13T20:35:25Z",
+  "counts": {
+    "total_available": 1044,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 23,
+    "dropped_no_us_marker": 12,
+    "n_after_filter": 65,
+    "n_given_to_agent": 8,
+    "date_min": "2023-01-12",
+    "date_max": "2023-03-30"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/live/2023/mar/22/uk-inflation-cost-of-living-crisis-february-house-prices-rent-us-federal-reserve-interest-rates-jerome-powell-business-live",
+      "date": "2023-03-22",
+      "url": "https://www.theguardian.com/business/live/2023/mar/22/uk-inflation-cost-of-living-crisis-february-house-prices-rent-us-federal-reserve-interest-rates-jerome-powell-business-live",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US Federal Reserve raises interest rate by a quarter point – business live",
+      "text": "US Federal Reserve raises interest rate by a quarter point – business live - US central bankers must decide whether to push on with monetary tightening, or pause rate hikes amid banking turmoil"
+    },
+    {
+      "n": 2,
+      "id": "business/2023/mar/22/interest-rate-rise-us-federal-reserve-banking-turmoil",
+      "date": "2023-03-22",
+      "url": "https://www.theguardian.com/business/2023/mar/22/interest-rate-rise-us-federal-reserve-banking-turmoil",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "US Federal Reserve raises interest rates a quarter-point amid banking turmoil",
+      "text": "US Federal Reserve raises interest rates a quarter-point amid banking turmoil - Fed announces rise to a range of 4.75% to 5% – its ninth consecutive rate rise and the highest rate since 2007"
+    },
+    {
+      "n": 3,
+      "id": "business/live/2023/feb/15/uk-inflation-energy-prices-cost-of-living-january-ftse-100-business-live",
+      "date": "2023-02-15",
+      "url": "https://www.theguardian.com/business/live/2023/feb/15/uk-inflation-energy-prices-cost-of-living-january-ftse-100-business-live",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "UK inflation falls from 10.5% to 10.1% amid ongoing cost of living crisis – business live",
+      "text": "UK inflation falls from 10.5% to 10.1% amid ongoing cost of living crisis – business live - Live, rolling coverage of business, economics and financial markets as transport and motor fuel prices contribute to decline in inflation"
+    },
+    {
+      "n": 4,
+      "id": "business/2023/jan/12/us-inflation-rate-december-cpi-cost-living",
+      "date": "2023-01-12",
+      "url": "https://www.theguardian.com/business/2023/jan/12/us-inflation-rate-december-cpi-cost-living",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "US prices drop for first time since May 2020 as inflation rate falls to 6.5%",
+      "text": "US prices drop for first time since May 2020 as inflation rate falls to 6.5% - According to latest consumer price index, cost of living dropped 0.1% in December while inflation rate fell from 7.1% in November"
+    },
+    {
+      "n": 5,
+      "id": "business/live/2023/feb/14/uk-strike-days-real-pay-falling-ftse-us-inflation-business-live",
+      "date": "2023-02-14",
+      "url": "https://www.theguardian.com/business/live/2023/feb/14/uk-strike-days-real-pay-falling-ftse-us-inflation-business-live",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "FTSE 100 hit record closing high; US inflation slows slightly to 6.4% – as it happened",
+      "text": "FTSE 100 hit record closing high; US inflation slows slightly to 6.4% – as it happened - Blue-chip share index has hit 7996 points for first time, but drops back as US consumer prices index is higher than expected in January"
+    },
+    {
+      "n": 6,
+      "id": "business/2023/mar/14/us-inflation-slows-banking-crisis",
+      "date": "2023-03-14",
+      "url": "https://www.theguardian.com/business/2023/mar/14/us-inflation-slows-banking-crisis",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "US inflation slows to 6% annual rate amid looming banking crisis",
+      "text": "US inflation slows to 6% annual rate amid looming banking crisis - The Fed’s target of bringing inflation to 2% could see dramatic change in tumultuous aftermath of Silicon Valley Bank collapse"
+    },
+    {
+      "n": 7,
+      "id": "business/live/2023/mar/30/green-shoots-hopes-uk-economy-core-inflation-us-gdp-energy-strategy-business-live",
+      "date": "2023-03-30",
+      "url": "https://www.theguardian.com/business/live/2023/mar/30/green-shoots-hopes-uk-economy-core-inflation-us-gdp-energy-strategy-business-live",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Spanish inflation almost halves and German CPI falls as energy prices cool – as it happened",
+      "text": "Spanish inflation almost halves and German CPI falls as energy prices cool – as it happened - Rolling coverage of the latest economic and financial news"
+    },
+    {
+      "n": 8,
+      "id": "business/2023/feb/01/fed-small-interest-hike-inflation-eases",
+      "date": "2023-02-01",
+      "url": "https://www.theguardian.com/business/2023/feb/01/fed-small-interest-hike-inflation-eases",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Fed announces smallest interest hike in a year as inflation ‘eases somewhat’",
+      "text": "Fed announces smallest interest hike in a year as inflation ‘eases somewhat’ - Quarter-point increase to a range of 4.5% to 4.75% signals a slowdown in Fed’s fight against soaring inflation"
+    }
+  ],
+  "text_block": "[1] (2023-03-22) US Federal Reserve raises interest rate by a quarter point – business live - US central bankers must decide whether to push on with monetary tightening, or pause rate hikes amid banking turmoil\n[2] (2023-03-22) US Federal Reserve raises interest rates a quarter-point amid banking turmoil - Fed announces rise to a range of 4.75% to 5% – its ninth consecutive rate rise and the highest rate since 2007\n[3] (2023-02-15) UK inflation falls from 10.5% to 10.1% amid ongoing cost of living crisis – business live - Live, rolling coverage of business, economics and financial markets as transport and motor fuel prices contribute to decline in inflation\n[4] (2023-01-12) US prices drop for first time since May 2020 as inflation rate falls to 6.5% - According to latest consumer price index, cost of living dropped 0.1% in December while inflation rate fell from 7.1% in November\n[5] (2023-02-14) FTSE 100 hit record closing high; US inflation slows slightly to 6.4% – as it happened - Blue-chip share index has hit 7996 points for first time, but drops back as US consumer prices index is higher than expected in January\n[6] (2023-03-14) US inflation slows to 6% annual rate amid looming banking crisis - The Fed’s target of bringing inflation to 2% could see dramatic change in tumultuous aftermath of Silicon Valley Bank collapse\n[7] (2023-03-30) Spanish inflation almost halves and German CPI falls as energy prices cool – as it happened - Rolling coverage of the latest economic and financial news\n[8] (2023-02-01) Fed announces smallest interest hike in a year as inflation ‘eases somewhat’ - Quarter-point increase to a range of 4.5% to 4.75% signals a slowdown in Fed’s fight against soaring inflation"
+}

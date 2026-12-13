@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2025Q4",
+  "agent": "inflation",
+  "query": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+  "window": [
+    "2025-10-01",
+    "2025-12-31"
+  ],
+  "built_at": "2026-12-13T20:35:29Z",
+  "counts": {
+    "total_available": 698,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 15,
+    "dropped_no_us_marker": 8,
+    "n_after_filter": 77,
+    "n_given_to_agent": 8,
+    "date_min": "2025-10-24",
+    "date_max": "2025-12-31"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2025/nov/21/october-inflation-report-cancelled-fed-rate",
+      "date": "2025-11-21",
+      "url": "https://www.theguardian.com/business/2025/nov/21/october-inflation-report-cancelled-fed-rate",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US data agency cancels October inflation report as Fed considers whether to cut rates",
+      "text": "US data agency cancels October inflation report as Fed considers whether to cut rates - Bureau of Labor Statistics canceled release of October’s consumer price index, citing the government shutdown"
+    },
+    {
+      "n": 2,
+      "id": "business/2025/dec/31/federal-reserve-trump",
+      "date": "2025-12-31",
+      "url": "https://www.theguardian.com/business/2025/dec/31/federal-reserve-trump",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "Fed up: inside Trump’s unprecedented bid to exert control over the US central bank",
+      "text": "Fed up: inside Trump’s unprecedented bid to exert control over the US central bank - The US president and his allies spent 2025 attacking the Federal Reserve amid a rollercoaster year for the US economy"
+    },
+    {
+      "n": 3,
+      "id": "business/2025/oct/24/consumer-price-index-report-inflation-september",
+      "date": "2025-10-24",
+      "url": "https://www.theguardian.com/business/2025/oct/24/consumer-price-index-report-inflation-september",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "US prices rose at a 3% annual rate in September, slightly beating forecasts",
+      "text": "US prices rose at a 3% annual rate in September, slightly beating forecasts - Increase was largely driven by a 4.1% increase in gasoline prices despite Trump’s campaign pledge to ‘end inflation’"
+    },
+    {
+      "n": 4,
+      "id": "us-news/2025/dec/09/fact-check-trump-speech-pennsylvania",
+      "date": "2025-12-10",
+      "url": "https://www.theguardian.com/us-news/2025/dec/09/fact-check-trump-speech-pennsylvania",
+      "section": "us-news",
+      "guardian_rank": 4,
+      "headline": "Fact check: Trump’s racist and false claims on immigration and cost of living",
+      "text": "Fact check: Trump’s racist and false claims on immigration and cost of living - US president’s speech veered into baseless attacks on inflation, migrants and Ilhan Omar as he revived grievances"
+    },
+    {
+      "n": 5,
+      "id": "business/live/2025/oct/24/retail-sales-gold-demand-trump-canada-trade-us-inflation-ftse-stock-markets-business-live-news",
+      "date": "2025-10-24",
+      "url": "https://www.theguardian.com/business/live/2025/oct/24/retail-sales-gold-demand-trump-canada-trade-us-inflation-ftse-stock-markets-business-live-news",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "Wall Street and FTSE 100 hit record highs after US inflation report fuels interest rate cut hopes – as it happened",
+      "text": "Wall Street and FTSE 100 hit record highs after US inflation report fuels interest rate cut hopes – as it happened - US consumer prices rose by less than expected last month, as markets digest breakdown of US-Canada trade talks"
+    },
+    {
+      "n": 6,
+      "id": "business/2025/dec/08/federal-reserve-interest-rates",
+      "date": "2025-12-08",
+      "url": "https://www.theguardian.com/business/2025/dec/08/federal-reserve-interest-rates",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "Divided Fed ponders US interest-rate cut at end of tumultuous year",
+      "text": "Divided Fed ponders US interest-rate cut at end of tumultuous year - Markets expect final rate cut amid pressure from Trump as Jay Powell urges central bank to proceed with caution"
+    },
+    {
+      "n": 7,
+      "id": "business/2025/oct/29/federal-reserve-interest-rates",
+      "date": "2025-10-29",
+      "url": "https://www.theguardian.com/business/2025/oct/29/federal-reserve-interest-rates",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Fed cuts interest rates for second time this year amid economic uncertainty",
+      "text": "Fed cuts interest rates for second time this year amid economic uncertainty - Central bank sets rates at range between 3.75% and 4% amid turbulence from government shutdown and Trump’s tariffs"
+    },
+    {
+      "n": 8,
+      "id": "business/2025/dec/10/fed-interest-rates-us-economy",
+      "date": "2025-12-10",
+      "url": "https://www.theguardian.com/business/2025/dec/10/fed-interest-rates-us-economy",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Fed cuts interest rates by a quarter point amid apparent split over US economy",
+      "text": "Fed cuts interest rates by a quarter point amid apparent split over US economy - Divisive vote to lower rates highlights uncertainty within the Fed as economy absorbs major shakeups, including tariffs"
+    }
+  ],
+  "text_block": "[1] (2025-11-21) US data agency cancels October inflation report as Fed considers whether to cut rates - Bureau of Labor Statistics canceled release of October’s consumer price index, citing the government shutdown\n[2] (2025-12-31) Fed up: inside Trump’s unprecedented bid to exert control over the US central bank - The US president and his allies spent 2025 attacking the Federal Reserve amid a rollercoaster year for the US economy\n[3] (2025-10-24) US prices rose at a 3% annual rate in September, slightly beating forecasts - Increase was largely driven by a 4.1% increase in gasoline prices despite Trump’s campaign pledge to ‘end inflation’\n[4] (2025-12-10) Fact check: Trump’s racist and false claims on immigration and cost of living - US president’s speech veered into baseless attacks on inflation, migrants and Ilhan Omar as he revived grievances\n[5] (2025-10-24) Wall Street and FTSE 100 hit record highs after US inflation report fuels interest rate cut hopes – as it happened - US consumer prices rose by less than expected last month, as markets digest breakdown of US-Canada trade talks\n[6] (2025-12-08) Divided Fed ponders US interest-rate cut at end of tumultuous year - Markets expect final rate cut amid pressure from Trump as Jay Powell urges central bank to proceed with caution\n[7] (2025-10-29) Fed cuts interest rates for second time this year amid economic uncertainty - Central bank sets rates at range between 3.75% and 4% amid turbulence from government shutdown and Trump’s tariffs\n[8] (2025-12-10) Fed cuts interest rates by a quarter point amid apparent split over US economy - Divisive vote to lower rates highlights uncertainty within the Fed as economy absorbs major shakeups, including tariffs"
+}

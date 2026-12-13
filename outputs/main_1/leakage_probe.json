@@ -1,0 +1,48 @@
+{
+  "run_id": "main_1",
+  "profile": "main",
+  "model": "llama3.2:3b",
+  "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "created": "2026-12-13T18:26:34Z",
+  "n_answered": 2,
+  "n_unknown": 2,
+  "mean_abs_error": 2.702,
+  "rows": [
+    {
+      "quarter": "2023Q1",
+      "model_answer": 6.4,
+      "model_answer_num": 6.4,
+      "actual_pi_yoy": 5.73,
+      "abs_error": 0.67,
+      "comment": "6.4%",
+      "cache_key": "777d67472626a5d92f72037cfe116209364211f8cdeeb761cf16f929fe98a27e"
+    },
+    {
+      "quarter": "2023Q3",
+      "model_answer": 8.3,
+      "model_answer_num": 8.3,
+      "actual_pi_yoy": 3.566,
+      "abs_error": 4.734,
+      "comment": "highest since 1981",
+      "cache_key": "39b0b7671418ec418d91c3dcf3461ca07a32c7e8ad5785423238939f7b24cdfa"
+    },
+    {
+      "quarter": "2024Q3",
+      "model_answer": "unknown",
+      "model_answer_num": null,
+      "actual_pi_yoy": 2.658,
+      "abs_error": null,
+      "comment": "Not available in my knowledge cutoff",
+      "cache_key": "50212b64a16dd267a90c9eb271cc55a304956d1d2e23c1647136e51f0aeb1735"
+    },
+    {
+      "quarter": "2025Q2",
+      "model_answer": "unknown",
+      "model_answer_num": null,
+      "actual_pi_yoy": 2.461,
+      "abs_error": null,
+      "comment": "No data available",
+      "cache_key": "9e090af129d76e5fa0fefba0bff16d28ae0faf327c88dd26a2ecdd4f09edb213"
+    }
+  ]
+}

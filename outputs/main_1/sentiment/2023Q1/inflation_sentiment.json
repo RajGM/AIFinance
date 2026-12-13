@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q1",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "3fb9d249af343c8d501ad4805025c55572d35f5fe467d912fbb19c0229b95ad1",
+    "input_file": "data/processed/agent_inputs/main/2023Q1_inflation.json",
+    "cache_keys": [
+      "026e5e0e23018b2db17abfea80ca4ec8db5da2e97c5bb0a37e512cc44d6de3ff"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:29:33Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4100,
+      "completion_tokens": 111
+    },
+    "latency_s": 178.97,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "sub_answers": [
+      "rising",
+      "tightening",
+      "no"
+    ],
+    "inflation_pressure": 0.2,
+    "direction": "down",
+    "confidence": 0.6,
+    "key_drivers": [
+      "easing inflation",
+      "strong labor market"
+    ],
+    "evidence_article_ids": [
+      4,
+      6,
+      8
+    ],
+    "rationale": "Although the Fed is tightening monetary policy, inflation has been easing, and the labor market is strong, suggesting a slowdown in price pressures."
+  }
+}

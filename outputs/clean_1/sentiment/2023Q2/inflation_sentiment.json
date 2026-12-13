@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2023Q2",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1_short.txt",
+    "prompt_sha256": "45b515c5bc1260b348c0f599beb22ec6b8ea9bebb3fc2571feb5bd5efd275ca1",
+    "input_file": "data/processed/agent_inputs/clean/2023Q2_inflation.json",
+    "cache_keys": [
+      "9e176c9a2735f9f9c48d56bf51c255adea707a8dcffa096a444c6cd90b24bca7"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:39:26Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 756,
+      "completion_tokens": 152
+    },
+    "latency_s": 53.86,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q2",
+    "inflation_pressure": 0.5,
+    "direction": "down",
+    "confidence": 0.8,
+    "key_drivers": [
+      "US interest rate hikes",
+      "core inflation"
+    ],
+    "evidence_article_ids": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "rationale": "The recent US inflation data has shown a decrease in year-over-year inflation rate, indicating a slowing of price pressure. The Federal Reserve's pause in interest rate hikes and the decrease in core inflation suggest that inflation may continue to ease in the coming quarter."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2025Q2",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1_short.txt",
+    "prompt_sha256": "0c6bdcbf86d74bef13fb8100e8680021841d626c883707cc96be081caa9eb52e",
+    "input_file": null,
+    "cache_keys": [
+      "169d52d841d6ec9112f04410b3f309716775c1e20625e7c163f5ac33812e1dfd"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:39:24Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 569,
+      "completion_tokens": 173
+    },
+    "latency_s": 42.84,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "forecast": "up",
+    "probability_up": 0.8,
+    "allocation": "inflation_hedge",
+    "rationale": "The Federal Reserve's decision to hold interest rates despite President Trump's demands for lower rates suggests that they are prioritizing inflation control, and the recent inflation data has shown a slowdown. The inflation sentiment agent's confidence in the upward trend is high, and the key drivers of inflation pressure, such as tariffs and trade strategy, are also pointing to an increase in inflation. Therefore, we expect the US year-on-year CPI inflation rate to be higher next quarter than in 2025Q2.",
+    "debate_round": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2024Q4",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1_short.txt",
+    "prompt_sha256": "0c6bdcbf86d74bef13fb8100e8680021841d626c883707cc96be081caa9eb52e",
+    "input_file": null,
+    "cache_keys": [
+      "076f8fc56b9ecdd8abbb3f9579e3d050eb122b77c8cbdc715abcdca6c7abd386"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:38:04Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 536,
+      "completion_tokens": 154
+    },
+    "latency_s": 36.65,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q4",
+    "forecast": "up",
+    "probability_up": 0.8,
+    "allocation": "inflation_hedge",
+    "rationale": "Based on the news sentiment agents' signals, there is a high probability that the US year-on-year CPI inflation rate will be higher next quarter than in 2024Q4. The unemployment sentiment agent suggests that the labour market is tightening, which could lead to higher wages and services inflation, and the inflation sentiment agent indicates that inflation pressure is expected to be lower. Therefore, I allocate to the inflation hedge strategy.",
+    "debate_round": false
+  }
+}

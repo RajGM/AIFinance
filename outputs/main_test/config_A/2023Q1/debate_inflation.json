@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q1",
+    "agent": "debate_inflation",
+    "config": "A",
+    "prompt_file": "prompts/debate_inflation_v1.txt",
+    "prompt_sha256": "10bfaba17f10a352c95a8e4d7b28f85e201c38f60014997f382d6343a525e20a",
+    "input_file": null,
+    "cache_keys": [
+      "9df0c7faacec1819de4fe9e67feffbc4d9b5ae8ccb9d28a1bb2279d732b44f1d"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:20:12Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 437,
+      "completion_tokens": 55
+    },
+    "latency_s": 19.06,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "agent": "inflation_sentiment",
+    "agree": true,
+    "objection": "The draft under-weights the Inflation Sentiment Agent's confidence",
+    "revised_inflation_pressure": 0.1
+  }
+}

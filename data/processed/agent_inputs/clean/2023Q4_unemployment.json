@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2023Q4",
+  "agent": "unemployment",
+  "query": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+  "window": [
+    "2023-10-01",
+    "2023-12-31"
+  ],
+  "built_at": "2026-12-13T20:35:31Z",
+  "counts": {
+    "total_available": 389,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 30,
+    "dropped_no_us_marker": 6,
+    "n_after_filter": 64,
+    "n_given_to_agent": 8,
+    "date_min": "2023-10-06",
+    "date_max": "2023-12-14"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2023/dec/08/us-jobs-report-november-unemployment-rate",
+      "date": "2023-12-08",
+      "url": "https://www.theguardian.com/business/2023/dec/08/us-jobs-report-november-unemployment-rate",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US economy adds 199,000 jobs as unemployment rate falls slightly",
+      "text": "US economy adds 199,000 jobs as unemployment rate falls slightly - Jobless rate down to 3.7% as world’s largest economy grapples with interest rates and American policymakers plot next moves"
+    },
+    {
+      "n": 2,
+      "id": "business/live/2023/oct/06/uk-house-prices-fall-halifax-stock-markets-us-jobs-report-business-live",
+      "date": "2023-10-06",
+      "url": "https://www.theguardian.com/business/live/2023/oct/06/uk-house-prices-fall-halifax-stock-markets-us-jobs-report-business-live",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "Bond yields rise after US jobs report smashes forecasts – as it happened",
+      "text": "Bond yields rise after US jobs report smashes forecasts – as it happened - Rolling coverage of the latest economic and financial news, as US non-farm payroll shows surge in hiring last month"
+    },
+    {
+      "n": 3,
+      "id": "business/live/2023/nov/03/global-stocks-headed-strongest-week-year-investors-bet-end-of-rate-hikes-non-farm-payrolls-us-jobs",
+      "date": "2023-11-03",
+      "url": "https://www.theguardian.com/business/live/2023/nov/03/global-stocks-headed-strongest-week-year-investors-bet-end-of-rate-hikes-non-farm-payrolls-us-jobs",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "US jobs report weaker than expected; UK economy ‘flirting with recession’, economists say –as it happened",
+      "text": "US jobs report weaker than expected; UK economy ‘flirting with recession’, economists say –as it happened - US economy adds 150,000 jobs in October and previous months are revised lower, boosting investor expectations that the Fed won’t hike interest rates again"
+    },
+    {
+      "n": 4,
+      "id": "business/2023/dec/14/australia-unemployment-rate-rise-november-why-details-news",
+      "date": "2023-12-14",
+      "url": "https://www.theguardian.com/business/2023/dec/14/australia-unemployment-rate-rise-november-why-details-news",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "Australia’s unemployment rate ticked higher in November at 3.9% but hiring numbers also up",
+      "text": "Australia’s unemployment rate ticked higher in November at 3.9% but hiring numbers also up - Joblessness rate rose despite 61,500 new jobs because the number of people seeking work also grew strongly"
+    },
+    {
+      "n": 5,
+      "id": "business/2023/nov/03/us-added-150000-jobs-october-growth-slows",
+      "date": "2023-11-03",
+      "url": "https://www.theguardian.com/business/2023/nov/03/us-added-150000-jobs-october-growth-slows",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "US added 150,000 jobs in October as pace of growth slows sharply",
+      "text": "US added 150,000 jobs in October as pace of growth slows sharply - Market cools as number of jobs added comes in lower than the 180,000 that economists had been expecting"
+    },
+    {
+      "n": 6,
+      "id": "business/2023/oct/06/jobs-report-september-economy-employment",
+      "date": "2023-10-06",
+      "url": "https://www.theguardian.com/business/2023/oct/06/jobs-report-september-economy-employment",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "US economy added 336,000 jobs in September surpassing expectations",
+      "text": "US economy added 336,000 jobs in September surpassing expectations - Data comes as central bank seeks to guide the US economy to ‘soft landing’ to avoid a recession"
+    },
+    {
+      "n": 7,
+      "id": "business/2023/nov/16/australian-economy-adds-twice-as-many-jobs-as-expected-as-unemployment-rate-rises-to-37",
+      "date": "2023-11-16",
+      "url": "https://www.theguardian.com/business/2023/nov/16/australian-economy-adds-twice-as-many-jobs-as-expected-as-unemployment-rate-rises-to-37",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Australian economy adds twice as many jobs as expected as unemployment rate rises to 3.7%",
+      "text": "Australian economy adds twice as many jobs as expected as unemployment rate rises to 3.7% - Employers added a net 54,900 jobs in October as economy’s resilience contributed to tight labour market"
+    },
+    {
+      "n": 8,
+      "id": "business/2023/nov/01/fed-us-interest-rates-inflation",
+      "date": "2023-11-01",
+      "url": "https://www.theguardian.com/business/2023/nov/01/fed-us-interest-rates-inflation",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Fed leaves US rates unchanged but ‘long way to go’ in inflation battle",
+      "text": "Fed leaves US rates unchanged but ‘long way to go’ in inflation battle - Central bank maintains benchmark federal funds rate but chair Jerome Powell leaves door open to further increases"
+    }
+  ],
+  "text_block": "[1] (2023-12-08) US economy adds 199,000 jobs as unemployment rate falls slightly - Jobless rate down to 3.7% as world’s largest economy grapples with interest rates and American policymakers plot next moves\n[2] (2023-10-06) Bond yields rise after US jobs report smashes forecasts – as it happened - Rolling coverage of the latest economic and financial news, as US non-farm payroll shows surge in hiring last month\n[3] (2023-11-03) US jobs report weaker than expected; UK economy ‘flirting with recession’, economists say –as it happened - US economy adds 150,000 jobs in October and previous months are revised lower, boosting investor expectations that the Fed won’t hike interest rates again\n[4] (2023-12-14) Australia’s unemployment rate ticked higher in November at 3.9% but hiring numbers also up - Joblessness rate rose despite 61,500 new jobs because the number of people seeking work also grew strongly\n[5] (2023-11-03) US added 150,000 jobs in October as pace of growth slows sharply - Market cools as number of jobs added comes in lower than the 180,000 that economists had been expecting\n[6] (2023-10-06) US economy added 336,000 jobs in September surpassing expectations - Data comes as central bank seeks to guide the US economy to ‘soft landing’ to avoid a recession\n[7] (2023-11-16) Australian economy adds twice as many jobs as expected as unemployment rate rises to 3.7% - Employers added a net 54,900 jobs in October as economy’s resilience contributed to tight labour market\n[8] (2023-11-01) Fed leaves US rates unchanged but ‘long way to go’ in inflation battle - Central bank maintains benchmark federal funds rate but chair Jerome Powell leaves door open to further increases"
+}

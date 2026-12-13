@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q2",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "9ecae81582a0b627046ae9b7fb8dc0d567d912ad07dafc4c6f33a8f88bdb02a8"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:22:43Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1000,
+      "completion_tokens": 195
+    },
+    "latency_s": 27.29,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "forecast": "down",
+    "probability_up": 0.45,
+    "allocation": "nominal_duration",
+    "rationale": "Taking into account the objections from both sentiment agents, I have revised my forecast. The Inflation Sentiment Agent's revised inflation pressure (-0.2) suggests a more nuanced view of the inflationary pressures, acknowledging the persistence of tariffs and supply chain disruptions. The Unemployment Sentiment Agent's revised implied inflation pressure (-0.2) reinforces the potential slowdown in inflation. Given the weaker labour-market link to prices and the lagged nature of this link, I trust the Unemployment Sentiment Agent's view more. The revised inflation pressure (-0.2) from the Inflation Sentiment Agent suggests a more balanced view, but the overall trend remains towards lower inflation. The allocation to nominal_duration remains unchanged, as the forecast still points towards lower inflation in the coming months.",
+    "debate_round": true
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2025Q3",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1_short.txt",
+    "prompt_sha256": "45b515c5bc1260b348c0f599beb22ec6b8ea9bebb3fc2571feb5bd5efd275ca1",
+    "input_file": "data/processed/agent_inputs/clean/2025Q3_inflation.json",
+    "cache_keys": [
+      "6caa5838018a2ece032c63fc1669a0e47867c9b555c93dfa1404a3c6870f0756"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:56:52Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 755,
+      "completion_tokens": 175
+    },
+    "latency_s": 56.29,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q3",
+    "inflation_pressure": 0.5,
+    "direction": "down",
+    "confidence": 0.8,
+    "key_drivers": [
+      "political_pressure",
+      "trade_tensions"
+    ],
+    "evidence_article_ids": [
+      3,
+      6,
+      7
+    ],
+    "rationale": "The recent cut in interest rates by the Federal Reserve suggests that there is a growing concern about the impact of Trump's tariffs on inflation. While inflation remains low, the combination of tariffs and political pressure on the central bank is likely to keep price pressures in check. With a confidence level of 0.8, the likelihood of inflation rising in the next quarter is relatively low."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q2",
+    "agent": "debate_unemployment",
+    "config": "B",
+    "prompt_file": "prompts/debate_unemployment_v1.txt",
+    "prompt_sha256": "97f29fb88629a81c626edb4670ebdab96eac53ccb324731e68bee63167749df5",
+    "input_file": null,
+    "cache_keys": [
+      "eefa771f7666a334ecffcf44791d32b2111282037370349d132a395089922041"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:21:00Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 521,
+      "completion_tokens": 91
+    },
+    "latency_s": 11.91,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q2",
+    "agent": "unemployment_sentiment",
+    "agree": false,
+    "objection": "The draft over-weights the sentiment agents' views, under-estimating the data-driven approach's influence. The data-driven approach indicates a slight decrease in inflation, which is not strong enough to be overridden by the sentiment agents' consensus.",
+    "revised_implied_inflation_pressure": -0.2
+  }
+}

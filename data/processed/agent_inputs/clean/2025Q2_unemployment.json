@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2025Q2",
+  "agent": "unemployment",
+  "query": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+  "window": [
+    "2025-04-01",
+    "2025-06-30"
+  ],
+  "built_at": "2026-12-13T20:35:34Z",
+  "counts": {
+    "total_available": 582,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 13,
+    "dropped_no_us_marker": 4,
+    "n_after_filter": 83,
+    "n_given_to_agent": 8,
+    "date_min": "2025-04-15",
+    "date_max": "2025-06-18"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/live/2025/jun/06/uk-house-prices-drop-in-may-markets-us-jobs-report-musk-tesla-business-live-news",
+      "date": "2025-06-06",
+      "url": "https://www.theguardian.com/business/live/2025/jun/06/uk-house-prices-drop-in-may-markets-us-jobs-report-musk-tesla-business-live-news",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "Donald Trump calls for big cut to US interest rates after jobs report shows hiring slowdown – as it happened",
+      "text": "Donald Trump calls for big cut to US interest rates after jobs report shows hiring slowdown – as it happened - US economy added slightly more jobs than expected in May, but March and April’s data was revised lower"
+    },
+    {
+      "n": 2,
+      "id": "business/2025/jun/06/may-jobs-market-report",
+      "date": "2025-06-06",
+      "url": "https://www.theguardian.com/business/2025/jun/06/may-jobs-market-report",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "US jobs market slows down as businesses cope with Trump trade war uncertainty",
+      "text": "US jobs market slows down as businesses cope with Trump trade war uncertainty - May’s jobs report was dragged down by loss of 22,000 federal workers’ jobs as Doge cut positions"
+    },
+    {
+      "n": 3,
+      "id": "business/2025/jun/18/federal-reserve-interest-rate-announcement",
+      "date": "2025-06-18",
+      "url": "https://www.theguardian.com/business/2025/jun/18/federal-reserve-interest-rate-announcement",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "Federal Reserve holds interest rates, defying Trump’s demand to lower them",
+      "text": "Federal Reserve holds interest rates, defying Trump’s demand to lower them - Hours before the decision, the president called the Fed’s chair, Jerome Powell, ‘stupid’ for anticipated rate hold"
+    },
+    {
+      "n": 4,
+      "id": "business/2025/may/02/stock-markets-rally-us-hiring-figures-ftse-100-record-streak",
+      "date": "2025-05-02",
+      "url": "https://www.theguardian.com/business/2025/may/02/stock-markets-rally-us-hiring-figures-ftse-100-record-streak",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "Wall Street and European markets finish week on a high after US jobs report",
+      "text": "Wall Street and European markets finish week on a high after US jobs report - FTSE 100 records its longest winning streak as Washington releases better-than-expected hiring figures"
+    },
+    {
+      "n": 5,
+      "id": "business/live/2025/jun/10/us-china-trade-talks-resume-uk-jobs-market-weakening-payrolls-tumble-growth-economy-business-live-news",
+      "date": "2025-06-10",
+      "url": "https://www.theguardian.com/business/live/2025/jun/10/us-china-trade-talks-resume-uk-jobs-market-weakening-payrolls-tumble-growth-economy-business-live-news",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "FTSE 100 falls short of record closing high; US-China trade talks ‘going well’ as meeting resumes – as it happened",
+      "text": "FTSE 100 falls short of record closing high; US-China trade talks ‘going well’ as meeting resumes – as it happened - Rolling coverage of the latest economic and financial news, including latest UK labour market report"
+    },
+    {
+      "n": 6,
+      "id": "business/2025/may/12/staff-layoffs-in-uk-gain-pace-amid-trump-tariff-turmoil-and-labour-cost-increases",
+      "date": "2025-05-11",
+      "url": "https://www.theguardian.com/business/2025/may/12/staff-layoffs-in-uk-gain-pace-amid-trump-tariff-turmoil-and-labour-cost-increases",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Staff layoffs in UK gain pace amid Trump tariff turmoil and labour cost increases",
+      "text": "Staff layoffs in UK gain pace amid Trump tariff turmoil and labour cost increases - Surveys show employer confidence at record low, prompting job cuts and hiring freeze"
+    },
+    {
+      "n": 7,
+      "id": "business/2025/apr/15/number-of-payrolled-workers-in-uk-falls-by-78000-as-pay-growth-stays-high",
+      "date": "2025-04-15",
+      "url": "https://www.theguardian.com/business/2025/apr/15/number-of-payrolled-workers-in-uk-falls-by-78000-as-pay-growth-stays-high",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Number of payrolled workers in UK fell by 78,000 ahead of budget tax rise",
+      "text": "Number of payrolled workers in UK fell by 78,000 ahead of budget tax rise - Wages rise 5.9% in three months to February, while unemployment unchanged at 4.4%"
+    },
+    {
+      "n": 8,
+      "id": "business/2025/may/02/us-april-jobs-report",
+      "date": "2025-05-02",
+      "url": "https://www.theguardian.com/business/2025/may/02/us-april-jobs-report",
+      "section": "business",
+      "guardian_rank": 9,
+      "headline": "US jobs market better than expected even as hiring slowed in April",
+      "text": "US jobs market better than expected even as hiring slowed in April - Workforce saw an additional 177,000 jobs added even as Trump has pressed ahead with sweeping tariffs on imports"
+    }
+  ],
+  "text_block": "[1] (2025-06-06) Donald Trump calls for big cut to US interest rates after jobs report shows hiring slowdown – as it happened - US economy added slightly more jobs than expected in May, but March and April’s data was revised lower\n[2] (2025-06-06) US jobs market slows down as businesses cope with Trump trade war uncertainty - May’s jobs report was dragged down by loss of 22,000 federal workers’ jobs as Doge cut positions\n[3] (2025-06-18) Federal Reserve holds interest rates, defying Trump’s demand to lower them - Hours before the decision, the president called the Fed’s chair, Jerome Powell, ‘stupid’ for anticipated rate hold\n[4] (2025-05-02) Wall Street and European markets finish week on a high after US jobs report - FTSE 100 records its longest winning streak as Washington releases better-than-expected hiring figures\n[5] (2025-06-10) FTSE 100 falls short of record closing high; US-China trade talks ‘going well’ as meeting resumes – as it happened - Rolling coverage of the latest economic and financial news, including latest UK labour market report\n[6] (2025-05-11) Staff layoffs in UK gain pace amid Trump tariff turmoil and labour cost increases - Surveys show employer confidence at record low, prompting job cuts and hiring freeze\n[7] (2025-04-15) Number of payrolled workers in UK fell by 78,000 ahead of budget tax rise - Wages rise 5.9% in three months to February, while unemployment unchanged at 4.4%\n[8] (2025-05-02) US jobs market better than expected even as hiring slowed in April - Workforce saw an additional 177,000 jobs added even as Trump has pressed ahead with sweeping tariffs on imports"
+}

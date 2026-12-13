@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q4",
+    "agent": "unemployment_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/unemployment_v1.txt",
+    "prompt_sha256": "5cfa9ea31e7cda2b3f92cf7a5177c3719e7d15c26a0cc5ded5ec7c613649b83e",
+    "input_file": "data/processed/agent_inputs/main/2024Q4_unemployment.json",
+    "cache_keys": [
+      "24ef16cc6d71231dfda7baa2e98c9714e2f6b2e97f4f2dd89252582bdd74b4c0"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:17:47Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4136,
+      "completion_tokens": 191
+    },
+    "latency_s": 210.05,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q4",
+    "sub_answers": [
+      "rising",
+      "strong",
+      "cooling"
+    ],
+    "labour_tightness": -1.0,
+    "implied_inflation_pressure": -1.0,
+    "direction": "down",
+    "confidence": 0.2,
+    "key_drivers": [
+      "labour market",
+      "interest rate cut"
+    ],
+    "evidence_article_ids": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rationale": "A tightening labour market, with rising jobless claims and layoffs, suggests a loosening labour market. Strong hiring and payroll growth, with vacancies and quits mentioned, indicates a tight labour market. Wage growth is cooling, implying a loosening labour market. The Fed is expected to cut interest rates, which would reduce wage and price pressure."
+  }
+}

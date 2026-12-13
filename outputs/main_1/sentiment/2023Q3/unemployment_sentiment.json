@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q3",
+    "agent": "unemployment_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/unemployment_v1.txt",
+    "prompt_sha256": "5cfa9ea31e7cda2b3f92cf7a5177c3719e7d15c26a0cc5ded5ec7c613649b83e",
+    "input_file": "data/processed/agent_inputs/main/2023Q3_unemployment.json",
+    "cache_keys": [
+      "07e72d745306985f607fddb4a360a16f493bca2cc579daa3ef807581ce710945"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:45:41Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4071,
+      "completion_tokens": 170
+    },
+    "latency_s": 191.38,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q3",
+    "sub_answers": [
+      "rising",
+      "weak",
+      "cooling"
+    ],
+    "labour_tightness": -1.0,
+    "implied_inflation_pressure": -1.0,
+    "direction": "down",
+    "confidence": 0.2,
+    "key_drivers": [
+      "labour market cooling",
+      "interest rate hikes"
+    ],
+    "evidence_article_ids": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      9
+    ],
+    "rationale": "The labour market is cooling, with July's gains being just 2,000 more than the jobs added in June. Hiring growth is weak, and wage growth is cooling. The labour market is not tightening, but rather loosening, with rising unemployment and hiring freezes. This suggests that wage and price pressure will ease next quarter."
+  }
+}

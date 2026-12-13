@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q3",
+    "agent": "fundamentals_draft",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2024Q3_fundamentals.json",
+    "cache_keys": [
+      "9151c5b2e7f4ea043d4c140e5e1f8b93482bf78d8b35aa0899524ba4376cdbac"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:28:05Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 790,
+      "completion_tokens": 179
+    },
+    "latency_s": 40.85,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q3",
+    "forecast": "down",
+    "probability_up": 0.23,
+    "weight_on_sentiment": 0.77,
+    "weight_on_data": 0.23,
+    "allocation": "nominal_duration",
+    "rationale": "The sentiment agents are in agreement that inflation pressure is easing, with the Inflation Sentiment Agent citing falling prices and Powell's accommodative stance. However, the data suggests a cooling inflation rate, with a -0.53 pp decrease from the previous quarter. The recent monthly CPI readings also indicate a decline in inflationary pressures. The labour market data, while showing a slight tightening, does not seem to be driving inflation expectations. Therefore, I am leaning towards a forecast of lower inflation in the next quarter, with a moderate weight on the data and a relatively low probability of an upside surprise."
+  }
+}

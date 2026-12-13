@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q2",
+    "agent": "debate_inflation",
+    "config": "B",
+    "prompt_file": "prompts/debate_inflation_v1.txt",
+    "prompt_sha256": "10bfaba17f10a352c95a8e4d7b28f85e201c38f60014997f382d6343a525e20a",
+    "input_file": null,
+    "cache_keys": [
+      "a2599db66dfe428d164fac43ba17333478c4ed63fa7e05e269668b49b8044f3e"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:20:48Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 480,
+      "completion_tokens": 98
+    },
+    "latency_s": 12.67,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q2",
+    "agent": "inflation_sentiment",
+    "agree": true,
+    "objection": "The draft over-weights the sentiment agents' consensus, under-estimating the data-driven approach's influence. The weight_on_sentiment is 0.77, while weight_on_data is 0.23, indicating the data-driven approach has a relatively minor role in the forecast.",
+    "revised_inflation_pressure": 0.1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q2",
+    "agent": "debate_unemployment",
+    "config": "B",
+    "prompt_file": "prompts/debate_unemployment_v1.txt",
+    "prompt_sha256": "97f29fb88629a81c626edb4670ebdab96eac53ccb324731e68bee63167749df5",
+    "input_file": null,
+    "cache_keys": [
+      "3dc429c6fd76c2ebfc0504834f0a5e3b17658b77076b4f7697ceb5fdc70080a7"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:25:12Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 530,
+      "completion_tokens": 70
+    },
+    "latency_s": 10.1,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "agent": "unemployment_sentiment",
+    "agree": true,
+    "objection": "The draft under-weights the labour market tightening signal, giving more weight to the data (57%) than the sentiment (43%)",
+    "revised_implied_inflation_pressure": 0.2
+  }
+}

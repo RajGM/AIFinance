@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q3",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "0992129cfb96aae9da1be9b2e1138f1479d8c727438fc1d522cad01974a1c839"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:00:34Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 914,
+      "completion_tokens": 148
+    },
+    "latency_s": 24.08,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q3",
+    "forecast": "down",
+    "probability_up": 0.45,
+    "allocation": "nominal_duration",
+    "rationale": "Considering the objections, I adjust the forecast to reflect a stronger link to price pressure. The Inflation Sentiment Agent's revised inflation pressure (-0.1) is still more positive than the Unemployment Sentiment Agent's revised implied inflation pressure (-0.8), but the Unemployment Sentiment Agent's confidence level is higher (0.2 vs 0.6). Given the labour market cooling and weak hiring growth, I trust the Unemployment Sentiment Agent's forecast of a decrease in price pressure, and thus allocate to nominal_duration.",
+    "debate_round": true
+  }
+}

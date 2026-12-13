@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2023Q2",
+    "agent": "unemployment_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/unemployment_v1_short.txt",
+    "prompt_sha256": "4b6c3587e704b0ed31a0eb0914aadfc8aed28f5ca67c78351e884cc6ae17271c",
+    "input_file": "data/processed/agent_inputs/clean/2023Q2_unemployment.json",
+    "cache_keys": [
+      "7d2e13bd640327011d38f86f5679ea2433ed0eaedbf108d67689707abd0595e6"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:40:32Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 835,
+      "completion_tokens": 230
+    },
+    "latency_s": 65.33,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q2",
+    "labour_tightness": -0.5,
+    "implied_inflation_pressure": 0.5,
+    "direction": "up",
+    "confidence": 0.8,
+    "key_drivers": [
+      "Fed's interest rate hikes",
+      "robust jobs market"
+    ],
+    "evidence_article_ids": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "rationale": "The US labour market remains tight, with the unemployment rate increasing slightly to 3.7% in May, despite the Federal Reserve's interest rate hikes. This suggests that wages and services inflation may continue to rise, which could lead to higher inflation pressures in the next quarter. However, the pace of job growth has slowed down in recent months, which could be a sign of a cooling off in the labour market. The confidence level is high, indicating that the labour market is expected to continue to tighten in the next quarter."
+  }
+}

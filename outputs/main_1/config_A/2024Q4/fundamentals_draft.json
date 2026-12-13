@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q4",
+    "agent": "fundamentals_draft",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "e090ff77896bfe4d6749056c47ce0cd8ffc84d3d2f82341c829d9aa827445b53"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:07:39Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 581,
+      "completion_tokens": 158
+    },
+    "latency_s": 28.46,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q4",
+    "forecast": "down",
+    "probability_up": 0.3,
+    "allocation": "nominal_duration",
+    "rationale": "Although the Inflation Sentiment Agent suggests a decrease in price pressure due to falling inflation and the Fed's stance, the Unemployment Sentiment Agent indicates a loosening labour market with rising jobless claims and layoffs, which would reduce wage and price pressure. The Unemployment Sentiment Agent's confidence is lower, but its key drivers suggest a stronger link to inflation than the Inflation Sentiment Agent's. I trust the Unemployment Sentiment Agent's forecast, as it highlights a potential labour-market-driven decrease in inflation pressure, which could outweigh the Fed's stance."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2025Q1",
+  "agent": "inflation",
+  "query": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+  "window": [
+    "2025-01-01",
+    "2025-03-31"
+  ],
+  "built_at": "2026-12-13T20:35:28Z",
+  "counts": {
+    "total_available": 932,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 28,
+    "dropped_no_us_marker": 7,
+    "n_after_filter": 65,
+    "n_given_to_agent": 8,
+    "date_min": "2025-01-08",
+    "date_max": "2025-03-19"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2025/mar/19/federal-reserve-forecast-trump-tariffs",
+      "date": "2025-03-19",
+      "url": "https://www.theguardian.com/business/2025/mar/19/federal-reserve-forecast-trump-tariffs",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "Federal Reserve cuts US economic growth outlook amid Trump tariffs",
+      "text": "Federal Reserve cuts US economic growth outlook amid Trump tariffs - Officials raise inflation forecast to 2.7% this year, as Fed chair Jerome Powell says uncertainty is ‘remarkably high’"
+    },
+    {
+      "n": 2,
+      "id": "business/live/2025/feb/12/ofwat-thames-water-clean-up-delays-us-inflation-rachel-reeves-bank-bosses-business-live",
+      "date": "2025-02-12",
+      "url": "https://www.theguardian.com/business/live/2025/feb/12/ofwat-thames-water-clean-up-delays-us-inflation-rachel-reeves-bank-bosses-business-live",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "US inflation unexpectedly rises to 3% in January – as it happened",
+      "text": "US inflation unexpectedly rises to 3% in January – as it happened - Surprise rise in inflation on the back of higher food prices makes Federal Reserve interest rate cuts less likely, in a blow to Donald Trump"
+    },
+    {
+      "n": 3,
+      "id": "business/2025/jan/15/us-inflation-rate-december-2024",
+      "date": "2025-01-15",
+      "url": "https://www.theguardian.com/business/2025/jan/15/us-inflation-rate-december-2024",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "US inflation ticks up in December and remains above Fed’s 2% target rate",
+      "text": "US inflation ticks up in December and remains above Fed’s 2% target rate - Consumer price index rose at annual rate of 2.9% and while Trump promised to cut prices he now says it will be hard"
+    },
+    {
+      "n": 4,
+      "id": "business/2025/mar/07/us-economy-potential-slowdown-jerome-powell",
+      "date": "2025-03-07",
+      "url": "https://www.theguardian.com/business/2025/mar/07/us-economy-potential-slowdown-jerome-powell",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "US economy facing potential slowdown amid ‘heightened uncertainty’, says Fed chair",
+      "text": "US economy facing potential slowdown amid ‘heightened uncertainty’, says Fed chair - Federal Reserve head Jerome Powell said it was in no rush to cut interest rate as government overhauls key policies"
+    },
+    {
+      "n": 5,
+      "id": "business/2025/feb/12/trump-january-inflation",
+      "date": "2025-02-12",
+      "url": "https://www.theguardian.com/business/2025/feb/12/trump-january-inflation",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "Inflation picks up speed after Trump promised to ‘rapidly’ bring down prices",
+      "text": "Inflation picks up speed after Trump promised to ‘rapidly’ bring down prices - Consumer price index rose by 3% in January as president has yet to fulfill pledge of tackling high cost of living"
+    },
+    {
+      "n": 6,
+      "id": "business/2025/jan/08/federal-reserve-inflation-trump",
+      "date": "2025-01-08",
+      "url": "https://www.theguardian.com/business/2025/jan/08/federal-reserve-inflation-trump",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "Fed fears Trump policies could hinder effort to cut US inflation, minutes show",
+      "text": "Fed fears Trump policies could hinder effort to cut US inflation, minutes show - Officials concerned by possible impact of ‘potential changes in trade and immigration policy’ from incoming president"
+    },
+    {
+      "n": 7,
+      "id": "business/2025/mar/12/februrary-inflation-rate",
+      "date": "2025-03-12",
+      "url": "https://www.theguardian.com/business/2025/mar/12/februrary-inflation-rate",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "US annual inflation rate in February remains relatively stable at 2.8%",
+      "text": "US annual inflation rate in February remains relatively stable at 2.8% - While inflation has declined sharply from its peak in 2022, price increases have remained above Fed’s target rate of 2%"
+    },
+    {
+      "n": 8,
+      "id": "business/2025/mar/16/fear-of-a-tariff-trumpcession-puts-pressure-on-bank-and-fed-over-interest-rates",
+      "date": "2025-03-16",
+      "url": "https://www.theguardian.com/business/2025/mar/16/fear-of-a-tariff-trumpcession-puts-pressure-on-bank-and-fed-over-interest-rates",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Fear of a tariff ‘Trumpcession’ puts pressure on Bank and Fed over interest rates",
+      "text": "Fear of a tariff ‘Trumpcession’ puts pressure on Bank and Fed over interest rates - A trade war could push up inflation when both the UK and US economies really need cheaper borrowing. So what’s a central bank to do?"
+    }
+  ],
+  "text_block": "[1] (2025-03-19) Federal Reserve cuts US economic growth outlook amid Trump tariffs - Officials raise inflation forecast to 2.7% this year, as Fed chair Jerome Powell says uncertainty is ‘remarkably high’\n[2] (2025-02-12) US inflation unexpectedly rises to 3% in January – as it happened - Surprise rise in inflation on the back of higher food prices makes Federal Reserve interest rate cuts less likely, in a blow to Donald Trump\n[3] (2025-01-15) US inflation ticks up in December and remains above Fed’s 2% target rate - Consumer price index rose at annual rate of 2.9% and while Trump promised to cut prices he now says it will be hard\n[4] (2025-03-07) US economy facing potential slowdown amid ‘heightened uncertainty’, says Fed chair - Federal Reserve head Jerome Powell said it was in no rush to cut interest rate as government overhauls key policies\n[5] (2025-02-12) Inflation picks up speed after Trump promised to ‘rapidly’ bring down prices - Consumer price index rose by 3% in January as president has yet to fulfill pledge of tackling high cost of living\n[6] (2025-01-08) Fed fears Trump policies could hinder effort to cut US inflation, minutes show - Officials concerned by possible impact of ‘potential changes in trade and immigration policy’ from incoming president\n[7] (2025-03-12) US annual inflation rate in February remains relatively stable at 2.8% - While inflation has declined sharply from its peak in 2022, price increases have remained above Fed’s target rate of 2%\n[8] (2025-03-16) Fear of a tariff ‘Trumpcession’ puts pressure on Bank and Fed over interest rates - A trade war could push up inflation when both the UK and US economies really need cheaper borrowing. So what’s a central bank to do?"
+}

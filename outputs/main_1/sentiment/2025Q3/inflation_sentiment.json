@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q3",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "3fb9d249af343c8d501ad4805025c55572d35f5fe467d912fbb19c0229b95ad1",
+    "input_file": "data/processed/agent_inputs/main/2025Q3_inflation.json",
+    "cache_keys": [
+      "b7fa9f65fce77547db2b5326e1b90fc817b06642aa614a66b1a61f361a4fc7b1"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:33:09Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 3971,
+      "completion_tokens": 132
+    },
+    "latency_s": 173.22,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q3",
+    "sub_answers": [
+      "rising",
+      "holding",
+      "tariffs and wage pressures"
+    ],
+    "inflation_pressure": 0.2,
+    "direction": "down",
+    "confidence": 0.6,
+    "key_drivers": [
+      "tariffs and wage pressures",
+      "Fed's decision to hold rates"
+    ],
+    "evidence_article_ids": [
+      1,
+      14
+    ],
+    "rationale": "The Fed's decision to hold rates despite pressure from Trump and rising inflation suggests that price pressures are easing. The article also mentions that the Fed is considering a rate cut, which would indicate a decrease in inflation pressure."
+  }
+}

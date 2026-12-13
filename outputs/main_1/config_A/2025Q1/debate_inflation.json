@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q1",
+    "agent": "debate_inflation",
+    "config": "A",
+    "prompt_file": "prompts/debate_inflation_v1.txt",
+    "prompt_sha256": "10bfaba17f10a352c95a8e4d7b28f85e201c38f60014997f382d6343a525e20a",
+    "input_file": null,
+    "cache_keys": [
+      "d1d9f852773b8e1689e5d957fc97c08818c2398a4c6f55b552e440736f4b3c37"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:09:32Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 483,
+      "completion_tokens": 79
+    },
+    "latency_s": 21.19,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q1",
+    "agent": "inflation_sentiment",
+    "agree": true,
+    "objection": "The draft under-weights the Unemployment Sentiment Agent's signal, which also points to a loosening labour market, implying easing price pressure. This could lead to a more nuanced forecast.",
+    "revised_inflation_pressure": 0.2
+  }
+}

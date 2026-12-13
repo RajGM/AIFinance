@@ -1,0 +1,26 @@
+{
+  "profile": "clean",
+  "quarter": "2023Q3",
+  "agent": "fundamentals",
+  "built_at": "2026-12-13T20:35:35Z",
+  "note": "Only observations dated on or before the end of the quarter. No t+1 values.",
+  "table": {
+    "quarter": "2023Q3",
+    "months": [
+      "Jul 2023",
+      "Aug 2023",
+      "Sep 2023"
+    ],
+    "pi_t": 3.57,
+    "pi_t_minus_1": 4.04,
+    "delta_pi": -0.48,
+    "monthly_yoy": [
+      3.29,
+      3.72,
+      3.69
+    ],
+    "u_t": 3.63,
+    "du_t": 0.1
+  },
+  "table_text": "OFFICIAL US DATA (FRED) AVAILABLE AT THE END OF 2023Q3\n- CPI inflation, year-on-year, quarterly average, 2023Q3 (pi_t): 3.57%\n- Previous quarter (pi_t-1): 4.04%\n- Change in the inflation rate this quarter (pi_t - pi_t-1): -0.48 pp\n- Last three monthly CPI year-on-year readings: Jul 2023: 3.29%, Aug 2023: 3.72%, Sep 2023: 3.69%\n- Unemployment rate, quarterly average (u_t): 3.63%\n- Change in unemployment rate this quarter (du_t): +0.10 pp"
+}

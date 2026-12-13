@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2024Q3",
+  "agent": "inflation",
+  "query": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+  "window": [
+    "2024-07-01",
+    "2024-09-30"
+  ],
+  "built_at": "2026-12-13T20:35:28Z",
+  "counts": {
+    "total_available": 933,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 15,
+    "dropped_no_us_marker": 8,
+    "n_after_filter": 77,
+    "n_given_to_agent": 8,
+    "date_min": "2024-07-11",
+    "date_max": "2024-09-18"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "us-news/article/2024/jul/11/us-inflation-fall-june",
+      "date": "2024-07-11",
+      "url": "https://www.theguardian.com/us-news/article/2024/jul/11/us-inflation-fall-june",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US consumer prices unexpectedly fell in June, drawing Fed closer to cutting interest rates",
+      "text": "US consumer prices unexpectedly fell in June, drawing Fed closer to cutting interest rates - Joe Biden says in statement that falling prices and rising wages are ‘thanks to my economic plan’"
+    },
+    {
+      "n": 2,
+      "id": "business/article/2024/aug/14/us-july-inflation-interest-rates",
+      "date": "2024-08-14",
+      "url": "https://www.theguardian.com/business/article/2024/aug/14/us-july-inflation-interest-rates",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "US inflation dipped in July as Federal Reserve expected to cut interest rates",
+      "text": "US inflation dipped in July as Federal Reserve expected to cut interest rates - Prices rose at an annual rate of 2.9% in July, as inflation dipped below 3% for the first time since 2021"
+    },
+    {
+      "n": 3,
+      "id": "business/article/2024/aug/23/us-feds-cut-interest-rates-powell",
+      "date": "2024-08-23",
+      "url": "https://www.theguardian.com/business/article/2024/aug/23/us-feds-cut-interest-rates-powell",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "‘Time has come’ for US Federal Reserve to cut interest rates, says Powell",
+      "text": "‘Time has come’ for US Federal Reserve to cut interest rates, says Powell - Fed chairman hails progress in battle to bring down inflation, with cut rates starting from September"
+    },
+    {
+      "n": 4,
+      "id": "business/2024/sep/11/august-inflation",
+      "date": "2024-09-11",
+      "url": "https://www.theguardian.com/business/2024/sep/11/august-inflation",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "US inflation softens to lowest level since February 2021 as Fed prepares to cut interest rates",
+      "text": "US inflation softens to lowest level since February 2021 as Fed prepares to cut interest rates - Consumer price index rose at annual rate of 2.5% as inflation continues to fade but people still grapple with higher prices"
+    },
+    {
+      "n": 5,
+      "id": "business/live/2024/sep/18/us-interest-rate-decision-federal-reserve-uk-infation-cost-of-living-bank-of-england-business-live",
+      "date": "2024-09-18",
+      "url": "https://www.theguardian.com/business/live/2024/sep/18/us-interest-rate-decision-federal-reserve-uk-infation-cost-of-living-bank-of-england-business-live",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "Fed chair Jerome Powell says US interest rate cut has nothing to do with election – as it happened",
+      "text": "Fed chair Jerome Powell says US interest rate cut has nothing to do with election – as it happened - Powell rejects accusations that timing of rate cut is political and adds US labor market is ‘at a strong place’"
+    },
+    {
+      "n": 6,
+      "id": "business/2024/sep/18/inflation-fed-rate-cut",
+      "date": "2024-09-18",
+      "url": "https://www.theguardian.com/business/2024/sep/18/inflation-fed-rate-cut",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Federal Reserve cuts US interest rates for the first time in four years",
+      "text": "Federal Reserve cuts US interest rates for the first time in four years - Central bank makes cuts after holding rates at two-decade high in aggressive bid to cool inflation"
+    },
+    {
+      "n": 7,
+      "id": "business/2024/sep/15/the-federal-reserve-is-about-to-cut-rates-but-by-how-much",
+      "date": "2024-09-15",
+      "url": "https://www.theguardian.com/business/2024/sep/15/the-federal-reserve-is-about-to-cut-rates-but-by-how-much",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "The Federal Reserve is about to cut rates … but by how much?",
+      "text": "The Federal Reserve is about to cut rates … but by how much? - The move is widely expected – but will still be studied closely as dark clouds loom on the US horizon"
+    },
+    {
+      "n": 8,
+      "id": "business/2024/sep/18/fed-rate-cut-inflation",
+      "date": "2024-09-18",
+      "url": "https://www.theguardian.com/business/2024/sep/18/fed-rate-cut-inflation",
+      "section": "business",
+      "guardian_rank": 9,
+      "headline": "What will a Federal Reserve interest rate cut mean for you?",
+      "text": "What will a Federal Reserve interest rate cut mean for you? - The Fed has announced an interest-rate cut for the first time in four years – what effect will it have on consumers?"
+    }
+  ],
+  "text_block": "[1] (2024-07-11) US consumer prices unexpectedly fell in June, drawing Fed closer to cutting interest rates - Joe Biden says in statement that falling prices and rising wages are ‘thanks to my economic plan’\n[2] (2024-08-14) US inflation dipped in July as Federal Reserve expected to cut interest rates - Prices rose at an annual rate of 2.9% in July, as inflation dipped below 3% for the first time since 2021\n[3] (2024-08-23) ‘Time has come’ for US Federal Reserve to cut interest rates, says Powell - Fed chairman hails progress in battle to bring down inflation, with cut rates starting from September\n[4] (2024-09-11) US inflation softens to lowest level since February 2021 as Fed prepares to cut interest rates - Consumer price index rose at annual rate of 2.5% as inflation continues to fade but people still grapple with higher prices\n[5] (2024-09-18) Fed chair Jerome Powell says US interest rate cut has nothing to do with election – as it happened - Powell rejects accusations that timing of rate cut is political and adds US labor market is ‘at a strong place’\n[6] (2024-09-18) Federal Reserve cuts US interest rates for the first time in four years - Central bank makes cuts after holding rates at two-decade high in aggressive bid to cool inflation\n[7] (2024-09-15) The Federal Reserve is about to cut rates … but by how much? - The move is widely expected – but will still be studied closely as dark clouds loom on the US horizon\n[8] (2024-09-18) What will a Federal Reserve interest rate cut mean for you? - The Fed has announced an interest-rate cut for the first time in four years – what effect will it have on consumers?"
+}

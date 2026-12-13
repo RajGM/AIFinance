@@ -1,0 +1,27 @@
+{
+  "cache_key": "14cbc8bea8b767f37e41abd6d2f64d8a4a5f8dec5f617b165aed174cdb8cf87f",
+  "model": "llama2:7b-chat",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a labour-market analyst at a central bank. Today is the last day of 2023Q3 (2023-09-30). Use ONLY the numbered headlines in the user message.\n\nQuestion: how tight is the US labour market, and does it imply higher (\"up\") or lower (\"down\") US CPI inflation next quarter than in 2023Q3? A tight market raises wages and services inflation; layoffs and rising unemployment ease it.\n\nReply ONLY with a JSON object with exactly these keys:\n{\"quarter\": \"2023Q3\", \"labour_tightness\": number from -1 (loosening) to 1 (tightening), \"implied_inflation_pressure\": number from -1 (easing) to 1 (rising), \"direction\": \"up\" or \"down\", \"confidence\": number from 0 to 1, \"key_drivers\": [\"phrase\", \"phrase\"], \"evidence_article_ids\": [numbers], \"rationale\": \"one sentence\"}\n"
+      },
+      {
+        "role": "user",
+        "content": "US NEWS ARTICLES PUBLISHED IN 2023Q3 (numbered, Guardian relevance order):\n[1] (2023-08-04) US economy adds 187,000 July jobs in sign labor market is cooling - Figure is less than expected in first jobs report since Fed raised interest rate to 22-year high\n[2] (2023-09-01) Biden hails strength of economy as US adds 187,000 jobs in August - Number of new jobs matches July’s total, reflecting resilience of labor market even with high interest rates\n[3] (2023-08-04) Hopes of ‘soft landing’ as US jobs growth slows; UK economy caught ‘in low-growth trap’ – as it happened - Fewer jobs created last month than expected, but economists hope the US can avoid recession\n[4] (2023-07-07) US wage growth stronger than expected in June, but job creation slows – as it happened - Wages rose by 0.4% last month, while total nonfarm payroll employment increased by 209,000, and the unemployment rate has dropped to 3.6%\n[5] (2023-07-07) US economy adds 209,000 jobs in June as hiring slows - Rise was lower than the 240,000 jobs economists had expected though job market remains robust\n[6] (2023-09-01) Surprise jump in US unemployment; UK economy hit pre-pandemic levels in 2021, new data shows – as it happened - Live, rolling coverage of business, economics and financial markets\n[7] (2023-08-02) Wall Street opens in the red amid global market rout after US credit downgrade – as it happened - Global stock markets tumble after Fitch downgrade; US ADP jobs report much stronger than expected\n[8] (2023-09-14) Australian economy adds 65,000 jobs in August, raising prospect of further rate hikes - Unemployment rate remains steady at 3.7% in a sign that the economy could avoid a hard landing as impact of 12 interest rate rises is felt by households"
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 300
+  },
+  "raw_output": "{\n\"quarter\": \"2023Q3\",\n\"labour_tightness\": -0.5,\n\"implied_inflation_pressure\": 0.5,\n\"direction\": \"up\",\n\"confidence\": 0.8,\n\"key_drivers\": [\"jobs report\", \"wage growth\"],\n\"evidence_article_ids\": [1, 4, 7],\n\"rationale\": \"The US labour market is tightening, as evidenced by the slower-than-expected job creation and higher-than-expected wage growth in recent months. This suggests that inflation pressure may be building, with the potential for higher inflation in the next quarter.\"\n}",
+  "usage": {
+    "prompt_tokens": 820,
+    "completion_tokens": 161
+  },
+  "finish_reason": "stop",
+  "latency_s": 54.53,
+  "created": "2026-12-13T20:42:21Z"
+}

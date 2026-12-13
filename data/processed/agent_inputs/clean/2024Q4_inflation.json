@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2024Q4",
+  "agent": "inflation",
+  "query": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+  "window": [
+    "2024-10-01",
+    "2024-12-31"
+  ],
+  "built_at": "2026-12-13T20:35:28Z",
+  "counts": {
+    "total_available": 970,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 22,
+    "dropped_no_us_marker": 10,
+    "n_after_filter": 68,
+    "n_given_to_agent": 8,
+    "date_min": "2024-10-31",
+    "date_max": "2024-12-18"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2024/oct/31/us-inflation-report",
+      "date": "2024-10-31",
+      "url": "https://www.theguardian.com/business/2024/oct/31/us-inflation-report",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US inflation falls to 2.1%, almost hitting Federal Reserve target",
+      "text": "US inflation falls to 2.1%, almost hitting Federal Reserve target - New figures could strengthen Harris’s pitch for presidency, even though half of voters believe US to be in recession"
+    },
+    {
+      "n": 2,
+      "id": "business/2024/dec/11/november-inflation-interest-rates",
+      "date": "2024-12-11",
+      "url": "https://www.theguardian.com/business/2024/dec/11/november-inflation-interest-rates",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "Fed could cut interest rates again as US inflation barely moves in November",
+      "text": "Fed could cut interest rates again as US inflation barely moves in November - Federal reserve could cut rates for third time this year as prices rise 2.7% compared with a year before"
+    },
+    {
+      "n": 3,
+      "id": "business/2024/nov/13/october-inflation-increases",
+      "date": "2024-11-13",
+      "url": "https://www.theguardian.com/business/2024/nov/13/october-inflation-increases",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "Key US inflation measure ticks higher for first time since March",
+      "text": "Key US inflation measure ticks higher for first time since March - The consumer price index rose at annual pace of 2.6% after September saw lowest rate in more than three years"
+    },
+    {
+      "n": 4,
+      "id": "business/live/2024/nov/13/thames-water-backing-three-quarter-creditors-markets-us-inflation-business-live",
+      "date": "2024-11-13",
+      "url": "https://www.theguardian.com/business/live/2024/nov/13/thames-water-backing-three-quarter-creditors-markets-us-inflation-business-live",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "US inflation rises to 2.6% in October; Post Office closures put 2,000 jobs at risk – as it happened",
+      "text": "US inflation rises to 2.6% in October; Post Office closures put 2,000 jobs at risk – as it happened - Inflation figures closely watched by US Federal Reserve; core inflation holds steady at 3.3%"
+    },
+    {
+      "n": 5,
+      "id": "business/2024/dec/18/fed-cuts-interest-rates",
+      "date": "2024-12-18",
+      "url": "https://www.theguardian.com/business/2024/dec/18/fed-cuts-interest-rates",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "Wall Street falls sharply as Fed indicates fewer rate cuts in 2025 to fight inflation",
+      "text": "Wall Street falls sharply as Fed indicates fewer rate cuts in 2025 to fight inflation - Central bank lowers benchmark federal funds rate by a quarter of a percentage point to between 4.25% to 4.5%"
+    },
+    {
+      "n": 6,
+      "id": "business/live/2024/nov/07/bank-of-england-interest-rates-federal-reserve-trump-trade-war-eurozone-recession-business-live-news",
+      "date": "2024-11-08",
+      "url": "https://www.theguardian.com/business/live/2024/nov/07/bank-of-england-interest-rates-federal-reserve-trump-trade-war-eurozone-recession-business-live-news",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "Jerome Powell says Donald Trump can’t fire him, after Fed and BoE cut rates – as it happened",
+      "text": "Jerome Powell says Donald Trump can’t fire him, after Fed and BoE cut rates – as it happened - Presidents are “not permitted under the law” to fire Federal Reserve chair or demote governors, Powell insists"
+    },
+    {
+      "n": 7,
+      "id": "business/live/2024/dec/18/uk-inflation-forecast-climbed-further-above-bank-england-target-federal-reserve-business-live",
+      "date": "2024-12-18",
+      "url": "https://www.theguardian.com/business/live/2024/dec/18/uk-inflation-forecast-climbed-further-above-bank-england-target-federal-reserve-business-live",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "UK factory orders ‘collapse’ to four-year low, CBI says; inflation rises to 2.6% – as it happened",
+      "text": "UK factory orders ‘collapse’ to four-year low, CBI says; inflation rises to 2.6% – as it happened - Starmer says more to do on economy so growth is ‘felt in the pockets of working people’; US Federal Reserve widely expected to cut interest rates by a quarter point"
+    },
+    {
+      "n": 8,
+      "id": "business/live/2024/dec/11/tui-bookings-rise-demand-package-holidays-higher-prices-us-inflation-business-live",
+      "date": "2024-12-11",
+      "url": "https://www.theguardian.com/business/live/2024/dec/11/tui-bookings-rise-demand-package-holidays-higher-prices-us-inflation-business-live",
+      "section": "business",
+      "guardian_rank": 10,
+      "headline": "US inflation rises slightly; Close Brothers granted permission to appeal against motor finance ruling – as it happened",
+      "text": "US inflation rises slightly; Close Brothers granted permission to appeal against motor finance ruling – as it happened - Inflation rises to 2.7%, as expected, but markets still expect a quarter point Fed rate cut next week"
+    }
+  ],
+  "text_block": "[1] (2024-10-31) US inflation falls to 2.1%, almost hitting Federal Reserve target - New figures could strengthen Harris’s pitch for presidency, even though half of voters believe US to be in recession\n[2] (2024-12-11) Fed could cut interest rates again as US inflation barely moves in November - Federal reserve could cut rates for third time this year as prices rise 2.7% compared with a year before\n[3] (2024-11-13) Key US inflation measure ticks higher for first time since March - The consumer price index rose at annual pace of 2.6% after September saw lowest rate in more than three years\n[4] (2024-11-13) US inflation rises to 2.6% in October; Post Office closures put 2,000 jobs at risk – as it happened - Inflation figures closely watched by US Federal Reserve; core inflation holds steady at 3.3%\n[5] (2024-12-18) Wall Street falls sharply as Fed indicates fewer rate cuts in 2025 to fight inflation - Central bank lowers benchmark federal funds rate by a quarter of a percentage point to between 4.25% to 4.5%\n[6] (2024-11-08) Jerome Powell says Donald Trump can’t fire him, after Fed and BoE cut rates – as it happened - Presidents are “not permitted under the law” to fire Federal Reserve chair or demote governors, Powell insists\n[7] (2024-12-18) UK factory orders ‘collapse’ to four-year low, CBI says; inflation rises to 2.6% – as it happened - Starmer says more to do on economy so growth is ‘felt in the pockets of working people’; US Federal Reserve widely expected to cut interest rates by a quarter point\n[8] (2024-12-11) US inflation rises slightly; Close Brothers granted permission to appeal against motor finance ruling – as it happened - Inflation rises to 2.7%, as expected, but markets still expect a quarter point Fed rate cut next week"
+}

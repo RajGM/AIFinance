@@ -1,0 +1,1117 @@
+{
+  "files": [
+    {
+      "file": "data/raw/fred/CPIAUCSL.json",
+      "source": "fred",
+      "series": "CPIAUCSL",
+      "route": "fredgraph_csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2021-10-01",
+      "params": {
+        "series_id": "CPIAUCSL",
+        "observation_start": "2021-10-01"
+      },
+      "fetched_at": "2026-12-13T17:47:26Z",
+      "sha256": "46e45a7f38fbaa609ed6a7fc52fa7c467b0a7215854ae860bc105f6928925607",
+      "n_results": 62,
+      "first_obs": "2021-10-01",
+      "last_obs": "2026-11-01"
+    },
+    {
+      "file": "data/raw/fred/T10YIE.json",
+      "source": "fred",
+      "series": "T10YIE",
+      "route": "fredgraph_csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2021-10-01",
+      "params": {
+        "series_id": "T10YIE",
+        "observation_start": "2021-10-01"
+      },
+      "fetched_at": "2026-12-13T17:47:44Z",
+      "sha256": "4d2c6572be3a722705f0acfba95074a65f621569b222794e4113102c936a0225",
+      "n_results": 1356,
+      "first_obs": "2021-10-01",
+      "last_obs": "2026-12-11"
+    },
+    {
+      "file": "data/raw/fred/UNRATE.json",
+      "source": "fred",
+      "series": "UNRATE",
+      "route": "fredgraph_csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2021-10-01",
+      "params": {
+        "series_id": "UNRATE",
+        "observation_start": "2021-10-01"
+      },
+      "fetched_at": "2026-12-13T17:47:35Z",
+      "sha256": "242c57f5febf755bbc6a5e06f9dd8e7d23b70f968bef00f5f66ceb38609d7368",
+      "n_results": 62,
+      "first_obs": "2021-10-01",
+      "last_obs": "2026-11-01"
+    },
+    {
+      "file": "data/raw/guardian/inflation/2023Q1_p1.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2023-01-01",
+        "to-date": "2023-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:00:58Z",
+      "sha256": "3ba72a740daa26abc179285a4e9d46987067b8c7fc0c6301b237ecb4327414bb",
+      "n_results": 50,
+      "total_available": 1044,
+      "pages_available": 21
+    },
+    {
+      "file": "data/raw/guardian/inflation/2023Q1_p2.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2023-01-01",
+        "to-date": "2023-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:00Z",
+      "sha256": "4002f9265b68c290ac693f52589fbc4d4cc7381056006e0d5132353e0dd301bd",
+      "n_results": 50,
+      "total_available": 1044,
+      "pages_available": 21
+    },
+    {
+      "file": "data/raw/guardian/inflation/2023Q2_p1.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2023-04-01",
+        "to-date": "2023-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:10Z",
+      "sha256": "5375bfc725997331f11c6bdef2a0761649b284cc837fc4f9153f08e6a0faaa0e",
+      "n_results": 50,
+      "total_available": 1084,
+      "pages_available": 22
+    },
+    {
+      "file": "data/raw/guardian/inflation/2023Q2_p2.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2023-04-01",
+        "to-date": "2023-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:12Z",
+      "sha256": "d7baa9c02116a01a4999a86e1c11c69e17b18a94663faf0ade02bbc8ca91f1b0",
+      "n_results": 50,
+      "total_available": 1084,
+      "pages_available": 22
+    },
+    {
+      "file": "data/raw/guardian/inflation/2023Q3_p1.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2023-07-01",
+        "to-date": "2023-09-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:13Z",
+      "sha256": "b4788fcc6e604757ece28a6a149aff0dc23801274de3bbab9f69d1f024aa5b78",
+      "n_results": 50,
+      "total_available": 1065,
+      "pages_available": 22
+    },
+    {
+      "file": "data/raw/guardian/inflation/2023Q3_p2.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2023-07-01",
+        "to-date": "2023-09-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:15Z",
+      "sha256": "4c6b2a84ec382288a6b5bd341dbd78a0961571bae8e3fed4923f4f0f564a1429",
+      "n_results": 50,
+      "total_available": 1065,
+      "pages_available": 22
+    },
+    {
+      "file": "data/raw/guardian/inflation/2023Q4_p1.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2023-10-01",
+        "to-date": "2023-12-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:16Z",
+      "sha256": "3a143b94b0c106126ffa42d9f73db6441ea7db8d8a1a941b9f25ff3c0167ce53",
+      "n_results": 50,
+      "total_available": 1012,
+      "pages_available": 21
+    },
+    {
+      "file": "data/raw/guardian/inflation/2023Q4_p2.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2023-10-01",
+        "to-date": "2023-12-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:18Z",
+      "sha256": "59e382d0f97300b219614bd89ab69d0c6cc8f8a241e0c35bc017c68611e7e167",
+      "n_results": 50,
+      "total_available": 1012,
+      "pages_available": 21
+    },
+    {
+      "file": "data/raw/guardian/inflation/2024Q1_p1.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2024-01-01",
+        "to-date": "2024-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:19Z",
+      "sha256": "8043264a14488d38b475cb0183d5a32fb0b9099b734cb0a1c96a180c605c6eb9",
+      "n_results": 50,
+      "total_available": 878,
+      "pages_available": 18
+    },
+    {
+      "file": "data/raw/guardian/inflation/2024Q1_p2.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2024-01-01",
+        "to-date": "2024-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:21Z",
+      "sha256": "f35e39cdefc4f3d31839a622f338073feef5d13a5b691b32d288d460861bc9ad",
+      "n_results": 50,
+      "total_available": 878,
+      "pages_available": 18
+    },
+    {
+      "file": "data/raw/guardian/inflation/2024Q2_p1.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2024-04-01",
+        "to-date": "2024-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:22Z",
+      "sha256": "12711e9042ee4022d8009894458f16e39a23afeb806fc204e49fad572bfc06ab",
+      "n_results": 50,
+      "total_available": 947,
+      "pages_available": 19
+    },
+    {
+      "file": "data/raw/guardian/inflation/2024Q2_p2.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2024-04-01",
+        "to-date": "2024-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:24Z",
+      "sha256": "1486b34de446cd362a48a60bd0bca0a560a97c37336ffb6184d2c8047cbc3862",
+      "n_results": 50,
+      "total_available": 947,
+      "pages_available": 19
+    },
+    {
+      "file": "data/raw/guardian/inflation/2024Q3_p1.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2024-07-01",
+        "to-date": "2024-09-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:26Z",
+      "sha256": "36cfdf871257cd4cc2f1a81dbdad97bbd225bfdfe4b37880cdf9fd77c9799e60",
+      "n_results": 50,
+      "total_available": 933,
+      "pages_available": 19
+    },
+    {
+      "file": "data/raw/guardian/inflation/2024Q3_p2.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2024-07-01",
+        "to-date": "2024-09-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:27Z",
+      "sha256": "4da58568711a7586dc2dce98d45bd37c5b6fd01d096ebd8ac0ca194f302dec65",
+      "n_results": 50,
+      "total_available": 933,
+      "pages_available": 19
+    },
+    {
+      "file": "data/raw/guardian/inflation/2024Q4_p1.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2024-10-01",
+        "to-date": "2024-12-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:29Z",
+      "sha256": "22fd6fbb68da13d4aaddc905c75d612a938c1230ec80543899242ad9204ac9c9",
+      "n_results": 50,
+      "total_available": 970,
+      "pages_available": 20
+    },
+    {
+      "file": "data/raw/guardian/inflation/2024Q4_p2.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2024-10-01",
+        "to-date": "2024-12-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:30Z",
+      "sha256": "e81fc70c963ef888171633b1af9b004d1f5aa9585b610e7a6acaf9aae2fa0fa5",
+      "n_results": 50,
+      "total_available": 970,
+      "pages_available": 20
+    },
+    {
+      "file": "data/raw/guardian/inflation/2025Q1_p1.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2025-01-01",
+        "to-date": "2025-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:31Z",
+      "sha256": "0eb79490789e55a4d3bded59c46be3ec590aac1a3f6033a908797e0f0836d07e",
+      "n_results": 50,
+      "total_available": 932,
+      "pages_available": 19
+    },
+    {
+      "file": "data/raw/guardian/inflation/2025Q1_p2.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2025-01-01",
+        "to-date": "2025-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:33Z",
+      "sha256": "02681d4ad79ee7c5fe9e5f1448b413d21f51c23789807919da542fea2bf90ddc",
+      "n_results": 50,
+      "total_available": 932,
+      "pages_available": 19
+    },
+    {
+      "file": "data/raw/guardian/inflation/2025Q2_p1.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2025-04-01",
+        "to-date": "2025-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:34Z",
+      "sha256": "91e3d09cc2f38c14d631b0ab8a180083e6cd64e7643fc4c32056cf794f4dc22a",
+      "n_results": 50,
+      "total_available": 888,
+      "pages_available": 18
+    },
+    {
+      "file": "data/raw/guardian/inflation/2025Q2_p2.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2025-04-01",
+        "to-date": "2025-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:36Z",
+      "sha256": "217c2ad64f2d61d810a732a1704b63a67837c3fb93cbc8adf7c896b47152113d",
+      "n_results": 50,
+      "total_available": 888,
+      "pages_available": 18
+    },
+    {
+      "file": "data/raw/guardian/inflation/2025Q3_p1.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2025-07-01",
+        "to-date": "2025-09-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:38Z",
+      "sha256": "94f6e2da93583512940bf5d3c08c7c292ee41a31771097af23760245c2d300c0",
+      "n_results": 50,
+      "total_available": 637,
+      "pages_available": 13
+    },
+    {
+      "file": "data/raw/guardian/inflation/2025Q3_p2.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2025-07-01",
+        "to-date": "2025-09-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:39Z",
+      "sha256": "778cb2fcb01c730ed9f3b63f92fbf76d1529fc7e8563c923fcb00e7c693333c5",
+      "n_results": 50,
+      "total_available": 637,
+      "pages_available": 13
+    },
+    {
+      "file": "data/raw/guardian/inflation/2025Q4_p1.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2025-10-01",
+        "to-date": "2025-12-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:41Z",
+      "sha256": "902eb1a349ff1f7767ae99a04a90f88815f4f336b9fbb93d0b0a27641fd7c428",
+      "n_results": 50,
+      "total_available": 698,
+      "pages_available": 14
+    },
+    {
+      "file": "data/raw/guardian/inflation/2025Q4_p2.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2025-10-01",
+        "to-date": "2025-12-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:42Z",
+      "sha256": "81e41007d0d5dad6e459ceaae3037dae67d01742ac2834b81b3019195cdc74aa",
+      "n_results": 50,
+      "total_available": 698,
+      "pages_available": 14
+    },
+    {
+      "file": "data/raw/guardian/inflation/2026Q1_p1.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2026-01-01",
+        "to-date": "2026-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:44Z",
+      "sha256": "2edc1b67bc8923acb4dc0e0acd8c99736bc6cf92c5287e9221ef5f57daaa0249",
+      "n_results": 50,
+      "total_available": 913,
+      "pages_available": 19
+    },
+    {
+      "file": "data/raw/guardian/inflation/2026Q1_p2.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2026-01-01",
+        "to-date": "2026-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:45Z",
+      "sha256": "ce84ac86ca8b9f39133b21cdf4e2e072db671452e9d5ff09061e8c9407cb9145",
+      "n_results": 50,
+      "total_available": 913,
+      "pages_available": 19
+    },
+    {
+      "file": "data/raw/guardian/inflation/2026Q2_p1.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2026-04-01",
+        "to-date": "2026-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:46Z",
+      "sha256": "3ef6aa23da63219fdf3d9f2638e87154b3d07a92f70491502d4f7115b821c387",
+      "n_results": 50,
+      "total_available": 989,
+      "pages_available": 20
+    },
+    {
+      "file": "data/raw/guardian/inflation/2026Q2_p2.json",
+      "source": "guardian",
+      "agent": "inflation",
+      "params": {
+        "q": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+        "from-date": "2026-04-01",
+        "to-date": "2026-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:48Z",
+      "sha256": "669423f34f31b847b8cf4377db379940e3cc8fe1d495c13aaa38a83c8f4f5c1c",
+      "n_results": 50,
+      "total_available": 989,
+      "pages_available": 20
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2023Q1_p1.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2023-01-01",
+        "to-date": "2023-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:02Z",
+      "sha256": "e38a9bdbef532bbbdbb797a021cbd9a3df351e955ea91388f2f61e664a1b1c45",
+      "n_results": 50,
+      "total_available": 375,
+      "pages_available": 8
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2023Q1_p2.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2023-01-01",
+        "to-date": "2023-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:03Z",
+      "sha256": "9267ac2a35c14d43fb0a07948596a643a652edb2100be015b6aca9d9a8bfa25b",
+      "n_results": 50,
+      "total_available": 375,
+      "pages_available": 8
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2023Q2_p1.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2023-04-01",
+        "to-date": "2023-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:50Z",
+      "sha256": "a2e944f5f9b2499d0dc28877502dad053430401c6e4a2b041b9b59cd44a02f27",
+      "n_results": 50,
+      "total_available": 405,
+      "pages_available": 9
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2023Q2_p2.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2023-04-01",
+        "to-date": "2023-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:51Z",
+      "sha256": "b9711ff83ae42c10dbc9709e5dddc74f604f4c49c6c6a616d3afc608f307471a",
+      "n_results": 50,
+      "total_available": 405,
+      "pages_available": 9
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2023Q3_p1.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2023-07-01",
+        "to-date": "2023-09-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:53Z",
+      "sha256": "130810dbce373652e467a06c9b4baa745a2432c11c928132bf82a8c223925c33",
+      "n_results": 50,
+      "total_available": 400,
+      "pages_available": 8
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2023Q3_p2.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2023-07-01",
+        "to-date": "2023-09-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:54Z",
+      "sha256": "88b05945ffed354e61176a680b2ba9ee11346d551a093d6ffe92dad33dd609b3",
+      "n_results": 50,
+      "total_available": 400,
+      "pages_available": 8
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2023Q4_p1.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2023-10-01",
+        "to-date": "2023-12-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:56Z",
+      "sha256": "ec110c883fd47fcc4784f19cc331dfb7270847e21e06dd9c1ac6f123c597850b",
+      "n_results": 50,
+      "total_available": 389,
+      "pages_available": 8
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2023Q4_p2.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2023-10-01",
+        "to-date": "2023-12-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:01:57Z",
+      "sha256": "f8bf3081576980f4a7d6d4d5d8654eb1d4ad4d6114a58634d4d9ec4bf5c37c35",
+      "n_results": 50,
+      "total_available": 389,
+      "pages_available": 8
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2024Q1_p1.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2024-01-01",
+        "to-date": "2024-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:01:59Z",
+      "sha256": "4e6618ea9ff3b635c47e07c0db83d9a4fbed6698669233ca892002c7acbc1fe5",
+      "n_results": 50,
+      "total_available": 387,
+      "pages_available": 8
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2024Q1_p2.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2024-01-01",
+        "to-date": "2024-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:02:01Z",
+      "sha256": "c682ae487d5165a7e818d02555150ccb2912284b51c63b07593b21e097c29f27",
+      "n_results": 50,
+      "total_available": 387,
+      "pages_available": 8
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2024Q2_p1.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2024-04-01",
+        "to-date": "2024-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:02:02Z",
+      "sha256": "6d94004572a9bfd906519403a3334241d34a3028de860823d5b6dbfa213cdba6",
+      "n_results": 50,
+      "total_available": 399,
+      "pages_available": 8
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2024Q2_p2.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2024-04-01",
+        "to-date": "2024-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:02:30Z",
+      "sha256": "45c769ca724ffd55e60400e57e112f9a57c7e89a7087bb47104b6f1c7c8e708c",
+      "n_results": 50,
+      "total_available": 399,
+      "pages_available": 8
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2024Q3_p1.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2024-07-01",
+        "to-date": "2024-09-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:02:32Z",
+      "sha256": "8bc90712512f66b8b13e1d70af258e2950a3849ad4a90a16b10a104fad780249",
+      "n_results": 50,
+      "total_available": 437,
+      "pages_available": 9
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2024Q3_p2.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2024-07-01",
+        "to-date": "2024-09-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:02:34Z",
+      "sha256": "b98731cb787cd082213fc0cc060ab77104daddddc3c12c921f4c3ea404bf67b0",
+      "n_results": 50,
+      "total_available": 437,
+      "pages_available": 9
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2024Q4_p1.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2024-10-01",
+        "to-date": "2024-12-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:02:35Z",
+      "sha256": "cc07fcefcb3c26ba00c8e1c6d60fc7d7d9f749aacc1482f6ab29ee1778f0938d",
+      "n_results": 50,
+      "total_available": 404,
+      "pages_available": 9
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2024Q4_p2.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2024-10-01",
+        "to-date": "2024-12-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:02:37Z",
+      "sha256": "7feab9146675426280f52e8a5c76bc219486fa06e2eef51802bb368037938090",
+      "n_results": 50,
+      "total_available": 404,
+      "pages_available": 9
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2025Q1_p1.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2025-01-01",
+        "to-date": "2025-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:02:38Z",
+      "sha256": "c70b3e3115008aef968b51b38bf24d235d2734bc5d475869e7eea88951074135",
+      "n_results": 50,
+      "total_available": 541,
+      "pages_available": 11
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2025Q1_p2.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2025-01-01",
+        "to-date": "2025-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:02:40Z",
+      "sha256": "2c941f4230c65bb39f9895812f9c5c319053a1db4959f54d458f48abd9c65c7b",
+      "n_results": 50,
+      "total_available": 541,
+      "pages_available": 11
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2025Q2_p1.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2025-04-01",
+        "to-date": "2025-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:02:42Z",
+      "sha256": "407526826a8e86902986d9ab401770ba82752f8ff729cd84823cc82a104cb9cf",
+      "n_results": 50,
+      "total_available": 582,
+      "pages_available": 12
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2025Q2_p2.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2025-04-01",
+        "to-date": "2025-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:02:43Z",
+      "sha256": "3d9d3e9550e48b85d936ffe04910347a54bad3a69428904f88cd649fdc49aa65",
+      "n_results": 50,
+      "total_available": 582,
+      "pages_available": 12
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2025Q3_p1.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2025-07-01",
+        "to-date": "2025-09-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:02:45Z",
+      "sha256": "bf8d9d9eaedbb51149e8a51b4a9339cb797e6579cb7aaa1c5d783e92bd8df9ab",
+      "n_results": 50,
+      "total_available": 499,
+      "pages_available": 10
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2025Q3_p2.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2025-07-01",
+        "to-date": "2025-09-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:02:46Z",
+      "sha256": "f857ac4e69f8938d5582eadba36e0c02ded35bd8d70719310c6a1150782530d4",
+      "n_results": 50,
+      "total_available": 499,
+      "pages_available": 10
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2025Q4_p1.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2025-10-01",
+        "to-date": "2025-12-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:02:48Z",
+      "sha256": "6530acf8e375403f0322d98b97ffb0ca56f278d17e10b57fd756f19111fe1bb1",
+      "n_results": 50,
+      "total_available": 466,
+      "pages_available": 10
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2025Q4_p2.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2025-10-01",
+        "to-date": "2025-12-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:02:49Z",
+      "sha256": "9cc87e5f69206399c590d7546b81793cd496914cc8207e47ed45fc69a98d0acd",
+      "n_results": 50,
+      "total_available": 466,
+      "pages_available": 10
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2026Q1_p1.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2026-01-01",
+        "to-date": "2026-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:02:51Z",
+      "sha256": "92a3f2e0a2d43f80015bfa3a16c262cf38da3088657553515ec93fab299d5455",
+      "n_results": 50,
+      "total_available": 460,
+      "pages_available": 10
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2026Q1_p2.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2026-01-01",
+        "to-date": "2026-03-31",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:02:52Z",
+      "sha256": "28d85932cc88255003c7c8f20e117c27a3a1322c23e4b3a94b2b19638283b571",
+      "n_results": 50,
+      "total_available": 460,
+      "pages_available": 10
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2026Q2_p1.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2026-04-01",
+        "to-date": "2026-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 1
+      },
+      "fetched_at": "2026-12-13T18:02:54Z",
+      "sha256": "a75756bba1c7c200e8858a66b4fe91bef6664aa960cf2ff002b757b93b6e925e",
+      "n_results": 50,
+      "total_available": 440,
+      "pages_available": 9
+    },
+    {
+      "file": "data/raw/guardian/unemployment/2026Q2_p2.json",
+      "source": "guardian",
+      "agent": "unemployment",
+      "params": {
+        "q": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+        "from-date": "2026-04-01",
+        "to-date": "2026-06-30",
+        "show-fields": "headline,trailText,bodyText,byline",
+        "order-by": "relevance",
+        "page-size": 50,
+        "page": 2
+      },
+      "fetched_at": "2026-12-13T18:02:55Z",
+      "sha256": "a3955a9495ac941c6cd10be90c088ffb9bf524a2bae009d855f09a73564dc79f",
+      "n_results": 50,
+      "total_available": 440,
+      "pages_available": 9
+    }
+  ],
+  "updated": "2026-12-13T18:03:08Z"
+}

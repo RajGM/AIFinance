@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q2",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "d8ad02b21a7cf1f5d21bf6d59e0a831b71638311868ba2273403fb46e85a6cc8",
+    "input_file": "data/processed/agent_inputs/main/2025Q2_inflation.json",
+    "cache_keys": [
+      "8a2d866b420100a0715f172f9c82e091313309b515d7be1319ba478a7d5e0e62"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:13:56Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4010,
+      "completion_tokens": 216
+    },
+    "latency_s": 193.51,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "sub_answers": [
+      "Prices are rising due to tariffs and supply chain disruptions.",
+      "The Federal Reserve is holding interest rates steady, but signaling potential cuts.",
+      "Tariffs and supply chain disruptions are expected to continue affecting prices."
+    ],
+    "inflation_pressure": 0.5,
+    "direction": "up",
+    "confidence": 0.7,
+    "key_drivers": [
+      "tariffs",
+      "supply chain disruptions"
+    ],
+    "evidence_article_ids": [
+      2,
+      5
+    ],
+    "rationale": "The articles suggest that prices are likely to continue rising due to the ongoing impact of tariffs and supply chain disruptions. The Federal Reserve's decision to hold interest rates steady, but signal potential cuts, indicates that policymakers are aware of the inflationary pressures and are taking steps to mitigate them. However, the articles also suggest that the effects of the tariffs and supply chain disruptions are likely to be persistent, which could lead to higher inflation in the coming months."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q1",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2024Q1_fundamentals.json",
+    "cache_keys": [
+      "4d1684665a04ea8b3cfcef315c8ad2579b7c9607108d0bc369c40bc8d7a482f7"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:25:58Z",
+    "attempts": 1,
+    "warnings": [
+      "allocation inflation_hedge inconsistent with forecast=down; set to nominal_duration"
+    ],
+    "usage": {
+      "prompt_tokens": 1175,
+      "completion_tokens": 126
+    },
+    "latency_s": 25.06,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q1",
+    "forecast": "down",
+    "probability_up": 0.45,
+    "weight_on_sentiment": 0.55,
+    "weight_on_data": 0.45,
+    "allocation": "nominal_duration",
+    "rationale": "The Inflation Sentiment Agent's revised inflation_pressure of 0.2 is more in line with the data-driven forecast, and the Unemployment Sentiment Agent's objections highlight the importance of considering the data's strength. The revised allocation to inflation_hedge reflects a stronger data-driven component, while still acknowledging the sentiment consensus.",
+    "debate_round": true
+  }
+}

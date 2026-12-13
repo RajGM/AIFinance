@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2023Q3",
+    "agent": "unemployment_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/unemployment_v1_short.txt",
+    "prompt_sha256": "4b6c3587e704b0ed31a0eb0914aadfc8aed28f5ca67c78351e884cc6ae17271c",
+    "input_file": "data/processed/agent_inputs/clean/2023Q3_unemployment.json",
+    "cache_keys": [
+      "14cbc8bea8b767f37e41abd6d2f64d8a4a5f8dec5f617b165aed174cdb8cf87f"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:42:21Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 820,
+      "completion_tokens": 161
+    },
+    "latency_s": 54.53,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q3",
+    "labour_tightness": -0.5,
+    "implied_inflation_pressure": 0.5,
+    "direction": "up",
+    "confidence": 0.8,
+    "key_drivers": [
+      "jobs report",
+      "wage growth"
+    ],
+    "evidence_article_ids": [
+      1,
+      4,
+      7
+    ],
+    "rationale": "The US labour market is tightening, as evidenced by the slower-than-expected job creation and higher-than-expected wage growth in recent months. This suggests that inflation pressure may be building, with the potential for higher inflation in the next quarter."
+  }
+}

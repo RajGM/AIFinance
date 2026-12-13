@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2024Q1",
+    "agent": "unemployment_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/unemployment_v1_short.txt",
+    "prompt_sha256": "4b6c3587e704b0ed31a0eb0914aadfc8aed28f5ca67c78351e884cc6ae17271c",
+    "input_file": "data/processed/agent_inputs/clean/2024Q1_unemployment.json",
+    "cache_keys": [
+      "980cafa46519318d898533242f5b1d4b4db64bb31769ea52bf510493e1d1ad8e"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:46:12Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 856,
+      "completion_tokens": 193
+    },
+    "latency_s": 65.49,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q1",
+    "labour_tightness": 0.5,
+    "implied_inflation_pressure": 0.7,
+    "direction": "up",
+    "confidence": 0.8,
+    "key_drivers": [
+      "job growth",
+      "wage growth"
+    ],
+    "evidence_article_ids": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "rationale": "The US labour market is tightening, suggesting higher inflation pressures. Job gains remain solid, but wage growth has slowed. The Federal Reserve has held interest rates at a 23-year high, indicating they have greater confidence in the inflation outlook. The unemployment rate has risen to a two-year high, but the labour market is still growing."
+  }
+}

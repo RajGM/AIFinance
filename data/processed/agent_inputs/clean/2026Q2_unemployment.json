@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2026Q2",
+  "agent": "unemployment",
+  "query": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+  "window": [
+    "2026-04-01",
+    "2026-06-30"
+  ],
+  "built_at": "2026-12-13T20:35:35Z",
+  "counts": {
+    "total_available": 440,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 28,
+    "dropped_no_us_marker": 4,
+    "n_after_filter": 68,
+    "n_given_to_agent": 8,
+    "date_min": "2026-04-03",
+    "date_max": "2026-06-17"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2026/jun/05/us-jobs-market-unemployment",
+      "date": "2026-06-05",
+      "url": "https://www.theguardian.com/business/2026/jun/05/us-jobs-market-unemployment",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US added 172,000 jobs in May as labor market shows signs of resilience",
+      "text": "US added 172,000 jobs in May as labor market shows signs of resilience - Government figures show unemployment rate at 4.3% amid rising inflation and economic uncertainty from Iran war"
+    },
+    {
+      "n": 2,
+      "id": "business/2026/may/08/april-jobs-report",
+      "date": "2026-05-08",
+      "url": "https://www.theguardian.com/business/2026/may/08/april-jobs-report",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "US added 115,000 jobs in April in surprise gain amid Iran war uncertainty",
+      "text": "US added 115,000 jobs in April in surprise gain amid Iran war uncertainty - Unemployment remained steady at TK% as the US-Israel war on Iran continues to rattle the American economy"
+    },
+    {
+      "n": 3,
+      "id": "business/live/2026/may/08/oil-us-iran-ceasefire-uk-house-prices-food-prices-jobs-report-pound-bonds-elections-latest-news-updates",
+      "date": "2026-05-08",
+      "url": "https://www.theguardian.com/business/live/2026/may/08/oil-us-iran-ceasefire-uk-house-prices-food-prices-jobs-report-pound-bonds-elections-latest-news-updates",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "US consumer confidence hits record low as Americans fret about rising prices; jobs report beats forecasts – as it happened",
+      "text": "US consumer confidence hits record low as Americans fret about rising prices; jobs report beats forecasts – as it happened - Rolling coverage of the latest economic and financial news"
+    },
+    {
+      "n": 4,
+      "id": "business/2026/jun/17/federal-reserve-interest-rates",
+      "date": "2026-06-17",
+      "url": "https://www.theguardian.com/business/2026/jun/17/federal-reserve-interest-rates",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "Federal Reserve holds rates steady but signals possible hike before year’s end",
+      "text": "Federal Reserve holds rates steady but signals possible hike before year’s end - Open markets committee says ‘economic activity is expanding at a solid pace’ in first meeting under new chair Kevin Warsh"
+    },
+    {
+      "n": 5,
+      "id": "business/2026/may/13/kevin-warsh-federal-reserve-chair",
+      "date": "2026-05-13",
+      "url": "https://www.theguardian.com/business/2026/may/13/kevin-warsh-federal-reserve-chair",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "US Senate confirms Kevin Warsh as Federal Reserve chair, replacing Jerome Powell",
+      "text": "US Senate confirms Kevin Warsh as Federal Reserve chair, replacing Jerome Powell - Warsh will serve four-year term as chair, taking over amid rising inflation and pressure from Trump to lower rates"
+    },
+    {
+      "n": 6,
+      "id": "business/2026/apr/03/march-labor-market-jobs-report",
+      "date": "2026-04-03",
+      "url": "https://www.theguardian.com/business/2026/apr/03/march-labor-market-jobs-report",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "US jobs market surpassed expectations in March but February losses were worse than first reported",
+      "text": "US jobs market surpassed expectations in March but February losses were worse than first reported - Employers added 178,000 new jobs in March and unemployment rate fell to 4.3%, ahead of economists’ predictions"
+    },
+    {
+      "n": 7,
+      "id": "business/live/2026/jun/05/jet-fuel-europe-transport-chief-us-jobs-report-uk-house-prices-stock-markets-oil-live-news-updates",
+      "date": "2026-06-05",
+      "url": "https://www.theguardian.com/business/live/2026/jun/05/jet-fuel-europe-transport-chief-us-jobs-report-uk-house-prices-stock-markets-oil-live-news-updates",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "US job creation smashes forecasts in May, fuelling rate hike bets; ‘no jet fuel shortage in Europe’ – as it happened",
+      "text": "US job creation smashes forecasts in May, fuelling rate hike bets; ‘no jet fuel shortage in Europe’ – as it happened - Rolling coverage of the latest economic and financial news"
+    },
+    {
+      "n": 8,
+      "id": "business/live/2026/may/19/uk-wage-growth-unemployment-rate-markets-business-live-news",
+      "date": "2026-05-19",
+      "url": "https://www.theguardian.com/business/live/2026/may/19/uk-wage-growth-unemployment-rate-markets-business-live-news",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "UK wage growth slows and unemployment rate rises as companies react to Iran war – as it happened",
+      "text": "UK wage growth slows and unemployment rate rises as companies react to Iran war – as it happened - Jobless rate unexpectedly rises to 5% and employment falls by 100,000, biggest drop in six years; economists say June interest rate hike looks less likely"
+    }
+  ],
+  "text_block": "[1] (2026-06-05) US added 172,000 jobs in May as labor market shows signs of resilience - Government figures show unemployment rate at 4.3% amid rising inflation and economic uncertainty from Iran war\n[2] (2026-05-08) US added 115,000 jobs in April in surprise gain amid Iran war uncertainty - Unemployment remained steady at TK% as the US-Israel war on Iran continues to rattle the American economy\n[3] (2026-05-08) US consumer confidence hits record low as Americans fret about rising prices; jobs report beats forecasts – as it happened - Rolling coverage of the latest economic and financial news\n[4] (2026-06-17) Federal Reserve holds rates steady but signals possible hike before year’s end - Open markets committee says ‘economic activity is expanding at a solid pace’ in first meeting under new chair Kevin Warsh\n[5] (2026-05-13) US Senate confirms Kevin Warsh as Federal Reserve chair, replacing Jerome Powell - Warsh will serve four-year term as chair, taking over amid rising inflation and pressure from Trump to lower rates\n[6] (2026-04-03) US jobs market surpassed expectations in March but February losses were worse than first reported - Employers added 178,000 new jobs in March and unemployment rate fell to 4.3%, ahead of economists’ predictions\n[7] (2026-06-05) US job creation smashes forecasts in May, fuelling rate hike bets; ‘no jet fuel shortage in Europe’ – as it happened - Rolling coverage of the latest economic and financial news\n[8] (2026-05-19) UK wage growth slows and unemployment rate rises as companies react to Iran war – as it happened - Jobless rate unexpectedly rises to 5% and employment falls by 100,000, biggest drop in six years; economists say June interest rate hike looks less likely"
+}

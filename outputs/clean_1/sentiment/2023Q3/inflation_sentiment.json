@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2023Q3",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1_short.txt",
+    "prompt_sha256": "45b515c5bc1260b348c0f599beb22ec6b8ea9bebb3fc2571feb5bd5efd275ca1",
+    "input_file": "data/processed/agent_inputs/clean/2023Q3_inflation.json",
+    "cache_keys": [
+      "bcfd239d338d3a787ea91e7d4e3347a38070eed2df326aa37b4da21b19a23397"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:41:27Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 791,
+      "completion_tokens": 168
+    },
+    "latency_s": 55.06,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q3",
+    "inflation_pressure": -0.5,
+    "direction": "down",
+    "confidence": 0.7,
+    "key_drivers": [
+      "energy costs",
+      "wage increases"
+    ],
+    "evidence_article_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "rationale": "The recent articles suggest that inflation pressure may be easing in the US, with energy costs and wage increases contributing to a decrease in the year-on-year CPI inflation rate. While the confidence level is relatively high, the direction of price pressure is down, indicating a possible slowing of inflation."
+  }
+}

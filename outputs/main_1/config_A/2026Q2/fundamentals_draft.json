@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2026Q2",
+    "agent": "fundamentals_draft",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "d08d6bd528fb697604f902195535e25a6e94517597ff983321b4874659c8f158"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:17:02Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 646,
+      "completion_tokens": 162
+    },
+    "latency_s": 33.7,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q2",
+    "forecast": "down",
+    "probability_up": 0.3,
+    "allocation": "nominal_duration",
+    "rationale": "Although the Inflation Sentiment Agent suggests a slight increase in inflation pressure, its confidence level is lower than the Unemployment Sentiment Agent's. The Unemployment Sentiment Agent's implied inflation pressure is also negative, indicating a decrease in inflation pressure. Given the low confidence levels of both agents, I trust the Unemployment Sentiment Agent's view, which suggests a decrease in inflation pressure due to a tightening labour market. The labour-market link to prices is weak, and the Fed's actions are expected to keep inflation in check, supporting the forecast of a lower year-on-year CPI inflation rate in the next quarter."
+  }
+}

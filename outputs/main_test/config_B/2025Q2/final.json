@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q2",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2025Q2_fundamentals.json",
+    "cache_keys": [
+      "f74963706a57373307ca0bbe38375b6c10f1254084e509b391cb7a257f50b8e7"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:25:42Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1217,
+      "completion_tokens": 239
+    },
+    "latency_s": 30.24,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "forecast": "down",
+    "probability_up": 0.43,
+    "weight_on_sentiment": 0.43,
+    "weight_on_data": 0.57,
+    "allocation": "nominal_duration",
+    "rationale": "Taking into account the objections from the sentiment agents, I have adjusted the weights to better reflect the conflicting signals. The Inflation Sentiment Agent's key drivers, tariffs and supply chain disruptions, are still a concern, but the Unemployment Sentiment Agent's labour market tightening signal is more indicative of a downward trend. The revised inflation pressure from the Inflation Sentiment Agent (-0.2) suggests a more nuanced view of the inflationary pressures, and the revised implied inflation pressure from the Unemployment Sentiment Agent (0.2) highlights the importance of the labour market indicators. The data still suggests that the inflation rate may be peaking, and the labour market indicators are more indicative of a downward trend. Therefore, I have increased the weight on the sentiment to 43% and decreased the weight on the data to 57% to reflect the more balanced view of the conflicting signals.",
+    "debate_round": true
+  }
+}

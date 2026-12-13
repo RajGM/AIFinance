@@ -1,0 +1,43 @@
+2026-12-13 18:03:59,256 INFO run_id=main_test profile=main quarters=2
+2026-12-13 18:04:04,223 INFO === stage run_sentiment ===
+2026-12-13 18:04:04,224 INFO run_sentiment[main_test]: 4 of 4 agent-quarters to do
+2026-12-13 18:04:04,224 INFO sentiment 2023Q1 inflation_sentiment (1/4, ETA n/a)
+2026-12-13 18:07:28,976 DEBUG call inflation_sentiment 2023Q1 shared attempt=1 hit=False parse_ok=True tok=4086/209 204.7s
+2026-12-13 18:07:28,978 INFO sentiment 2023Q1 unemployment_sentiment (2/4, ETA 10 min)
+2026-12-13 18:10:42,878 DEBUG call unemployment_sentiment 2023Q1 shared attempt=1 hit=False parse_ok=True tok=4146/130 193.9s
+2026-12-13 18:10:42,880 INFO sentiment 2025Q2 inflation_sentiment (3/4, ETA 7 min)
+2026-12-13 18:13:56,394 DEBUG call inflation_sentiment 2025Q2 shared attempt=1 hit=False parse_ok=True tok=4010/216 193.5s
+2026-12-13 18:13:56,394 INFO sentiment 2025Q2 unemployment_sentiment (4/4, ETA 3 min)
+2026-12-13 18:16:57,882 DEBUG call unemployment_sentiment 2025Q2 shared attempt=1 hit=False parse_ok=True tok=4015/156 181.5s
+2026-12-13 18:16:57,884 INFO DONE {'done': 4, 'skipped': 0, 'failed': 0}
+2026-12-13 18:16:57,886 INFO SUMMARY main_test: done {'A': 0, 'B': 0} of 2; failures logged 0; LLM calls 4 (cache hits 0, live 4); total LLM time 774s; mean latency 193.4s; parse failures 0
+2026-12-13 18:16:57,888 INFO finished in 778s
+2026-12-13 18:19:15,774 INFO run_id=main_test profile=main quarters=2
+2026-12-13 18:19:20,936 INFO === stage run_fundamentals ===
+2026-12-13 18:19:20,936 INFO run_fundamentals[main_test]: done A=0, B=0 of 2 quarters per config
+2026-12-13 18:19:20,938 INFO fundamentals 2023Q1 config A
+2026-12-13 18:19:53,147 DEBUG call fundamentals_draft 2023Q1 A attempt=1 hit=False parse_ok=True tok=557/129 32.2s
+2026-12-13 18:20:12,212 DEBUG call debate_inflation 2023Q1 A attempt=1 hit=False parse_ok=True tok=437/55 19.1s
+2026-12-13 18:20:31,088 DEBUG call debate_unemployment 2023Q1 A attempt=1 hit=False parse_ok=True tok=444/53 18.9s
+2026-12-13 18:20:50,414 DEBUG call fundamentals_final 2023Q1 A attempt=1 hit=False parse_ok=True tok=823/148 19.3s
+2026-12-13 18:20:50,428 INFO fundamentals 2025Q2 config A
+2026-12-13 18:21:28,347 DEBUG call fundamentals_draft 2025Q2 A attempt=1 hit=False parse_ok=True tok=628/171 37.9s
+2026-12-13 18:21:52,530 DEBUG call debate_inflation 2025Q2 A attempt=1 hit=False parse_ok=True tok=524/79 24.2s
+2026-12-13 18:22:16,344 DEBUG call debate_unemployment 2025Q2 A attempt=1 hit=False parse_ok=True tok=512/93 23.8s
+2026-12-13 18:22:43,638 DEBUG call fundamentals_final 2025Q2 A attempt=1 hit=False parse_ok=True tok=1000/195 27.3s
+2026-12-13 18:22:43,639 INFO fundamentals 2023Q1 config B
+2026-12-13 18:23:22,424 DEBUG call fundamentals_draft 2023Q1 B attempt=1 hit=False parse_ok=True tok=775/195 38.8s
+2026-12-13 18:23:33,738 DEBUG call debate_inflation 2023Q1 B attempt=1 hit=False parse_ok=True tok=501/101 11.3s
+2026-12-13 18:23:45,648 DEBUG call debate_unemployment 2023Q1 B attempt=1 hit=False parse_ok=True tok=508/93 11.9s
+2026-12-13 18:24:14,899 DEBUG call fundamentals_final 2023Q1 B attempt=1 hit=False parse_ok=True tok=1191/201 29.2s
+2026-12-13 18:24:14,901 INFO fundamentals 2025Q2 config B
+2026-12-13 18:24:51,318 DEBUG call fundamentals_draft 2025Q2 B attempt=1 hit=False parse_ok=True tok=846/183 36.4s
+2026-12-13 18:25:02,240 DEBUG call debate_inflation 2025Q2 B attempt=1 hit=False parse_ok=True tok=542/83 10.9s
+2026-12-13 18:25:12,344 DEBUG call debate_unemployment 2025Q2 B attempt=1 hit=False parse_ok=True tok=530/70 10.1s
+2026-12-13 18:25:42,592 DEBUG call fundamentals_final 2025Q2 B attempt=1 hit=False parse_ok=True tok=1217/239 30.2s
+2026-12-13 18:25:42,592 INFO DONE {'done': 4, 'skipped': 0, 'failed': 0}
+2026-12-13 18:25:42,611 INFO SUMMARY main_test: done {'A': 2, 'B': 2} of 2; failures logged 0; LLM calls 16 (cache hits 0, live 16); total LLM time 382s; mean latency 23.8s; parse failures 0
+2026-12-13 18:25:42,612 INFO finished in 386s
+2026-12-13 18:26:11,005 INFO backtest[main_test]: wrote results/main_test (7 strategies)
+2026-12-13 18:27:15,932 INFO backtest[main_test]: wrote results/main_test (7 strategies)
+2026-12-13 18:27:20,551 INFO figures[main_test]: wrote D:\AIFinance\results\main_test\figures

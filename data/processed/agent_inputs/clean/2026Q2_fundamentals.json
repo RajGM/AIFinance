@@ -1,0 +1,26 @@
+{
+  "profile": "clean",
+  "quarter": "2026Q2",
+  "agent": "fundamentals",
+  "built_at": "2026-12-13T20:35:35Z",
+  "note": "Only observations dated on or before the end of the quarter. No t+1 values.",
+  "table": {
+    "quarter": "2026Q2",
+    "months": [
+      "Apr 2026",
+      "May 2026",
+      "Jun 2026"
+    ],
+    "pi_t": 3.8,
+    "pi_t_minus_1": 2.7,
+    "delta_pi": 1.1,
+    "monthly_yoy": [
+      3.78,
+      4.17,
+      3.46
+    ],
+    "u_t": 4.27,
+    "du_t": -0.07
+  },
+  "table_text": "OFFICIAL US DATA (FRED) AVAILABLE AT THE END OF 2026Q2\n- CPI inflation, year-on-year, quarterly average, 2026Q2 (pi_t): 3.80%\n- Previous quarter (pi_t-1): 2.70%\n- Change in the inflation rate this quarter (pi_t - pi_t-1): +1.10 pp\n- Last three monthly CPI year-on-year readings: Apr 2026: 3.78%, May 2026: 4.17%, Jun 2026: 3.46%\n- Unemployment rate, quarterly average (u_t): 4.27%\n- Change in unemployment rate this quarter (du_t): -0.07 pp"
+}

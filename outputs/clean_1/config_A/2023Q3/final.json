@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2023Q3",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1_short.txt",
+    "prompt_sha256": "0c6bdcbf86d74bef13fb8100e8680021841d626c883707cc96be081caa9eb52e",
+    "input_file": null,
+    "cache_keys": [
+      "3ea4b77ac8cb229b08ee2e8caf1f45ac344aa0cab5c0dc1a8aa96a0bac2b8166"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:05:18Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 510,
+      "completion_tokens": 144
+    },
+    "latency_s": 35.06,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q3",
+    "forecast": "down",
+    "probability_up": 0.5,
+    "allocation": "nominal_duration",
+    "rationale": "The Unemployment Sentiment Agent's signal suggests that the US labour market is tightening, which could lead to higher inflation in the next quarter. While the Inflation Sentiment Agent's signal indicates that inflation pressure may be easing, the confidence level is relatively low and the direction of price pressure is down, which suggests a possible slowing of inflation. Therefore, I allocate my capital to nominal duration assets.",
+    "debate_round": false
+  }
+}

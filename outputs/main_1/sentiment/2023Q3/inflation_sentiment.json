@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q3",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "3fb9d249af343c8d501ad4805025c55572d35f5fe467d912fbb19c0229b95ad1",
+    "input_file": "data/processed/agent_inputs/main/2023Q3_inflation.json",
+    "cache_keys": [
+      "11ad52a4725bad497c58b7a35679711ce37c1b356549de82643d83d75c805f84"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:42:30Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4068,
+      "completion_tokens": 102
+    },
+    "latency_s": 184.23,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q3",
+    "sub_answers": [
+      "easing",
+      "holding",
+      "no"
+    ],
+    "inflation_pressure": 0.2,
+    "direction": "down",
+    "confidence": 0.6,
+    "key_drivers": [
+      "easing inflation",
+      "Federal Reserve holding rates"
+    ],
+    "evidence_article_ids": [
+      2,
+      10
+    ],
+    "rationale": "US inflation is easing, and the Federal Reserve is holding rates, indicating a decrease in price pressure."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2025Q3",
+  "agent": "inflation",
+  "query": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+  "window": [
+    "2025-07-01",
+    "2025-09-30"
+  ],
+  "built_at": "2026-12-13T20:35:29Z",
+  "counts": {
+    "total_available": 637,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 13,
+    "dropped_no_us_marker": 4,
+    "n_after_filter": 83,
+    "n_given_to_agent": 8,
+    "date_min": "2025-07-01",
+    "date_max": "2025-09-17"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2025/sep/17/us-federal-reserve-interest-rates-jerome-powell",
+      "date": "2025-09-17",
+      "url": "https://www.theguardian.com/business/2025/sep/17/us-federal-reserve-interest-rates-jerome-powell",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "Federal Reserve cuts US interest rates for first time since December",
+      "text": "Federal Reserve cuts US interest rates for first time since December - Central bank moves to set rates at range between 4 and 4.25% but decision unlikely to satisfy Donald Trump"
+    },
+    {
+      "n": 2,
+      "id": "business/2025/apr/21/explainer-trump-powell-federal-reserve-chair",
+      "date": "2025-07-19",
+      "url": "https://www.theguardian.com/business/2025/apr/21/explainer-trump-powell-federal-reserve-chair",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "Can Trump fire Federal Reserve chair Jerome Powell?",
+      "text": "Can Trump fire Federal Reserve chair Jerome Powell? - The US president and the man he appointed to head the central bank are at loggerheads over interest rates"
+    },
+    {
+      "n": 3,
+      "id": "business/2025/aug/25/trump-federal-reserve-lisa-cook-explained",
+      "date": "2025-08-26",
+      "url": "https://www.theguardian.com/business/2025/aug/25/trump-federal-reserve-lisa-cook-explained",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "What Trump’s move to fire Fed governor means for central bank’s independence",
+      "text": "What Trump’s move to fire Fed governor means for central bank’s independence - The US president has said he is firing Lisa Cook over mortgage fraud allegations – a move experts view as a means to exert more control"
+    },
+    {
+      "n": 4,
+      "id": "business/2025/sep/11/us-inflation-august-trump-tariffs",
+      "date": "2025-09-11",
+      "url": "https://www.theguardian.com/business/2025/sep/11/us-inflation-august-trump-tariffs",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "US inflation rises in August as firms pass Trump tariffs cost on to consumers",
+      "text": "US inflation rises in August as firms pass Trump tariffs cost on to consumers - New CPI update shows prices increased 2.9% over the last year, but Wall Street optimistic Fed will cut interest rates"
+    },
+    {
+      "n": 5,
+      "id": "us-news/2025/jul/19/trump-inflation-tariffs-fed-powell",
+      "date": "2025-07-19",
+      "url": "https://www.theguardian.com/us-news/2025/jul/19/trump-inflation-tariffs-fed-powell",
+      "section": "us-news",
+      "guardian_rank": 5,
+      "headline": "Are US tariffs starting to bite? Trump, in denial over rising prices, targets Fed chief Powell",
+      "text": "Are US tariffs starting to bite? Trump, in denial over rising prices, targets Fed chief Powell - The White House is trying to drive out the Federal Reserve chair. Critics warn it would be a costly bid to pass the buck"
+    },
+    {
+      "n": 6,
+      "id": "business/live/2025/sep/17/federal-reserve-interest-rate-decision-jerome-powell-trump",
+      "date": "2025-09-17",
+      "url": "https://www.theguardian.com/business/live/2025/sep/17/federal-reserve-interest-rate-decision-jerome-powell-trump",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "Federal Reserve cuts interest rates by a quarter point, for first time in nearly a year – as it happened",
+      "text": "Federal Reserve cuts interest rates by a quarter point, for first time in nearly a year – as it happened - Rates now stand at a range of 4% to 4.25% as reduction comes amid concern of political pressure on independent central bank from Trump"
+    },
+    {
+      "n": 7,
+      "id": "us-news/2025/jul/01/federal-reserve-chair-blames-trump-tariffs-for-preventing-interest-rates-cut",
+      "date": "2025-07-01",
+      "url": "https://www.theguardian.com/us-news/2025/jul/01/federal-reserve-chair-blames-trump-tariffs-for-preventing-interest-rates-cut",
+      "section": "us-news",
+      "guardian_rank": 7,
+      "headline": "Federal Reserve chair blames Trump’s tariffs for preventing interest rate cuts",
+      "text": "Federal Reserve chair blames Trump’s tariffs for preventing interest rate cuts - Jerome Powell says inflationary impact of the president’s trade policies needs to be assessed before borrowing costs can be reduced"
+    },
+    {
+      "n": 8,
+      "id": "business/2025/jul/15/us-inflation-june-trump-tariffs",
+      "date": "2025-07-15",
+      "url": "https://www.theguardian.com/business/2025/jul/15/us-inflation-june-trump-tariffs",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "US inflation rose in June as Trump’s tariffs start to show in prices",
+      "text": "US inflation rose in June as Trump’s tariffs start to show in prices - Inflation remains far below the peaks seen three years ago, when price increases reached as high as 9%"
+    }
+  ],
+  "text_block": "[1] (2025-09-17) Federal Reserve cuts US interest rates for first time since December - Central bank moves to set rates at range between 4 and 4.25% but decision unlikely to satisfy Donald Trump\n[2] (2025-07-19) Can Trump fire Federal Reserve chair Jerome Powell? - The US president and the man he appointed to head the central bank are at loggerheads over interest rates\n[3] (2025-08-26) What Trump’s move to fire Fed governor means for central bank’s independence - The US president has said he is firing Lisa Cook over mortgage fraud allegations – a move experts view as a means to exert more control\n[4] (2025-09-11) US inflation rises in August as firms pass Trump tariffs cost on to consumers - New CPI update shows prices increased 2.9% over the last year, but Wall Street optimistic Fed will cut interest rates\n[5] (2025-07-19) Are US tariffs starting to bite? Trump, in denial over rising prices, targets Fed chief Powell - The White House is trying to drive out the Federal Reserve chair. Critics warn it would be a costly bid to pass the buck\n[6] (2025-09-17) Federal Reserve cuts interest rates by a quarter point, for first time in nearly a year – as it happened - Rates now stand at a range of 4% to 4.25% as reduction comes amid concern of political pressure on independent central bank from Trump\n[7] (2025-07-01) Federal Reserve chair blames Trump’s tariffs for preventing interest rate cuts - Jerome Powell says inflationary impact of the president’s trade policies needs to be assessed before borrowing costs can be reduced\n[8] (2025-07-15) US inflation rose in June as Trump’s tariffs start to show in prices - Inflation remains far below the peaks seen three years ago, when price increases reached as high as 9%"
+}

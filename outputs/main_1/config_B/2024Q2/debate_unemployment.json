@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q2",
+    "agent": "debate_unemployment",
+    "config": "B",
+    "prompt_file": "prompts/debate_unemployment_v1.txt",
+    "prompt_sha256": "97f29fb88629a81c626edb4670ebdab96eac53ccb324731e68bee63167749df5",
+    "input_file": null,
+    "cache_keys": [
+      "8120e016209ad81125e38f565bda7ccffd8e5f9c56bb6af71cd1164f44bd55a7"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:26:57Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 466,
+      "completion_tokens": 79
+    },
+    "latency_s": 10.23,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q2",
+    "agent": "unemployment_sentiment",
+    "agree": false,
+    "objection": "The draft over-weights the Inflation Sentiment Agent's view, under-weights the labour market loosening, and does not adequately capture the recent decline in monthly CPI readings.",
+    "revised_implied_inflation_pressure": -0.5
+  }
+}

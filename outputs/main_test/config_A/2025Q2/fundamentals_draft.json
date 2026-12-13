@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q2",
+    "agent": "fundamentals_draft",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "0d27fb45cc1f9cd7aa609878644af2fdc2579ba549711cc57184934964cd5b64"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:21:28Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 628,
+      "completion_tokens": 171
+    },
+    "latency_s": 37.92,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "forecast": "down",
+    "probability_up": 0.3,
+    "allocation": "nominal_duration",
+    "rationale": "Although the Inflation Sentiment Agent suggests inflation pressure is up, driven by tariffs and supply chain disruptions, the Unemployment Sentiment Agent indicates a loosening labour market, which could lead to lower inflation. The Unemployment Sentiment Agent's confidence is lower (0.5) compared to the Inflation Sentiment Agent (0.7), suggesting I trust the labour-market link to prices is weak. The labour-market link is also lagged, which further supports the down forecast. The Inflation Sentiment Agent's key drivers are persistent, but the Unemployment Sentiment Agent's key drivers suggest a potential slowdown in inflation."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q1",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2023Q1_fundamentals.json",
+    "cache_keys": [
+      "94519c70cde28587439bf19e6ace8bc6b923e424a5c6a6bd3d10b2a96b90638e"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:24:14Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1191,
+      "completion_tokens": 201
+    },
+    "latency_s": 29.24,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "forecast": "down",
+    "probability_up": 0.45,
+    "weight_on_sentiment": 0.55,
+    "weight_on_data": 0.45,
+    "allocation": "nominal_duration",
+    "rationale": "The Inflation Sentiment Agent's revised signal suggests a decrease in inflation pressure (-0.1), which is more in line with the official US CPI data. The Unemployment Sentiment Agent's revised implied inflation pressure is still high, but its objection highlights the need to consider the nuances of the labour market. The draft has taken these objections into account, and the revised forecast is down. The allocation remains nominal_duration, as the data suggests a decrease in inflation pressure, and the labour market is not yet showing signs of loosening. The weight on sentiment has been adjusted to reflect the Inflation Sentiment Agent's stronger signal, while the weight on data remains high due to the official US CPI data.",
+    "debate_round": true
+  }
+}

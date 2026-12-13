@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2026Q1",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1_short.txt",
+    "prompt_sha256": "45b515c5bc1260b348c0f599beb22ec6b8ea9bebb3fc2571feb5bd5efd275ca1",
+    "input_file": "data/processed/agent_inputs/clean/2026Q1_inflation.json",
+    "cache_keys": [
+      "e90cf58b03049d48d1004db7f755ac5760e917fd286efa2c08ed9a2a58f89cb3"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:00:26Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 729,
+      "completion_tokens": 200
+    },
+    "latency_s": 55.73,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q1",
+    "inflation_pressure": 0.5,
+    "direction": "up",
+    "confidence": 0.8,
+    "key_drivers": [
+      "presidential_pressure",
+      "tariffs"
+    ],
+    "evidence_article_ids": [
+      1,
+      3,
+      6,
+      7
+    ],
+    "rationale": "Recent news articles suggest that President Trump's pressure on the Federal Reserve to cut interest rates could lead to an increase in inflation, potentially pushing the year-on-year CPI inflation rate higher in the next quarter. The president's attacks on the central bank's independence and his nomination of a critic of the Fed's monetary policy may also contribute to this trend. However, the confidence in this prediction is relatively low due to the uncertainty surrounding the Fed's decision-making process."
+  }
+}

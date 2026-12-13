@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q2",
+    "agent": "fundamentals_draft",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2025Q2_fundamentals.json",
+    "cache_keys": [
+      "0a483cc59bcf1447f9e9830f288a7f2d9885cbad18b39559ba69fce50102ee16"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:24:51Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 846,
+      "completion_tokens": 183
+    },
+    "latency_s": 36.41,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "forecast": "down",
+    "probability_up": 0.33,
+    "weight_on_sentiment": 0.43,
+    "weight_on_data": 0.57,
+    "allocation": "nominal_duration",
+    "rationale": "Although the Inflation Sentiment Agent suggests higher inflation due to tariffs and supply chain disruptions, the Unemployment Sentiment Agent indicates a tightening labour market with a hiring slowdown, which could lead to lower inflation. The recent monthly CPI readings show a decrease in the year-on-year rate, and the change in the inflation rate this quarter is negative. The data suggests that the inflation rate may be peaking, and the labour market indicators are more indicative of a downward trend. The weights on sentiment and data are adjusted to reflect the conflicting signals, with a higher weight on the data indicating a stronger influence from the official numbers."
+  }
+}

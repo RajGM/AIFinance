@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q1",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2025Q1_fundamentals.json",
+    "cache_keys": [
+      "203c6979887dca6a3e6d0c56237a26c746ad327e779ede6f642849ee7bb4535f"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:32:02Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1121,
+      "completion_tokens": 184
+    },
+    "latency_s": 26.52,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q1",
+    "forecast": "down",
+    "probability_up": 0.45,
+    "weight_on_sentiment": 0.55,
+    "weight_on_data": 0.45,
+    "allocation": "nominal_duration",
+    "rationale": "The revised inflation pressure from the Inflation Sentiment Agent (-0.2) is still negative, but the revised implied inflation pressure from the Unemployment Sentiment Agent (-0.8) is more extreme. However, the weight on data remains higher due to the official US CPI data, which provides a clear picture of the current inflation rate. The labour market loosening narrative from the Unemployment Sentiment Agent is now more prominent, suggesting a stronger case for a lower inflation forecast. The revised forecast reflects a greater weight on the Unemployment Sentiment Agent's concerns, but still acknowledges the uncertainty around the economic outlook.",
+    "debate_round": true
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q2",
+    "agent": "debate_unemployment",
+    "config": "A",
+    "prompt_file": "prompts/debate_unemployment_v1.txt",
+    "prompt_sha256": "97f29fb88629a81c626edb4670ebdab96eac53ccb324731e68bee63167749df5",
+    "input_file": null,
+    "cache_keys": [
+      "331517119cd1d4bb3e342baf688fb98bc954a9204d30507d6a02a8a53f2ac892"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:11:17Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 461,
+      "completion_tokens": 68
+    },
+    "latency_s": 19.5,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "agent": "unemployment_sentiment",
+    "agree": true,
+    "objection": "The draft over-weights the Unemployment Sentiment Agent's lower confidence, potentially down-weighting the strength of the signal.",
+    "revised_implied_inflation_pressure": -0.8
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q1",
+    "agent": "fundamentals_draft",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "290cd1b603d60278122241c60985464cd1887cf0f0b2e2936083c7779d6db25b"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:56:05Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 554,
+      "completion_tokens": 177
+    },
+    "latency_s": 29.75,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "forecast": "down",
+    "probability_up": 0.3,
+    "allocation": "nominal_duration",
+    "rationale": "Although the Inflation Sentiment Agent suggests a slowdown in price pressures, the Unemployment Sentiment Agent indicates a tight labour market with rising inflationary pressures. However, the Inflation Sentiment Agent's confidence is lower (0.6 vs 0.8), and the labour-market link to prices is weak. I trust the Unemployment Sentiment Agent's stronger confidence and more direct indicators of inflationary pressures. The labour-market indicators suggest a tight labour market, which is more consistent with higher inflation, but the Inflation Sentiment Agent's overall tone suggests a slowdown. Therefore, I lean towards a lower inflation forecast, but with a relatively low probability."
+  }
+}

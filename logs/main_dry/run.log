@@ -1,0 +1,14 @@
+2026-12-13 18:27:37,357 INFO run_id=main_dry profile=main quarters=1 DRY-RUN
+2026-12-13 18:27:37,909 INFO === stage run_sentiment ===
+2026-12-13 18:27:37,909 INFO run_sentiment[main_dry]: 2 of 2 agent-quarters to do
+2026-12-13 18:27:37,909 INFO sentiment 2024Q3 inflation_sentiment (1/2, ETA n/a)
+2026-12-13 18:27:37,912 INFO sentiment 2024Q3 unemployment_sentiment (2/2, ETA n/a)
+2026-12-13 18:27:37,914 INFO SKIP {'done': 0, 'skipped': 0, 'failed': 0}
+2026-12-13 18:27:37,914 INFO finished in 0s
+2026-12-13 18:27:39,463 INFO run_id=main_dry profile=main quarters=1 DRY-RUN
+2026-12-13 18:27:39,944 INFO === stage run_fundamentals ===
+2026-12-13 18:27:39,945 INFO run_fundamentals[main_dry]: done A=0, B=0 of 1 quarters per config
+2026-12-13 18:27:39,946 INFO fundamentals 2024Q3 config A
+2026-12-13 18:27:39,950 INFO fundamentals 2024Q3 config B
+2026-12-13 18:27:39,953 INFO SKIP {'done': 0, 'skipped': 0, 'failed': 0}
+2026-12-13 18:27:39,954 INFO finished in 0s

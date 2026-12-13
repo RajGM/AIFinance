@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2025Q4",
+  "agent": "unemployment",
+  "query": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+  "window": [
+    "2025-10-01",
+    "2025-12-31"
+  ],
+  "built_at": "2026-12-13T20:35:34Z",
+  "counts": {
+    "total_available": 466,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 12,
+    "dropped_no_us_marker": 11,
+    "n_after_filter": 77,
+    "n_given_to_agent": 8,
+    "date_min": "2025-10-03",
+    "date_max": "2025-12-31"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/live/2025/dec/16/uk-jobs-market-unemployment-rises-wage-growth-slows-us-payrolls-economics-business-live-news-updates",
+      "date": "2025-12-16",
+      "url": "https://www.theguardian.com/business/live/2025/dec/16/uk-jobs-market-unemployment-rises-wage-growth-slows-us-payrolls-economics-business-live-news-updates",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "Unemployment rises in US and UK, adding to pressure to cut interest rates – as it happened",
+      "text": "Unemployment rises in US and UK, adding to pressure to cut interest rates – as it happened - Rolling coverage of the latest economic and financial news, as US non-farm payrolls rise by 64,000 in November but shrink by 105,000 in October"
+    },
+    {
+      "n": 2,
+      "id": "business/2025/nov/20/us-jobs-report-september-shutdown",
+      "date": "2025-11-20",
+      "url": "https://www.theguardian.com/business/2025/nov/20/us-jobs-report-september-shutdown",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "US added 119,000 jobs in September in report delayed by federal shutdown",
+      "text": "US added 119,000 jobs in September in report delayed by federal shutdown - Unemployment rate hits 4.4%, its highest level since 2021, and government has said no October report will be issued"
+    },
+    {
+      "n": 3,
+      "id": "business/2025/dec/16/jobs-report-october-november",
+      "date": "2025-12-16",
+      "url": "https://www.theguardian.com/business/2025/dec/16/jobs-report-october-november",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "US lost 105,000 jobs in October and added 64,000 in November, according to delayed data",
+      "text": "US lost 105,000 jobs in October and added 64,000 in November, according to delayed data - Data shows the headline unemployment rate continued to climb and hit 4.6%, a four-year high, last month"
+    },
+    {
+      "n": 4,
+      "id": "business/2025/nov/11/uk-unemployment-rises-budget-ons-jobs-hmrc",
+      "date": "2025-11-11",
+      "url": "https://www.theguardian.com/business/2025/nov/11/uk-unemployment-rises-budget-ons-jobs-hmrc",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "UK unemployment rises to 5%, the highest level in four years",
+      "text": "UK unemployment rises to 5%, the highest level in four years - ONS says jobs market worsening before budget, as HMRC reports falling number of workers on firms’ payrolls"
+    },
+    {
+      "n": 5,
+      "id": "business/live/2025/nov/20/markets-rally-nvidia-results-ai-bubble-us-jobs-report-ftse-pound-dollar-business-live-news",
+      "date": "2025-11-20",
+      "url": "https://www.theguardian.com/business/live/2025/nov/20/markets-rally-nvidia-results-ai-bubble-us-jobs-report-ftse-pound-dollar-business-live-news",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "US economy added more jobs than forecast in September, after shock losses in August – as it happened",
+      "text": "US economy added more jobs than forecast in September, after shock losses in August – as it happened - US non-farm payrolls rose by 119,000 in September, but new data also shows economy shed jobs in August"
+    },
+    {
+      "n": 6,
+      "id": "business/2025/oct/03/trump-shutdown-us-jobs-data",
+      "date": "2025-10-03",
+      "url": "https://www.theguardian.com/business/2025/oct/03/trump-shutdown-us-jobs-data",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "US ‘flying blind’ at critical moment for economy, experts warn, with no jobs data amid shutdown",
+      "text": "US ‘flying blind’ at critical moment for economy, experts warn, with no jobs data amid shutdown - Data was collected for closely-watched jobs report before shutdown, but Trump officials so far defy calls to publish it"
+    },
+    {
+      "n": 7,
+      "id": "business/2025/dec/28/2025-us-economy-in-charts",
+      "date": "2025-12-28",
+      "url": "https://www.theguardian.com/business/2025/dec/28/2025-us-economy-in-charts",
+      "section": "business",
+      "guardian_rank": 9,
+      "headline": "The 2025 US economy – in charts: rising prices, hiring slowdown, rollercoaster growth",
+      "text": "The 2025 US economy – in charts: rising prices, hiring slowdown, rollercoaster growth - Looking at the government’s own report cards, how did the US fare under the first year of Trumponomics 2.0?"
+    },
+    {
+      "n": 8,
+      "id": "business/2025/dec/31/federal-reserve-trump",
+      "date": "2025-12-31",
+      "url": "https://www.theguardian.com/business/2025/dec/31/federal-reserve-trump",
+      "section": "business",
+      "guardian_rank": 10,
+      "headline": "Fed up: inside Trump’s unprecedented bid to exert control over the US central bank",
+      "text": "Fed up: inside Trump’s unprecedented bid to exert control over the US central bank - The US president and his allies spent 2025 attacking the Federal Reserve amid a rollercoaster year for the US economy"
+    }
+  ],
+  "text_block": "[1] (2025-12-16) Unemployment rises in US and UK, adding to pressure to cut interest rates – as it happened - Rolling coverage of the latest economic and financial news, as US non-farm payrolls rise by 64,000 in November but shrink by 105,000 in October\n[2] (2025-11-20) US added 119,000 jobs in September in report delayed by federal shutdown - Unemployment rate hits 4.4%, its highest level since 2021, and government has said no October report will be issued\n[3] (2025-12-16) US lost 105,000 jobs in October and added 64,000 in November, according to delayed data - Data shows the headline unemployment rate continued to climb and hit 4.6%, a four-year high, last month\n[4] (2025-11-11) UK unemployment rises to 5%, the highest level in four years - ONS says jobs market worsening before budget, as HMRC reports falling number of workers on firms’ payrolls\n[5] (2025-11-20) US economy added more jobs than forecast in September, after shock losses in August – as it happened - US non-farm payrolls rose by 119,000 in September, but new data also shows economy shed jobs in August\n[6] (2025-10-03) US ‘flying blind’ at critical moment for economy, experts warn, with no jobs data amid shutdown - Data was collected for closely-watched jobs report before shutdown, but Trump officials so far defy calls to publish it\n[7] (2025-12-28) The 2025 US economy – in charts: rising prices, hiring slowdown, rollercoaster growth - Looking at the government’s own report cards, how did the US fare under the first year of Trumponomics 2.0?\n[8] (2025-12-31) Fed up: inside Trump’s unprecedented bid to exert control over the US central bank - The US president and his allies spent 2025 attacking the Federal Reserve amid a rollercoaster year for the US economy"
+}

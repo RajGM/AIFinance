@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2023Q1",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1_short.txt",
+    "prompt_sha256": "0c6bdcbf86d74bef13fb8100e8680021841d626c883707cc96be081caa9eb52e",
+    "input_file": null,
+    "cache_keys": [
+      "bf80ffd6b4c77345ba73f65f1d1182ae2666a3c4d9ce8ccf52d8c41b9849146b"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:04:03Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 554,
+      "completion_tokens": 170
+    },
+    "latency_s": 40.79,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "forecast": "up",
+    "probability_up": 0.8,
+    "allocation": "inflation_hedge",
+    "rationale": "The US year-on-year CPI inflation rate is expected to be higher next quarter than in 2023Q1, due to the Federal Reserve's rate hike and the ongoing banking crisis. The confidence in this prediction is high, based on the articles highlighting the slowdown in inflation and the potential for further rate hikes. The key drivers of this prediction are the Fed's monetary tightening and the banking turmoil, which are expected to continue to exert upward pressure on inflation.",
+    "debate_round": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2024Q3",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1_short.txt",
+    "prompt_sha256": "0c6bdcbf86d74bef13fb8100e8680021841d626c883707cc96be081caa9eb52e",
+    "input_file": null,
+    "cache_keys": [
+      "3f2f95a5ff6fe6b10ada0e902901cbb222a914b38c0cc9eb55f49d24bdeb5fa9"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:37:27Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 537,
+      "completion_tokens": 126
+    },
+    "latency_s": 35.26,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q3",
+    "forecast": "up",
+    "probability_up": 0.8,
+    "allocation": "inflation_hedge",
+    "rationale": "The Federal Reserve has cut interest rates for the first time in four years, signaling a shift in monetary policy towards easing. This, combined with recent softening of inflation, suggests that the pressure on prices may be easing. However, the confidence in this prediction is moderate due to the ongoing economic uncertainties.",
+    "debate_round": false
+  }
+}

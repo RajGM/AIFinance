@@ -1,0 +1,51 @@
+# Single source of truth for the whole project. Nothing is hard-coded in the scripts.
+period:
+  first_quarter: 2023Q1
+  last_quarter: 2026Q2
+  fetch_start: 2021-10-01        # lets YoY exist for Q1 2023 and one lag before it
+
+fred_series: [CPIAUCSL, UNRATE, T10YIE]
+
+guardian:
+  page_size: 50
+  max_pages: 2
+  sleep_seconds: 1
+  rate_limit_wait_seconds: 60
+  order_by: relevance
+  show_fields: "headline,trailText,bodyText,byline"
+  api_section_filter: false      # if true, also restrict the API request to the sections below
+  sections: [business, us-news, world, money]
+  us_markers: ["US", "U.S.", "America", "American", "Americans", "Fed", "Federal Reserve", "Powell", "BLS", "Wall Street", "United States"]
+  queries:
+    inflation: '(inflation OR "consumer prices" OR CPI OR "cost of living") AND (US OR "United States" OR "Federal Reserve" OR Fed)'
+    unemployment: '(unemployment OR jobless OR "jobs report" OR payrolls OR "labor market" OR "labour market" OR layoffs OR hiring) AND (US OR "United States" OR "Federal Reserve")'
+
+llm:
+  base_url_env: LLM_BASE_URL
+  base_url_default: http://localhost:11434/v1
+  api_key_env: LLM_API_KEY
+  temperature: 0
+  seed: 42
+  request_timeout_s: 900
+  max_retries: 3
+  retry_backoff_s: [10, 30, 60]
+  context_length: 8192           # must match OLLAMA_CONTEXT_LENGTH on the server
+
+profiles:
+  main:  {model: "llama3.2:3b",    max_articles: 15, body_words: 150, max_tokens: 500, debate: true,  configs: [A, B], prompt_variant: "", knowledge_cutoff: 2023Q4}
+  clean: {model: "llama2:7b-chat", max_articles: 8,  body_words: 0,   max_tokens: 300, debate: false, configs: [A],    prompt_variant: short, knowledge_cutoff: 2022Q3}
+  big:   {model: "llama3.1:8b",    max_articles: 15, body_words: 150, max_tokens: 500, debate: true,  configs: [A, B], prompt_variant: "", knowledge_cutoff: 2023Q4}
+
+prompts:
+  version: v1
+
+baselines:
+  rule_weights: {inflation_pressure: 0.6, implied_inflation_pressure: 0.4}
+
+backtest:
+  breakeven_series: T10YIE
+  periods_per_year: 4
+  rolling_window: 4
+
+leakage_probe:
+  quarters: [2023Q1, 2023Q3, 2024Q3, 2025Q2]

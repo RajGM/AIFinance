@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q3",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2024Q3_fundamentals.json",
+    "cache_keys": [
+      "8206c668d783ea6266a9312e39119bf993e2f620211e26e880f71b67c0accdc2"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:28:58Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1192,
+      "completion_tokens": 174
+    },
+    "latency_s": 28.65,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q3",
+    "forecast": "down",
+    "probability_up": 0.32,
+    "weight_on_sentiment": 0.68,
+    "weight_on_data": 0.32,
+    "allocation": "nominal_duration",
+    "rationale": "After considering the objections from the sentiment agents, I have adjusted the weights to better reflect the significance of the labour market data. The inflation_sentiment_agent's revised_inflation_pressure of 0.1 is incorporated, while the unemployment_sentiment_agent's revised_implied_inflation_pressure of -0.8 is taken into account. The labour market tightening is now given more weight, but the data and recent CPI readings are still considered. The forecast remains lower inflation in the next quarter, with a moderate weight on the data and a relatively low probability of an upside surprise.",
+    "debate_round": true
+  }
+}

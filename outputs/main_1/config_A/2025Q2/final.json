@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q2",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "b416bf0b84dabc30ddbca4fcff41c67e1af1d558861be2528d20b8688728909a"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:11:35Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 847,
+      "completion_tokens": 140
+    },
+    "latency_s": 18.1,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "forecast": "down",
+    "probability_up": 0.45,
+    "allocation": "nominal_duration",
+    "rationale": "Taking into account the objections, the Inflation Sentiment Agent's revised inflation pressure (-0.2) suggests a more nuanced view of the inflation drivers. The Unemployment Sentiment Agent's revised implied inflation pressure (-0.8) further supports a decrease in inflation pressure. Given the stronger signal from the Unemployment Agent and the revised inflation pressure, I trust the Unemployment Agent's signal more. The forecast remains down, but the probability of an increase in inflation pressure has increased to 45%.",
+    "debate_round": true
+  }
+}

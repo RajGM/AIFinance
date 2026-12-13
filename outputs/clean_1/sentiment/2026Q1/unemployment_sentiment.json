@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2026Q1",
+    "agent": "unemployment_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/unemployment_v1_short.txt",
+    "prompt_sha256": "4b6c3587e704b0ed31a0eb0914aadfc8aed28f5ca67c78351e884cc6ae17271c",
+    "input_file": "data/processed/agent_inputs/clean/2026Q1_unemployment.json",
+    "cache_keys": [
+      "c1d1f661f5a82e7081c09f511ba456b6ae871fddd9d886d84839a396c203c1dc"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:01:30Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 850,
+      "completion_tokens": 222
+    },
+    "latency_s": 63.65,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q1",
+    "labour_tightness": 0.5,
+    "implied_inflation_pressure": 0.7,
+    "direction": "up",
+    "confidence": 0.8,
+    "key_drivers": [
+      "jobs_report",
+      "unemployment_rate"
+    ],
+    "evidence_article_ids": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "rationale": "The US labour market is tightening, suggesting higher wages and services inflation in the near term. The unemployment rate dipped to 4.3% in January, and job openings dropped to a five-year low in December 2025. The miss in the US jobs report and the rise in the unemployment rate indicate a weakening in the labor market. The tightening labour market and the recent oil price shock are likely to lead to higher inflation in the next quarter."
+  }
+}

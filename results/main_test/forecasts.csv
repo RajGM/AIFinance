@@ -1,0 +1,15 @@
+quarter,profile,config,forecast,prob_up,allocation,actual_up,correct
+2023Q1,main,A,down,0.45,nominal_duration,False,True
+2025Q2,main,A,down,0.45,nominal_duration,True,False
+2023Q1,main,B,down,0.45,nominal_duration,False,True
+2025Q2,main,B,down,0.43,nominal_duration,True,False
+2023Q1,main,persistence,down,,nominal_duration,False,True
+2025Q2,main,persistence,down,,nominal_duration,True,False
+2023Q1,main,majority,up,,inflation_hedge,False,False
+2025Q2,main,majority,up,,inflation_hedge,True,True
+2023Q1,main,rule_sentiment,up,,inflation_hedge,False,False
+2025Q2,main,rule_sentiment,up,,inflation_hedge,True,True
+2023Q1,main,infl_signal,down,,nominal_duration,False,True
+2025Q2,main,infl_signal,up,,inflation_hedge,True,True
+2023Q1,main,unemp_signal,up,,inflation_hedge,False,False
+2025Q2,main,unemp_signal,down,,nominal_duration,True,False

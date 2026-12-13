@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2026Q2",
+  "agent": "inflation",
+  "query": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+  "window": [
+    "2026-04-01",
+    "2026-06-30"
+  ],
+  "built_at": "2026-12-13T20:35:30Z",
+  "counts": {
+    "total_available": 989,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 14,
+    "dropped_no_us_marker": 1,
+    "n_after_filter": 85,
+    "n_given_to_agent": 8,
+    "date_min": "2026-04-10",
+    "date_max": "2026-06-22"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2026/may/13/kevin-warsh-federal-reserve-chair",
+      "date": "2026-05-13",
+      "url": "https://www.theguardian.com/business/2026/may/13/kevin-warsh-federal-reserve-chair",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US Senate confirms Kevin Warsh as Federal Reserve chair, replacing Jerome Powell",
+      "text": "US Senate confirms Kevin Warsh as Federal Reserve chair, replacing Jerome Powell - Warsh will serve four-year term as chair, taking over amid rising inflation and pressure from Trump to lower rates"
+    },
+    {
+      "n": 2,
+      "id": "business/2026/jun/22/alan-greenspan-dies-aged-100",
+      "date": "2026-06-22",
+      "url": "https://www.theguardian.com/business/2026/jun/22/alan-greenspan-dies-aged-100",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "Alan Greenspan, longtime head of the US federal reserve, dies aged 100",
+      "text": "Alan Greenspan, longtime head of the US federal reserve, dies aged 100 - Greenspan served under the presidencies of Ronald Reagan, George HW Bush, Bill Clinton and George W Bush"
+    },
+    {
+      "n": 3,
+      "id": "business/2026/may/11/senate-kevin-warsh-federal-reserve-chair",
+      "date": "2026-05-11",
+      "url": "https://www.theguardian.com/business/2026/may/11/senate-kevin-warsh-federal-reserve-chair",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "US Senate expected to confirm Kevin Warsh as next Federal Reserve chair",
+      "text": "US Senate expected to confirm Kevin Warsh as next Federal Reserve chair - Warsh would succeed outgoing Fed chair Jerome Powell as Trump continues his push to influence the US central bank"
+    },
+    {
+      "n": 4,
+      "id": "business/2026/may/28/inflation-increased-april-iran-war-price-rises",
+      "date": "2026-05-28",
+      "url": "https://www.theguardian.com/business/2026/may/28/inflation-increased-april-iran-war-price-rises",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "US inflation rose at fastest pace in three years in April as Iran war hikes up prices",
+      "text": "US inflation rose at fastest pace in three years in April as Iran war hikes up prices - Americans are growing frustrated with Trump’s handling of the economy as cost of living soars ahead of midterms"
+    },
+    {
+      "n": 5,
+      "id": "business/2026/jun/17/federal-reserve-interest-rates",
+      "date": "2026-06-17",
+      "url": "https://www.theguardian.com/business/2026/jun/17/federal-reserve-interest-rates",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "Federal Reserve holds rates steady but signals possible hike before year’s end",
+      "text": "Federal Reserve holds rates steady but signals possible hike before year’s end - Open markets committee says ‘economic activity is expanding at a solid pace’ in first meeting under new chair Kevin Warsh"
+    },
+    {
+      "n": 6,
+      "id": "business/2026/apr/10/march-inflation-soars-iran-war-economy",
+      "date": "2026-04-10",
+      "url": "https://www.theguardian.com/business/2026/apr/10/march-inflation-soars-iran-war-economy",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "US inflation soars in March as war on Iran drives economy into uncertainty",
+      "text": "US inflation soars in March as war on Iran drives economy into uncertainty - Prices were up 3.3% over the year, adding to the unpredictability that first came with Trump tariffs"
+    },
+    {
+      "n": 7,
+      "id": "us-news/2026/may/22/trump-not-focused-on-economy-poll",
+      "date": "2026-05-22",
+      "url": "https://www.theguardian.com/us-news/2026/may/22/trump-not-focused-on-economy-poll",
+      "section": "us-news",
+      "guardian_rank": 7,
+      "headline": "Kevin Warsh sworn in as Fed chair as Trump faces backlash over economy",
+      "text": "Kevin Warsh sworn in as Fed chair as Trump faces backlash over economy - Former Wall Street banker takes over amid growing concern over cost of living and disapproval of Trump’s agenda"
+    },
+    {
+      "n": 8,
+      "id": "business/2026/may/12/us-inflation-april-iran-war",
+      "date": "2026-05-12",
+      "url": "https://www.theguardian.com/business/2026/may/12/us-inflation-april-iran-war",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "US inflation jumped to 3.8% in April as war with Iran continues to drive up prices",
+      "text": "US inflation jumped to 3.8% in April as war with Iran continues to drive up prices - Prices rose 3.8% over the last year, according to Bureau of Labor Statistics data, highest jump since 2023"
+    }
+  ],
+  "text_block": "[1] (2026-05-13) US Senate confirms Kevin Warsh as Federal Reserve chair, replacing Jerome Powell - Warsh will serve four-year term as chair, taking over amid rising inflation and pressure from Trump to lower rates\n[2] (2026-06-22) Alan Greenspan, longtime head of the US federal reserve, dies aged 100 - Greenspan served under the presidencies of Ronald Reagan, George HW Bush, Bill Clinton and George W Bush\n[3] (2026-05-11) US Senate expected to confirm Kevin Warsh as next Federal Reserve chair - Warsh would succeed outgoing Fed chair Jerome Powell as Trump continues his push to influence the US central bank\n[4] (2026-05-28) US inflation rose at fastest pace in three years in April as Iran war hikes up prices - Americans are growing frustrated with Trump’s handling of the economy as cost of living soars ahead of midterms\n[5] (2026-06-17) Federal Reserve holds rates steady but signals possible hike before year’s end - Open markets committee says ‘economic activity is expanding at a solid pace’ in first meeting under new chair Kevin Warsh\n[6] (2026-04-10) US inflation soars in March as war on Iran drives economy into uncertainty - Prices were up 3.3% over the year, adding to the unpredictability that first came with Trump tariffs\n[7] (2026-05-22) Kevin Warsh sworn in as Fed chair as Trump faces backlash over economy - Former Wall Street banker takes over amid growing concern over cost of living and disapproval of Trump’s agenda\n[8] (2026-05-12) US inflation jumped to 3.8% in April as war with Iran continues to drive up prices - Prices rose 3.8% over the last year, according to Bureau of Labor Statistics data, highest jump since 2023"
+}

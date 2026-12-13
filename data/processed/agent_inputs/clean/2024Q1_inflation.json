@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2024Q1",
+  "agent": "inflation",
+  "query": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+  "window": [
+    "2024-01-01",
+    "2024-03-31"
+  ],
+  "built_at": "2026-12-13T20:35:27Z",
+  "counts": {
+    "total_available": 878,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 30,
+    "dropped_no_us_marker": 8,
+    "n_after_filter": 62,
+    "n_given_to_agent": 8,
+    "date_min": "2024-01-11",
+    "date_max": "2024-03-20"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2024/jan/11/us-inflation-rate-december-federal-reserve",
+      "date": "2024-01-11",
+      "url": "https://www.theguardian.com/business/2024/jan/11/us-inflation-rate-december-federal-reserve",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US inflation ticked up to 3.4% in December as policymakers mull rate cuts",
+      "text": "US inflation ticked up to 3.4% in December as policymakers mull rate cuts - Consumer price index exceeds economists’ expectations as Fed weighs when to start cutting borrowing costs"
+    },
+    {
+      "n": 2,
+      "id": "business/2024/jan/31/fed-interest-rates-decision",
+      "date": "2024-01-31",
+      "url": "https://www.theguardian.com/business/2024/jan/31/fed-interest-rates-decision",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "Federal Reserve continues to hold interest rates at 23-year high",
+      "text": "Federal Reserve continues to hold interest rates at 23-year high - Central bank said it was not appropriate to cut rates until it has ‘greater confidence that inflation is moving sustainably toward 2%’"
+    },
+    {
+      "n": 3,
+      "id": "business/2024/mar/20/uk-inflation-rate-falls-february-consumer-prices-index-cpi",
+      "date": "2024-03-20",
+      "url": "https://www.theguardian.com/business/2024/mar/20/uk-inflation-rate-falls-february-consumer-prices-index-cpi",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "UK inflation falls to 3.4% in February as food price rises slow",
+      "text": "UK inflation falls to 3.4% in February as food price rises slow - Decline in consumer prices index reading to more than two-year low adds to speculation of summer interest rate cut"
+    },
+    {
+      "n": 4,
+      "id": "business/live/2024/mar/12/uk-unemployment-rises-pay-growth-slows-competition-watchdog-launches-formal-investigation-vet-pricing-business-live",
+      "date": "2024-03-12",
+      "url": "https://www.theguardian.com/business/live/2024/mar/12/uk-unemployment-rises-pay-growth-slows-competition-watchdog-launches-formal-investigation-vet-pricing-business-live",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "US inflation unexpectedly rises to 3.2% in February; UK unemployment climbs – as it happened",
+      "text": "US inflation unexpectedly rises to 3.2% in February; UK unemployment climbs – as it happened - Stubborn US price growth suggests Federal Reserve won’t be in a rush to cut interest rates; UK wage growth slows more than expected while vacancies decline"
+    },
+    {
+      "n": 5,
+      "id": "business/2024/jan/17/uk-inflation-rise-complicates-outlook-on-interest-rates",
+      "date": "2024-01-17",
+      "url": "https://www.theguardian.com/business/2024/jan/17/uk-inflation-rise-complicates-outlook-on-interest-rates",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "UK inflation rise complicates outlook on interest rates",
+      "text": "UK inflation rise complicates outlook on interest rates - Surprise increase is blow to Bank of England’s fight against rising prices – but could be followed by falls"
+    },
+    {
+      "n": 6,
+      "id": "business/2024/mar/12/us-inflation-rate-february",
+      "date": "2024-03-12",
+      "url": "https://www.theguardian.com/business/2024/mar/12/us-inflation-rate-february",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "US inflation ticks up as Biden puts economy at heart of re-election bid",
+      "text": "US inflation ticks up as Biden puts economy at heart of re-election bid - Consumer price index rose at annual pace of 3.2% in February, up slightly from 3.1% the previous month"
+    },
+    {
+      "n": 7,
+      "id": "business/2024/feb/13/us-inflation-rate-january",
+      "date": "2024-02-13",
+      "url": "https://www.theguardian.com/business/2024/feb/13/us-inflation-rate-january",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "US inflation hotter than expected in January at 3.1%",
+      "text": "US inflation hotter than expected in January at 3.1% - While inflation has fallen sharply since peaking above 9% in June 2022, many are still feeling the pinch of high prices"
+    },
+    {
+      "n": 8,
+      "id": "business/2024/mar/20/federal-reserve-interest-rates",
+      "date": "2024-03-20",
+      "url": "https://www.theguardian.com/business/2024/mar/20/federal-reserve-interest-rates",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Fed leaves interest rates unchanged but signals three cuts this year",
+      "text": "Fed leaves interest rates unchanged but signals three cuts this year - Rates to stay at 25-year high of 5.25% to 5.5% as central bank says ‘inflation has eased over the past year but remains elevated’"
+    }
+  ],
+  "text_block": "[1] (2024-01-11) US inflation ticked up to 3.4% in December as policymakers mull rate cuts - Consumer price index exceeds economists’ expectations as Fed weighs when to start cutting borrowing costs\n[2] (2024-01-31) Federal Reserve continues to hold interest rates at 23-year high - Central bank said it was not appropriate to cut rates until it has ‘greater confidence that inflation is moving sustainably toward 2%’\n[3] (2024-03-20) UK inflation falls to 3.4% in February as food price rises slow - Decline in consumer prices index reading to more than two-year low adds to speculation of summer interest rate cut\n[4] (2024-03-12) US inflation unexpectedly rises to 3.2% in February; UK unemployment climbs – as it happened - Stubborn US price growth suggests Federal Reserve won’t be in a rush to cut interest rates; UK wage growth slows more than expected while vacancies decline\n[5] (2024-01-17) UK inflation rise complicates outlook on interest rates - Surprise increase is blow to Bank of England’s fight against rising prices – but could be followed by falls\n[6] (2024-03-12) US inflation ticks up as Biden puts economy at heart of re-election bid - Consumer price index rose at annual pace of 3.2% in February, up slightly from 3.1% the previous month\n[7] (2024-02-13) US inflation hotter than expected in January at 3.1% - While inflation has fallen sharply since peaking above 9% in June 2022, many are still feeling the pinch of high prices\n[8] (2024-03-20) Fed leaves interest rates unchanged but signals three cuts this year - Rates to stay at 25-year high of 5.25% to 5.5% as central bank says ‘inflation has eased over the past year but remains elevated’"
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q2",
+    "agent": "fundamentals_draft",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "c8ee7637b70b18384e8c351d3321bcce574d20fd68f017f3d66241ccbf7c8346"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:10:39Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 542,
+      "completion_tokens": 138
+    },
+    "latency_s": 25.87,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "forecast": "down",
+    "probability_up": 0.1,
+    "allocation": "nominal_duration",
+    "rationale": "The Unemployment Sentiment Agent's confidence is significantly lower than the Inflation Sentiment Agent's, indicating a potential disagreement. The Unemployment Agent's implied inflation pressure is also strongly negative, suggesting a decrease in inflation pressure. While the Inflation Agent mentions rising tariffs and wage pressures, the Unemployment Agent's labour market indicators suggest a cooling of wage growth, which could offset these pressures. Given the lower confidence of the Unemployment Agent, I trust its signal, and the forecast is down."
+  }
+}

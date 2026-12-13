@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q3",
+    "agent": "debate_unemployment",
+    "config": "B",
+    "prompt_file": "prompts/debate_unemployment_v1.txt",
+    "prompt_sha256": "97f29fb88629a81c626edb4670ebdab96eac53ccb324731e68bee63167749df5",
+    "input_file": null,
+    "cache_keys": [
+      "7ce394fe16a29196379b745e02c2d8a08c831ba3849316130a4b1a6d155fba50"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:28:30Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 495,
+      "completion_tokens": 104
+    },
+    "latency_s": 12.75,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q3",
+    "agent": "unemployment_sentiment",
+    "agree": true,
+    "objection": "The draft under-weights the labour market tightening aspect, which is a key driver of the earlier signal. The labour market cooling and interest rate cut are still relevant, but the draft seems to give more weight to the data and the recent CPI readings, which may not fully capture the sentiment agents' concerns.",
+    "revised_implied_inflation_pressure": -0.8
+  }
+}

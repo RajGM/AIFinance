@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2024Q2",
+  "agent": "inflation",
+  "query": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+  "window": [
+    "2024-04-01",
+    "2024-06-30"
+  ],
+  "built_at": "2026-12-13T20:35:27Z",
+  "counts": {
+    "total_available": 947,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 34,
+    "dropped_no_us_marker": 8,
+    "n_after_filter": 58,
+    "n_given_to_agent": 8,
+    "date_min": "2024-04-10",
+    "date_max": "2024-06-19"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2024/may/01/federal-reserve-interest-rates",
+      "date": "2024-05-01",
+      "url": "https://www.theguardian.com/business/2024/may/01/federal-reserve-interest-rates",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US Federal Reserve holds interest rates steady as inflation ticks up",
+      "text": "US Federal Reserve holds interest rates steady as inflation ticks up - Fed announces it will keep interest rates at 5.25% to 5.5% as rate of inflation remains above target of 2%"
+    },
+    {
+      "n": 2,
+      "id": "business/2024/apr/10/us-inflation-march-cpi",
+      "date": "2024-04-10",
+      "url": "https://www.theguardian.com/business/2024/apr/10/us-inflation-march-cpi",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "Stubborn US inflation dents hopes for imminent Fed interest rate cut",
+      "text": "Stubborn US inflation dents hopes for imminent Fed interest rate cut - The consumer-price index, driven by fuel and housing costs, rose 0.4% from February, higher than the 0.3% expected"
+    },
+    {
+      "n": 3,
+      "id": "business/article/2024/may/22/federal-reserve-inflation",
+      "date": "2024-05-22",
+      "url": "https://www.theguardian.com/business/article/2024/may/22/federal-reserve-inflation",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "Federal Reserve concerned over ‘lack of further progress’ in bid to tame inflation",
+      "text": "Federal Reserve concerned over ‘lack of further progress’ in bid to tame inflation - While price growth has fallen sharply, with April’s 3.4% lower than March’s 3.5%, it is still higher than Fed’s medium-term goal of 2%"
+    },
+    {
+      "n": 4,
+      "id": "business/article/2024/jun/12/inflation-economy-presidential-election",
+      "date": "2024-06-12",
+      "url": "https://www.theguardian.com/business/article/2024/jun/12/inflation-economy-presidential-election",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "Federal Reserve holds interest rates at two-decade high as it waits for inflation to cool",
+      "text": "Federal Reserve holds interest rates at two-decade high as it waits for inflation to cool - Instead of cutting rates, central bank keeps them between 5.25% and 5.5%, where they have been for nearly a year"
+    },
+    {
+      "n": 5,
+      "id": "business/article/2024/jun/19/inflation-eases-to-2-in-may-hitting-official-target-for-first-time-since-july-2021",
+      "date": "2024-06-19",
+      "url": "https://www.theguardian.com/business/article/2024/jun/19/inflation-eases-to-2-in-may-hitting-official-target-for-first-time-since-july-2021",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "Labour says pressure on family finances still acute as UK inflation falls to 2%",
+      "text": "Labour says pressure on family finances still acute as UK inflation falls to 2% - Rachel Reeves warns cost of living crisis is not over, as inflation hits official target for first time in three years"
+    },
+    {
+      "n": 6,
+      "id": "business/article/2024/may/15/us-inflation-drops-slightly",
+      "date": "2024-05-15",
+      "url": "https://www.theguardian.com/business/article/2024/may/15/us-inflation-drops-slightly",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "US inflation at 3.4% in April, dropping slightly from previous month",
+      "text": "US inflation at 3.4% in April, dropping slightly from previous month - Policymakers have been surprised by stubborn price growth, which they hoped to bring down to 2%, in recent months"
+    },
+    {
+      "n": 7,
+      "id": "business/article/2024/jun/16/struggle-to-damp-down-inflation-leaves-tories-election-hopes-high-and-dry",
+      "date": "2024-06-16",
+      "url": "https://www.theguardian.com/business/article/2024/jun/16/struggle-to-damp-down-inflation-leaves-tories-election-hopes-high-and-dry",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Struggle to damp down inflation leaves Tories’ election hopes high and dry",
+      "text": "Struggle to damp down inflation leaves Tories’ election hopes high and dry - An improving economy was supposed to boost Sunak’s campaign. But growth is flatlining, and there is little hope of an interest rate cut this week"
+    },
+    {
+      "n": 8,
+      "id": "business/2024/apr/12/bank-of-england-forecasts-undermined-by-out-of-date-methods-report-finds",
+      "date": "2024-04-12",
+      "url": "https://www.theguardian.com/business/2024/apr/12/bank-of-england-forecasts-undermined-by-out-of-date-methods-report-finds",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Bank of England forecasts undermined by out-of-date methods, report finds",
+      "text": "Bank of England forecasts undermined by out-of-date methods, report finds - Former US Fed boss Ben Bernanke criticises failure to admit mistakes and change course"
+    }
+  ],
+  "text_block": "[1] (2024-05-01) US Federal Reserve holds interest rates steady as inflation ticks up - Fed announces it will keep interest rates at 5.25% to 5.5% as rate of inflation remains above target of 2%\n[2] (2024-04-10) Stubborn US inflation dents hopes for imminent Fed interest rate cut - The consumer-price index, driven by fuel and housing costs, rose 0.4% from February, higher than the 0.3% expected\n[3] (2024-05-22) Federal Reserve concerned over ‘lack of further progress’ in bid to tame inflation - While price growth has fallen sharply, with April’s 3.4% lower than March’s 3.5%, it is still higher than Fed’s medium-term goal of 2%\n[4] (2024-06-12) Federal Reserve holds interest rates at two-decade high as it waits for inflation to cool - Instead of cutting rates, central bank keeps them between 5.25% and 5.5%, where they have been for nearly a year\n[5] (2024-06-19) Labour says pressure on family finances still acute as UK inflation falls to 2% - Rachel Reeves warns cost of living crisis is not over, as inflation hits official target for first time in three years\n[6] (2024-05-15) US inflation at 3.4% in April, dropping slightly from previous month - Policymakers have been surprised by stubborn price growth, which they hoped to bring down to 2%, in recent months\n[7] (2024-06-16) Struggle to damp down inflation leaves Tories’ election hopes high and dry - An improving economy was supposed to boost Sunak’s campaign. But growth is flatlining, and there is little hope of an interest rate cut this week\n[8] (2024-04-12) Bank of England forecasts undermined by out-of-date methods, report finds - Former US Fed boss Ben Bernanke criticises failure to admit mistakes and change course"
+}

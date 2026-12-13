@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q2",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2023Q2_fundamentals.json",
+    "cache_keys": [
+      "59ac396d0ba1d14e785f4c03e72e9870ac426725ff6eb30694d4b99c8fe6cca2"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:21:28Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1196,
+      "completion_tokens": 166
+    },
+    "latency_s": 27.88,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q2",
+    "forecast": "down",
+    "probability_up": 0.45,
+    "weight_on_sentiment": 0.55,
+    "weight_on_data": 0.45,
+    "allocation": "nominal_duration",
+    "rationale": "The revised objections from the sentiment agents highlight the need to balance their views with the data-driven approach. The inflation_sentiment_agent's revised inflation_pressure of 0.1 suggests a decrease in price pressure, while the unemployment_sentiment_agent's revised_implied_inflation_pressure of -0.2 indicates a cooling labour market with falling inflation. The data-driven approach now has a more balanced weight, with a 45% influence, which is more in line with the sentiment agents' revised views. The forecast remains",
+    "debate_round": true
+  }
+}

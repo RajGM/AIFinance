@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2024Q2",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1_short.txt",
+    "prompt_sha256": "45b515c5bc1260b348c0f599beb22ec6b8ea9bebb3fc2571feb5bd5efd275ca1",
+    "input_file": "data/processed/agent_inputs/clean/2024Q2_inflation.json",
+    "cache_keys": [
+      "ba9a2d040bf91944fe1b426196587c5fee9b9bbfd27e3550c8f0f331571e2841"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:47:09Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 783,
+      "completion_tokens": 188
+    },
+    "latency_s": 56.9,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q2",
+    "inflation_pressure": 0.4,
+    "direction": "up",
+    "confidence": 0.7,
+    "key_drivers": [
+      "fuel prices",
+      "housing costs"
+    ],
+    "evidence_article_ids": [
+      1,
+      2,
+      5,
+      6
+    ],
+    "rationale": "The recent inflation data suggests that the US Federal Reserve's efforts to tame inflation have been met with limited success. While the inflation rate has slowed slightly from the previous month, it remains above the Fed's target of 2%. The central bank has kept interest rates at a two-decade high, indicating that it is unlikely to cut rates anytime soon. This suggests that inflation pressure may continue to be a concern in the near term."
+  }
+}

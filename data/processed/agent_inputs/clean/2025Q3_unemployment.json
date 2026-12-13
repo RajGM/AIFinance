@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2025Q3",
+  "agent": "unemployment",
+  "query": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+  "window": [
+    "2025-07-01",
+    "2025-09-30"
+  ],
+  "built_at": "2026-12-13T20:35:34Z",
+  "counts": {
+    "total_available": 499,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 16,
+    "dropped_no_us_marker": 6,
+    "n_after_filter": 78,
+    "n_given_to_agent": 8,
+    "date_min": "2025-07-17",
+    "date_max": "2025-09-17"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/live/2025/sep/05/ons-crisis-retail-sales-error-uk-house-prices-record-high-us-jobs-report-business-live-news-updates",
+      "date": "2025-09-05",
+      "url": "https://www.theguardian.com/business/live/2025/sep/05/ons-crisis-retail-sales-error-uk-house-prices-record-high-us-jobs-report-business-live-news-updates",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US labor market ‘has headed off a cliff-edge’ with just 22,000 jobs added in August – as it happened",
+      "text": "US labor market ‘has headed off a cliff-edge’ with just 22,000 jobs added in August – as it happened - Disappointing US jobs report shows hiring slowed sharply this summer"
+    },
+    {
+      "n": 2,
+      "id": "business/2025/sep/05/august-us-jobs-report-explainer",
+      "date": "2025-09-05",
+      "url": "https://www.theguardian.com/business/2025/sep/05/august-us-jobs-report-explainer",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "Revisions and rising unemployment: what to know about the US jobs report",
+      "text": "Revisions and rising unemployment: what to know about the US jobs report - August’s report gave signs of a cooling labor market with negative job numbers for the first time since 2020 – here’s what we learned"
+    },
+    {
+      "n": 3,
+      "id": "business/2025/sep/17/us-federal-reserve-interest-rates-jerome-powell",
+      "date": "2025-09-17",
+      "url": "https://www.theguardian.com/business/2025/sep/17/us-federal-reserve-interest-rates-jerome-powell",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "Federal Reserve cuts US interest rates for first time since December",
+      "text": "Federal Reserve cuts US interest rates for first time since December - Central bank moves to set rates at range between 4 and 4.25% but decision unlikely to satisfy Donald Trump"
+    },
+    {
+      "n": 4,
+      "id": "business/2025/aug/22/federal-reserve-trump-rate-cuts",
+      "date": "2025-08-22",
+      "url": "https://www.theguardian.com/business/2025/aug/22/federal-reserve-trump-rate-cuts",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "Federal Reserve set to cut interest rates – but still Trump won’t be happy",
+      "text": "Federal Reserve set to cut interest rates – but still Trump won’t be happy - President has pressured Jay Powell to slash rates but central bank is trying to find right balance amid tariff tailspin"
+    },
+    {
+      "n": 5,
+      "id": "business/live/2025/jul/17/uk-labour-market-weakens-unemployment-rate-rises-wage-growth-slows-vacancies-payrolls-business-live-news-updates",
+      "date": "2025-07-17",
+      "url": "https://www.theguardian.com/business/live/2025/jul/17/uk-labour-market-weakens-unemployment-rate-rises-wage-growth-slows-vacancies-payrolls-business-live-news-updates",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "UK payrolls down by 178,000 over last year; Bundesbank chief defends central bank independence after Trump’s attacks on Powell – as it happened",
+      "text": "UK payrolls down by 178,000 over last year; Bundesbank chief defends central bank independence after Trump’s attacks on Powell – as it happened - UK company payrolls have fallen steadily in recent months, pushing unemployment rate to four-year high"
+    },
+    {
+      "n": 6,
+      "id": "business/2025/apr/21/explainer-trump-powell-federal-reserve-chair",
+      "date": "2025-07-19",
+      "url": "https://www.theguardian.com/business/2025/apr/21/explainer-trump-powell-federal-reserve-chair",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "Can Trump fire Federal Reserve chair Jerome Powell?",
+      "text": "Can Trump fire Federal Reserve chair Jerome Powell? - The US president and the man he appointed to head the central bank are at loggerheads over interest rates"
+    },
+    {
+      "n": 7,
+      "id": "business/live/2025/sep/17/federal-reserve-interest-rate-decision-jerome-powell-trump",
+      "date": "2025-09-17",
+      "url": "https://www.theguardian.com/business/live/2025/sep/17/federal-reserve-interest-rate-decision-jerome-powell-trump",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Federal Reserve cuts interest rates by a quarter point, for first time in nearly a year – as it happened",
+      "text": "Federal Reserve cuts interest rates by a quarter point, for first time in nearly a year – as it happened - Rates now stand at a range of 4% to 4.25% as reduction comes amid concern of political pressure on independent central bank from Trump"
+    },
+    {
+      "n": 8,
+      "id": "business/2025/sep/04/trump-bureau-labor-statistics-chief",
+      "date": "2025-09-04",
+      "url": "https://www.theguardian.com/business/2025/sep/04/trump-bureau-labor-statistics-chief",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Why Trump’s firing of the US jobs chief has economists worried",
+      "text": "Why Trump’s firing of the US jobs chief has economists worried - Economists warn credibility of Bureau of Labor Statistics at risk after Trump ousts commissioner over job numbers"
+    }
+  ],
+  "text_block": "[1] (2025-09-05) US labor market ‘has headed off a cliff-edge’ with just 22,000 jobs added in August – as it happened - Disappointing US jobs report shows hiring slowed sharply this summer\n[2] (2025-09-05) Revisions and rising unemployment: what to know about the US jobs report - August’s report gave signs of a cooling labor market with negative job numbers for the first time since 2020 – here’s what we learned\n[3] (2025-09-17) Federal Reserve cuts US interest rates for first time since December - Central bank moves to set rates at range between 4 and 4.25% but decision unlikely to satisfy Donald Trump\n[4] (2025-08-22) Federal Reserve set to cut interest rates – but still Trump won’t be happy - President has pressured Jay Powell to slash rates but central bank is trying to find right balance amid tariff tailspin\n[5] (2025-07-17) UK payrolls down by 178,000 over last year; Bundesbank chief defends central bank independence after Trump’s attacks on Powell – as it happened - UK company payrolls have fallen steadily in recent months, pushing unemployment rate to four-year high\n[6] (2025-07-19) Can Trump fire Federal Reserve chair Jerome Powell? - The US president and the man he appointed to head the central bank are at loggerheads over interest rates\n[7] (2025-09-17) Federal Reserve cuts interest rates by a quarter point, for first time in nearly a year – as it happened - Rates now stand at a range of 4% to 4.25% as reduction comes amid concern of political pressure on independent central bank from Trump\n[8] (2025-09-04) Why Trump’s firing of the US jobs chief has economists worried - Economists warn credibility of Bureau of Labor Statistics at risk after Trump ousts commissioner over job numbers"
+}

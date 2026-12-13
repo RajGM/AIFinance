@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q3",
+    "agent": "fundamentals_draft",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "ea3bee06402f34c6fb9b7f7b4061c6ee76a189eefe46411cd75fc588fd9b16fe"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:12:04Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 585,
+      "completion_tokens": 155
+    },
+    "latency_s": 29.35,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q3",
+    "forecast": "down",
+    "probability_up": 0.34,
+    "allocation": "nominal_duration",
+    "rationale": "Although the Inflation Sentiment Agent suggests a decrease in inflation pressure due to the Fed's decision to hold rates, the Unemployment Sentiment Agent indicates a loosening labour market, which would also reduce wage and price pressure. However, the Unemployment Sentiment Agent's confidence is slightly higher, suggesting that the labour market slowdown is a more significant concern. The agents' disagreement suggests that the labour-market link to prices is weak, and I trust the Unemployment Sentiment Agent's signal. The probability of up is lower than 0.5, indicating a more cautious forecast."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2026Q1",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "5e725c785645767cd8797652e32b84a686aa3f5d5346d3cb7a3f060bd62faa5b"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:16:28Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 907,
+      "completion_tokens": 213
+    },
+    "latency_s": 28.59,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q1",
+    "forecast": "down",
+    "probability_up": 0.46,
+    "allocation": "nominal_duration",
+    "rationale": "Taking into account the objections, I revise my forecast. The Inflation Sentiment Agent's signal is strengthened by the revised inflation_pressure of -0.2, which suggests a decrease in inflation pressure. The Unemployment Sentiment Agent's signal is also strengthened by the revised implied_inflation_pressure of -0.2, which suggests a decrease in inflation pressure. I trust the Unemployment Sentiment Agent's signal because it provides a more nuanced view of the labour market, which is a key driver of inflation. The labour-market link to prices is weak and lagged, and the Unemployment Sentiment Agent's confidence is lower. The Fed's tightening stance is still a consideration, but its impact may be less significant in the next quarter. The revised signals suggest a more balanced view of the economy, leading me to forecast a decrease in inflation pressure in the next quarter.",
+    "debate_round": true
+  }
+}

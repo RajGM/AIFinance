@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2024Q4",
+  "agent": "unemployment",
+  "query": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+  "window": [
+    "2024-10-01",
+    "2024-12-31"
+  ],
+  "built_at": "2026-12-13T20:35:33Z",
+  "counts": {
+    "total_available": 404,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 24,
+    "dropped_no_us_marker": 8,
+    "n_after_filter": 68,
+    "n_given_to_agent": 8,
+    "date_min": "2024-10-04",
+    "date_max": "2024-12-12"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/live/2024/dec/06/aviva-direct-line-thames-water-suez-covalis-us-non-farm-payrolls-nonfarm-jobs-numbers-ftse-100-business-live",
+      "date": "2024-12-06",
+      "url": "https://www.theguardian.com/business/live/2024/dec/06/aviva-direct-line-thames-water-suez-covalis-us-non-farm-payrolls-nonfarm-jobs-numbers-ftse-100-business-live",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "Investors up bets on Federal Reserve interest rate cut after US jobs data – as it happened",
+      "text": "Investors up bets on Federal Reserve interest rate cut after US jobs data – as it happened - Live, rolling coverage of business, economics and financial markets as American private sector adds 227,000 jobs in November"
+    },
+    {
+      "n": 2,
+      "id": "business/2024/oct/04/us-jobs-report-september",
+      "date": "2024-10-04",
+      "url": "https://www.theguardian.com/business/2024/oct/04/us-jobs-report-september",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "US adds over 250,000 jobs in September, defying fears of slowdown",
+      "text": "US adds over 250,000 jobs in September, defying fears of slowdown - Job creation unexpectedly accelerated in September as unemployment rate slipped to 4.1%"
+    },
+    {
+      "n": 3,
+      "id": "business/2024/dec/12/australia-unemployment-rate-november-abs-interest-rates-inflation",
+      "date": "2024-12-12",
+      "url": "https://www.theguardian.com/business/2024/dec/12/australia-unemployment-rate-november-abs-interest-rates-inflation",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "Fall in Australia’s unemployment rate sends dollar higher and stocks down, dimming hopes of interest rate cut",
+      "text": "Fall in Australia’s unemployment rate sends dollar higher and stocks down, dimming hopes of interest rate cut - ABS reveals robust labour market as jobless rate drops from 4.1% to 3.9%, its lowest since March"
+    },
+    {
+      "n": 4,
+      "id": "business/2024/dec/06/us-jobs-report-november",
+      "date": "2024-12-06",
+      "url": "https://www.theguardian.com/business/2024/dec/06/us-jobs-report-november",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "US adds 227,000 jobs in November as Fed expected to cut interest rates again",
+      "text": "US adds 227,000 jobs in November as Fed expected to cut interest rates again - Latest report follows October’s disappointing tally as Fed likely to cut interest rates for third time in 2024"
+    },
+    {
+      "n": 5,
+      "id": "business/2024/oct/31/us-inflation-report",
+      "date": "2024-10-31",
+      "url": "https://www.theguardian.com/business/2024/oct/31/us-inflation-report",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "US inflation falls to 2.1%, almost hitting Federal Reserve target",
+      "text": "US inflation falls to 2.1%, almost hitting Federal Reserve target - New figures could strengthen Harris’s pitch for presidency, even though half of voters believe US to be in recession"
+    },
+    {
+      "n": 6,
+      "id": "business/2024/nov/14/australia-unemployment-jobless-rate-october-2024-rba-interest-rates",
+      "date": "2024-11-14",
+      "url": "https://www.theguardian.com/business/2024/nov/14/australia-unemployment-jobless-rate-october-2024-rba-interest-rates",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "Steady Australian unemployment rate makes near-term interest cut unlikely",
+      "text": "Steady Australian unemployment rate makes near-term interest cut unlikely - The jobless rate in October was 4.1%, according to the Australian Bureau of Statistics"
+    },
+    {
+      "n": 7,
+      "id": "business/live/2024/oct/04/pound-worst-week-bank-of-england-us-dollar-jobs-report-business-live",
+      "date": "2024-10-04",
+      "url": "https://www.theguardian.com/business/live/2024/oct/04/pound-worst-week-bank-of-england-us-dollar-jobs-report-business-live",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Dollar strengthens after US beats forecasts with 254,000 new jobs in September – as it happened",
+      "text": "Dollar strengthens after US beats forecasts with 254,000 new jobs in September – as it happened - Rolling coverage of the latest economic and financial news"
+    },
+    {
+      "n": 8,
+      "id": "business/2024/dec/11/november-inflation-interest-rates",
+      "date": "2024-12-11",
+      "url": "https://www.theguardian.com/business/2024/dec/11/november-inflation-interest-rates",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Fed could cut interest rates again as US inflation barely moves in November",
+      "text": "Fed could cut interest rates again as US inflation barely moves in November - Federal reserve could cut rates for third time this year as prices rise 2.7% compared with a year before"
+    }
+  ],
+  "text_block": "[1] (2024-12-06) Investors up bets on Federal Reserve interest rate cut after US jobs data – as it happened - Live, rolling coverage of business, economics and financial markets as American private sector adds 227,000 jobs in November\n[2] (2024-10-04) US adds over 250,000 jobs in September, defying fears of slowdown - Job creation unexpectedly accelerated in September as unemployment rate slipped to 4.1%\n[3] (2024-12-12) Fall in Australia’s unemployment rate sends dollar higher and stocks down, dimming hopes of interest rate cut - ABS reveals robust labour market as jobless rate drops from 4.1% to 3.9%, its lowest since March\n[4] (2024-12-06) US adds 227,000 jobs in November as Fed expected to cut interest rates again - Latest report follows October’s disappointing tally as Fed likely to cut interest rates for third time in 2024\n[5] (2024-10-31) US inflation falls to 2.1%, almost hitting Federal Reserve target - New figures could strengthen Harris’s pitch for presidency, even though half of voters believe US to be in recession\n[6] (2024-11-14) Steady Australian unemployment rate makes near-term interest cut unlikely - The jobless rate in October was 4.1%, according to the Australian Bureau of Statistics\n[7] (2024-10-04) Dollar strengthens after US beats forecasts with 254,000 new jobs in September – as it happened - Rolling coverage of the latest economic and financial news\n[8] (2024-12-11) Fed could cut interest rates again as US inflation barely moves in November - Federal reserve could cut rates for third time this year as prices rise 2.7% compared with a year before"
+}

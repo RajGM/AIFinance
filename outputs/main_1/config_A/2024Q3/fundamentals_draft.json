@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q3",
+    "agent": "fundamentals_draft",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "f7bea918160605368ed262983594e73447bb785975249d20caf0f88fe8f24258"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:06:05Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 572,
+      "completion_tokens": 163
+    },
+    "latency_s": 28.59,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q3",
+    "forecast": "down",
+    "probability_up": 0.3,
+    "allocation": "nominal_duration",
+    "rationale": "Although the Inflation Sentiment Agent suggests a cooling inflation pressure, its confidence is lower (0.8) compared to the Unemployment Sentiment Agent (0.6). The Unemployment Sentiment Agent's implied inflation pressure is also more negative (-1.0) than the Inflation Sentiment Agent's (-0.2), indicating a stronger signal towards lower inflation. The labour-market link to prices is weak, but the Unemployment Sentiment Agent's confidence is higher, suggesting a more reliable signal. The Fed's accommodative stance and falling prices also support a lower inflation forecast."
+  }
+}

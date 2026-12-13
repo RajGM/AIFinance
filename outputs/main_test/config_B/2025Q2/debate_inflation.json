@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q2",
+    "agent": "debate_inflation",
+    "config": "B",
+    "prompt_file": "prompts/debate_inflation_v1.txt",
+    "prompt_sha256": "10bfaba17f10a352c95a8e4d7b28f85e201c38f60014997f382d6343a525e20a",
+    "input_file": null,
+    "cache_keys": [
+      "55a4c37476311cabae57caef94e5b2083d21c60d237af13fc7184f99e44117e9"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:25:02Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 542,
+      "completion_tokens": 83
+    },
+    "latency_s": 10.91,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "agent": "inflation_sentiment",
+    "agree": false,
+    "objection": "The draft under-weights the impact of the Inflation Sentiment Agent's key drivers, tariffs and supply chain disruptions, and over-weights the influence of the Unemployment Sentiment Agent's labour market indicators.",
+    "revised_inflation_pressure": -0.2
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q2",
+    "agent": "debate_unemployment",
+    "config": "A",
+    "prompt_file": "prompts/debate_unemployment_v1.txt",
+    "prompt_sha256": "97f29fb88629a81c626edb4670ebdab96eac53ccb324731e68bee63167749df5",
+    "input_file": null,
+    "cache_keys": [
+      "bba0d52fe0aafdebfb4013dfe38388b88a9c42c8587ab7beb2c0f900a1d4709e"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:05:13Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 477,
+      "completion_tokens": 97
+    },
+    "latency_s": 22.13,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q2",
+    "agent": "unemployment_sentiment",
+    "agree": false,
+    "objection": "Under-weights the labour market loosening aspect, which is a key driver of my signal. Also, the draft over-emphasizes the Inflation Sentiment Agent's confidence and signal, potentially down-weighting the Unemployment Sentiment Agent's contribution to the forecast.",
+    "revised_implied_inflation_pressure": -0.8
+  }
+}

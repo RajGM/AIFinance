@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2025Q1",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1_short.txt",
+    "prompt_sha256": "0c6bdcbf86d74bef13fb8100e8680021841d626c883707cc96be081caa9eb52e",
+    "input_file": null,
+    "cache_keys": [
+      "6302edd197957f885d9d7502d67fec4302a83780818f4843585612f94538f5b9"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:38:41Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 603,
+      "completion_tokens": 169
+    },
+    "latency_s": 36.79,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q1",
+    "forecast": "up",
+    "probability_up": 0.8,
+    "allocation": "inflation_hedge",
+    "rationale": "The US year-on-year CPI inflation rate is expected to increase in 2025Q2, driven by recent government policies and the ongoing trade war. While inflation has declined from its peak in 2022, it remains above the Federal Reserve's target rate of 2%, and the central bank is expected to keep interest rates low to support economic growth. However, the uncertainty surrounding the trade war and potential impact on inflation is high, leading to a lower level of confidence in the inflation outlook.",
+    "debate_round": false
+  }
+}

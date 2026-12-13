@@ -1,0 +1,26 @@
+{
+  "profile": "clean",
+  "quarter": "2025Q2",
+  "agent": "fundamentals",
+  "built_at": "2026-12-13T20:35:35Z",
+  "note": "Only observations dated on or before the end of the quarter. No t+1 values.",
+  "table": {
+    "quarter": "2025Q2",
+    "months": [
+      "Apr 2025",
+      "May 2025",
+      "Jun 2025"
+    ],
+    "pi_t": 2.46,
+    "pi_t_minus_1": 2.72,
+    "delta_pi": -0.26,
+    "monthly_yoy": [
+      2.33,
+      2.38,
+      2.68
+    ],
+    "u_t": 4.2,
+    "du_t": 0.07
+  },
+  "table_text": "OFFICIAL US DATA (FRED) AVAILABLE AT THE END OF 2025Q2\n- CPI inflation, year-on-year, quarterly average, 2025Q2 (pi_t): 2.46%\n- Previous quarter (pi_t-1): 2.72%\n- Change in the inflation rate this quarter (pi_t - pi_t-1): -0.26 pp\n- Last three monthly CPI year-on-year readings: Apr 2025: 2.33%, May 2025: 2.38%, Jun 2025: 2.68%\n- Unemployment rate, quarterly average (u_t): 4.20%\n- Change in unemployment rate this quarter (du_t): +0.07 pp"
+}

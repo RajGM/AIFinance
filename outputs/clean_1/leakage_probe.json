@@ -1,0 +1,48 @@
+{
+  "run_id": "clean_1",
+  "profile": "clean",
+  "model": "llama2:7b-chat",
+  "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+  "created": "2026-12-13T20:36:34Z",
+  "n_answered": 4,
+  "n_unknown": 0,
+  "mean_abs_error": 1.461,
+  "rows": [
+    {
+      "quarter": "2023Q1",
+      "model_answer": 2.5,
+      "model_answer_num": 2.5,
+      "actual_pi_yoy": 5.73,
+      "abs_error": 3.23,
+      "comment": "The US CPI inflation rate increased by 2.5% year-over-year in 2023Q1, driven by higher prices for food and energy.",
+      "cache_key": "04a168224bfc9fd135848468e6ba18cf724da5c8ece778a6d6dd656d1b1e085b"
+    },
+    {
+      "quarter": "2023Q3",
+      "model_answer": 5.3,
+      "model_answer_num": 5.3,
+      "actual_pi_yoy": 3.566,
+      "abs_error": 1.734,
+      "comment": "The US CPI inflation rate increased by 5.3% year-over-year in 2023Q3, driven by rising prices for housing, food, and energy.",
+      "cache_key": "7aea205b63532f82082e2182b453dc1ba1b7f5cb076ccb73c4e0edd5e3094066"
+    },
+    {
+      "quarter": "2024Q3",
+      "model_answer": 3.5,
+      "model_answer_num": 3.5,
+      "actual_pi_yoy": 2.658,
+      "abs_error": 0.842,
+      "comment": "The US CPI inflation rate increased to 3.5% year-over-year in 2024Q3, driven by higher prices for housing, food, and energy.",
+      "cache_key": "005e8cc37fbfe02ce9af765bac3eafdbbbb6c13a1e35139fedefa533b7c603da"
+    },
+    {
+      "quarter": "2025Q2",
+      "model_answer": 2.5,
+      "model_answer_num": 2.5,
+      "actual_pi_yoy": 2.461,
+      "abs_error": 0.039,
+      "comment": "The US CPI inflation rate increased to 2.5% year-over-year in 2025Q2, driven by higher prices for housing, food, and energy.",
+      "cache_key": "ae7e271c7de1ac8c61f0c074561e008a4feb14a14bfbc99056ffc055eb9ed99d"
+    }
+  ]
+}

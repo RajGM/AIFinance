@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q1",
+    "agent": "debate_unemployment",
+    "config": "B",
+    "prompt_file": "prompts/debate_unemployment_v1.txt",
+    "prompt_sha256": "97f29fb88629a81c626edb4670ebdab96eac53ccb324731e68bee63167749df5",
+    "input_file": null,
+    "cache_keys": [
+      "812492d52b18bfe029141a7fd18f5b8413d8c585a6f29ee6e37a9068e7e846d1"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:23:45Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 508,
+      "completion_tokens": 93
+    },
+    "latency_s": 11.91,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "agent": "unemployment_sentiment",
+    "agree": false,
+    "objection": "The draft under-weights the Unemployment Sentiment Agent's implied inflation pressure, which is high due to a tight labour market. The draft also over-weights the official US CPI data, which may not fully capture the nuances of the labour market.",
+    "revised_implied_inflation_pressure": 0.8
+  }
+}

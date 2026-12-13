@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q1",
+    "agent": "fundamentals_draft",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "2c86c69952ebe28a6f31ddc9488dfd430985b1e8fefa726e21941538b12131ec"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:09:11Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 571,
+      "completion_tokens": 149
+    },
+    "latency_s": 27.67,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q1",
+    "forecast": "down",
+    "probability_up": 0.32,
+    "allocation": "nominal_duration",
+    "rationale": "The Inflation Sentiment Agent is more confident (0.7 vs 0.2) and indicates a downward pressure on inflation, citing uncertainty and potential policy changes. The Unemployment Sentiment Agent also points to a loosening labour market, implying easing price pressure. Although the Inflation Sentiment Agent's drivers are more relevant, the Unemployment Sentiment Agent's confidence is lower, suggesting its signal should be weighted less. The overall forecast leans towards a decrease in inflation pressure, justifying a nominal_duration allocation."
+  }
+}

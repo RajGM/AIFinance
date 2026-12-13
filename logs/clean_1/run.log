@@ -1,0 +1,118 @@
+2026-12-13 20:35:17,937 INFO run_id=clean_1 profile=clean quarters=14
+2026-12-13 20:35:22,977 INFO === stage fetch_fred ===
+2026-12-13 20:35:24,104 INFO fetch_fred SKIP CPIAUCSL (snapshot exists)
+2026-12-13 20:35:24,105 INFO fetch_fred SKIP UNRATE (snapshot exists)
+2026-12-13 20:35:24,105 INFO fetch_fred SKIP T10YIE (snapshot exists)
+2026-12-13 20:35:24,210 WARNING quarter 2025Q4 has only 2 CPI months in FRED (averaged over available months)
+2026-12-13 20:35:24,211 WARNING quarter 2026Q4 has only 2 CPI months in FRED (averaged over available months)
+2026-12-13 20:35:24,211 INFO SKIP {'fetched': 0, 'skipped': 3}
+2026-12-13 20:35:24,211 INFO === stage fetch_guardian ===
+2026-12-13 20:35:24,768 INFO SKIP {'fetched': 0, 'skipped': 56, 'manifest_reconciled': 0}
+2026-12-13 20:35:24,769 INFO === stage build_inputs ===
+2026-12-13 20:35:47,449 INFO build_inputs[clean] inflation: retrieved 1400, after US filter 981, given to agent 112 (min per quarter 8)
+2026-12-13 20:35:47,450 INFO build_inputs[clean] unemployment: retrieved 1400, after US filter 983, given to agent 112 (min per quarter 8)
+2026-12-13 20:35:47,451 INFO DONE (rebuilt deterministically)
+2026-12-13 20:35:47,451 INFO === stage leakage_probe ===
+2026-12-13 20:36:12,162 DEBUG call leakage_probe 2023Q1 probe attempt=1 hit=False parse_ok=True tok=119/76 24.7s
+2026-12-13 20:36:19,284 DEBUG call leakage_probe 2023Q3 probe attempt=1 hit=False parse_ok=True tok=119/79 7.1s
+2026-12-13 20:36:26,495 DEBUG call leakage_probe 2024Q3 probe attempt=1 hit=False parse_ok=True tok=119/79 7.2s
+2026-12-13 20:36:34,773 DEBUG call leakage_probe 2025Q2 probe attempt=1 hit=False parse_ok=True tok=119/79 8.3s
+2026-12-13 20:36:34,774 INFO leakage_probe[clean_1]: answered 4/4, mean abs error 1.461
+2026-12-13 20:36:34,774 INFO === stage run_sentiment ===
+2026-12-13 20:36:34,775 INFO run_sentiment[clean_1]: 28 of 28 agent-quarters to do
+2026-12-13 20:36:34,775 INFO sentiment 2023Q1 inflation_sentiment (1/28, ETA 6 min)
+2026-12-13 20:37:36,466 DEBUG call inflation_sentiment 2023Q1 shared attempt=1 hit=False parse_ok=True tok=794/216 61.7s
+2026-12-13 20:37:36,468 INFO sentiment 2023Q1 unemployment_sentiment (2/28, ETA 10 min)
+2026-12-13 20:38:32,827 DEBUG call unemployment_sentiment 2023Q1 shared attempt=1 hit=False parse_ok=True tok=837/151 56.4s
+2026-12-13 20:38:32,828 INFO sentiment 2023Q2 inflation_sentiment (3/28, ETA 12 min)
+2026-12-13 20:39:26,699 DEBUG call inflation_sentiment 2023Q2 shared attempt=1 hit=False parse_ok=True tok=756/152 53.9s
+2026-12-13 20:39:26,700 INFO sentiment 2023Q2 unemployment_sentiment (4/28, ETA 13 min)
+2026-12-13 20:40:32,031 DEBUG call unemployment_sentiment 2023Q2 shared attempt=1 hit=False parse_ok=True tok=835/230 65.3s
+2026-12-13 20:40:32,032 INFO sentiment 2023Q3 inflation_sentiment (5/28, ETA 14 min)
+2026-12-13 20:41:27,097 DEBUG call inflation_sentiment 2023Q3 shared attempt=1 hit=False parse_ok=True tok=791/168 55.1s
+2026-12-13 20:41:27,098 INFO sentiment 2023Q3 unemployment_sentiment (6/28, ETA 14 min)
+2026-12-13 20:42:21,633 DEBUG call unemployment_sentiment 2023Q3 shared attempt=1 hit=False parse_ok=True tok=820/161 54.5s
+2026-12-13 20:42:21,640 INFO sentiment 2023Q4 inflation_sentiment (7/28, ETA 14 min)
+2026-12-13 20:43:11,796 DEBUG call inflation_sentiment 2023Q4 shared attempt=1 hit=False parse_ok=True tok=770/135 50.2s
+2026-12-13 20:43:11,798 INFO sentiment 2023Q4 unemployment_sentiment (8/28, ETA 14 min)
+2026-12-13 20:44:08,988 DEBUG call unemployment_sentiment 2023Q4 shared attempt=1 hit=False parse_ok=True tok=819/188 57.2s
+2026-12-13 20:44:08,990 INFO sentiment 2024Q1 inflation_sentiment (9/28, ETA 14 min)
+2026-12-13 20:45:07,410 DEBUG call inflation_sentiment 2024Q1 shared attempt=1 hit=False parse_ok=True tok=778/189 58.4s
+2026-12-13 20:45:07,411 INFO sentiment 2024Q1 unemployment_sentiment (10/28, ETA 14 min)
+2026-12-13 20:46:12,915 DEBUG call unemployment_sentiment 2024Q1 shared attempt=1 hit=False parse_ok=True tok=856/193 65.5s
+2026-12-13 20:46:12,918 INFO sentiment 2024Q2 inflation_sentiment (11/28, ETA 13 min)
+2026-12-13 20:47:09,827 DEBUG call inflation_sentiment 2024Q2 shared attempt=1 hit=False parse_ok=True tok=783/188 56.9s
+2026-12-13 20:47:09,830 INFO sentiment 2024Q2 unemployment_sentiment (12/28, ETA 13 min)
+2026-12-13 20:48:05,930 DEBUG call unemployment_sentiment 2024Q2 shared attempt=1 hit=False parse_ok=True tok=812/149 56.1s
+2026-12-13 20:48:05,931 INFO sentiment 2024Q3 inflation_sentiment (13/28, ETA 12 min)
+2026-12-13 20:49:03,956 DEBUG call inflation_sentiment 2024Q3 shared attempt=1 hit=False parse_ok=True tok=733/169 58.0s
+2026-12-13 20:49:03,960 INFO sentiment 2024Q3 unemployment_sentiment (14/28, ETA 12 min)
+2026-12-13 20:50:05,674 DEBUG call unemployment_sentiment 2024Q3 shared attempt=1 hit=False parse_ok=True tok=797/181 61.7s
+2026-12-13 20:50:05,676 INFO sentiment 2024Q4 inflation_sentiment (15/28, ETA 11 min)
+2026-12-13 20:51:00,778 DEBUG call inflation_sentiment 2024Q4 shared attempt=1 hit=False parse_ok=True tok=788/155 55.1s
+2026-12-13 20:51:00,780 INFO sentiment 2024Q4 unemployment_sentiment (16/28, ETA 10 min)
+2026-12-13 20:51:56,048 DEBUG call unemployment_sentiment 2024Q4 shared attempt=1 hit=False parse_ok=True tok=779/188 55.3s
+2026-12-13 20:51:56,050 INFO sentiment 2025Q1 inflation_sentiment (17/28, ETA 10 min)
+2026-12-13 20:52:52,393 DEBUG call inflation_sentiment 2025Q1 shared attempt=1 hit=False parse_ok=True tok=765/209 56.3s
+2026-12-13 20:52:52,396 INFO sentiment 2025Q1 unemployment_sentiment (18/28, ETA 9 min)
+2026-12-13 20:53:54,026 DEBUG call unemployment_sentiment 2025Q1 shared attempt=1 hit=False parse_ok=True tok=783/213 61.6s
+2026-12-13 20:53:54,029 INFO sentiment 2025Q2 inflation_sentiment (19/28, ETA 8 min)
+2026-12-13 20:54:48,372 DEBUG call inflation_sentiment 2025Q2 shared attempt=1 hit=False parse_ok=True tok=730/158 54.3s
+2026-12-13 20:54:48,374 INFO sentiment 2025Q2 unemployment_sentiment (20/28, ETA 7 min)
+2026-12-13 20:55:55,852 DEBUG call unemployment_sentiment 2025Q2 shared attempt=1 hit=False parse_ok=True tok=785/227 67.5s
+2026-12-13 20:55:55,855 INFO sentiment 2025Q3 inflation_sentiment (21/28, ETA 7 min)
+2026-12-13 20:56:52,156 DEBUG call inflation_sentiment 2025Q3 shared attempt=1 hit=False parse_ok=True tok=755/175 56.3s
+2026-12-13 20:56:52,159 INFO sentiment 2025Q3 unemployment_sentiment (22/28, ETA 6 min)
+2026-12-13 20:57:46,167 DEBUG call unemployment_sentiment 2025Q3 shared attempt=1 hit=False parse_ok=True tok=794/163 54.0s
+2026-12-13 20:57:46,168 INFO sentiment 2025Q4 inflation_sentiment (23/28, ETA 5 min)
+2026-12-13 20:58:33,811 DEBUG call inflation_sentiment 2025Q4 shared attempt=1 hit=False parse_ok=True tok=767/123 47.6s
+2026-12-13 20:58:33,812 INFO sentiment 2025Q4 unemployment_sentiment (24/28, ETA 4 min)
+2026-12-13 20:59:31,089 DEBUG call unemployment_sentiment 2025Q4 shared attempt=1 hit=False parse_ok=True tok=855/167 57.3s
+2026-12-13 20:59:31,090 INFO sentiment 2026Q1 inflation_sentiment (25/28, ETA 3 min)
+2026-12-13 21:00:26,834 DEBUG call inflation_sentiment 2026Q1 shared attempt=1 hit=False parse_ok=True tok=729/200 55.7s
+2026-12-13 21:00:26,835 INFO sentiment 2026Q1 unemployment_sentiment (26/28, ETA 3 min)
+2026-12-13 21:01:30,494 DEBUG call unemployment_sentiment 2026Q1 shared attempt=1 hit=False parse_ok=True tok=850/222 63.7s
+2026-12-13 21:01:30,495 INFO sentiment 2026Q2 inflation_sentiment (27/28, ETA 2 min)
+2026-12-13 21:02:21,749 DEBUG call inflation_sentiment 2026Q2 shared attempt=1 hit=False parse_ok=True tok=745/179 51.2s
+2026-12-13 21:02:21,757 INFO sentiment 2026Q2 unemployment_sentiment (28/28, ETA 1 min)
+2026-12-13 21:03:22,350 DEBUG call unemployment_sentiment 2026Q2 shared attempt=1 hit=False parse_ok=True tok=801/255 60.6s
+2026-12-13 21:03:22,356 INFO DONE {'done': 28, 'skipped': 0, 'failed': 0}
+2026-12-13 21:03:22,359 INFO === stage run_fundamentals ===
+2026-12-13 21:03:22,364 INFO run_fundamentals[clean_1]: done A=0 of 14 quarters per config
+2026-12-13 21:03:22,371 INFO fundamentals 2023Q1 config A
+2026-12-13 21:04:03,170 DEBUG call fundamentals_final 2023Q1 A attempt=1 hit=False parse_ok=True tok=554/170 40.8s
+2026-12-13 21:04:03,174 INFO fundamentals 2023Q2 config A
+2026-12-13 21:04:43,852 DEBUG call fundamentals_final 2023Q2 A attempt=1 hit=False parse_ok=True tok=572/171 40.7s
+2026-12-13 21:04:43,855 INFO fundamentals 2023Q3 config A
+2026-12-13 21:05:18,918 DEBUG call fundamentals_final 2023Q3 A attempt=1 hit=False parse_ok=True tok=510/144 35.1s
+2026-12-13 21:05:18,922 INFO fundamentals 2023Q4 config A
+2026-12-13 21:35:24,744 DEBUG call fundamentals_final 2023Q4 A attempt=1 hit=False parse_ok=True tok=513/101 1805.8s
+2026-12-13 21:35:24,752 INFO fundamentals 2024Q1 config A
+2026-12-13 21:36:17,884 DEBUG call fundamentals_final 2024Q1 A attempt=1 hit=False parse_ok=True tok=569/195 53.1s
+2026-12-13 21:36:17,889 INFO fundamentals 2024Q2 config A
+2026-12-13 21:36:52,551 DEBUG call fundamentals_final 2024Q2 A attempt=1 hit=False parse_ok=True tok=530/131 34.7s
+2026-12-13 21:36:52,554 INFO fundamentals 2024Q3 config A
+2026-12-13 21:37:27,824 DEBUG call fundamentals_final 2024Q3 A attempt=1 hit=False parse_ok=True tok=537/126 35.3s
+2026-12-13 21:37:27,828 INFO fundamentals 2024Q4 config A
+2026-12-13 21:38:04,483 DEBUG call fundamentals_final 2024Q4 A attempt=1 hit=False parse_ok=True tok=536/154 36.6s
+2026-12-13 21:38:04,486 INFO fundamentals 2025Q1 config A
+2026-12-13 21:38:41,278 DEBUG call fundamentals_final 2025Q1 A attempt=1 hit=False parse_ok=True tok=603/169 36.8s
+2026-12-13 21:38:41,282 INFO fundamentals 2025Q2 config A
+2026-12-13 21:39:24,134 DEBUG call fundamentals_final 2025Q2 A attempt=1 hit=False parse_ok=True tok=569/173 42.8s
+2026-12-13 21:39:24,138 INFO fundamentals 2025Q3 config A
+2026-12-13 21:40:07,349 DEBUG call fundamentals_final 2025Q3 A attempt=1 hit=False parse_ok=True tok=537/138 43.2s
+2026-12-13 21:40:07,352 INFO fundamentals 2025Q4 config A
+2026-12-13 21:40:44,165 DEBUG call fundamentals_final 2025Q4 A attempt=1 hit=False parse_ok=True tok=486/105 36.8s
+2026-12-13 21:40:44,170 INFO fundamentals 2026Q1 config A
+2026-12-13 21:41:29,420 DEBUG call fundamentals_final 2026Q1 A attempt=1 hit=False parse_ok=True tok=606/159 45.2s
+2026-12-13 21:41:29,423 INFO fundamentals 2026Q2 config A
+2026-12-13 21:42:12,051 DEBUG call fundamentals_final 2026Q2 A attempt=1 hit=False parse_ok=True tok=624/152 42.6s
+2026-12-13 21:42:12,054 INFO DONE {'done': 14, 'skipped': 0, 'failed': 0}
+2026-12-13 21:42:12,055 INFO === stage lexicon ===
+2026-12-13 21:43:40,898 INFO lexicon_score: 28 agent-quarters scored (finbert=True)
+2026-12-13 21:43:40,982 INFO === stage backtest ===
+2026-12-13 21:43:42,439 INFO backtest[clean_1]: wrote results/clean_1 (6 strategies)
+2026-12-13 21:43:42,450 INFO === stage figures ===
+2026-12-13 21:43:45,929 INFO figures[clean_1]: wrote D:\AIFinance\results\clean_1\figures
+2026-12-13 21:43:45,938 INFO SUMMARY clean_1: done {'A': 14} of 14; failures logged 0; LLM calls 46 (cache hits 0, live 46); total LLM time 3984s; mean latency 86.6s; parse failures 0
+2026-12-13 21:43:45,949 INFO finished in 4108s

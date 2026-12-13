@@ -1,0 +1,84 @@
+{
+  "run_id": "clean_1",
+  "profile": "clean",
+  "started": "2026-12-13T20:35:18Z",
+  "last_started": "2026-12-13T20:35:18Z",
+  "finished": "2026-12-13T21:43:45Z",
+  "git_commit": "d1a50b701040547cd3e8becf6e184effeee0f622",
+  "config_yaml_sha256": "46f9baf09df904204e8073d8dda6f1c5eb8e614d322b248d7298776d9d72089b",
+  "config_snapshot": {
+    "llm": {
+      "base_url_env": "LLM_BASE_URL",
+      "base_url_default": "http://localhost:11434/v1",
+      "api_key_env": "LLM_API_KEY",
+      "temperature": 0,
+      "seed": 42,
+      "request_timeout_s": 900,
+      "max_retries": 3,
+      "retry_backoff_s": [
+        10,
+        30,
+        60
+      ],
+      "context_length": 8192
+    },
+    "profile": {
+      "model": "llama2:7b-chat",
+      "max_articles": 8,
+      "body_words": 0,
+      "max_tokens": 300,
+      "debate": false,
+      "configs": [
+        "A"
+      ],
+      "prompt_variant": "short",
+      "knowledge_cutoff": "2022Q3"
+    },
+    "prompts": {
+      "version": "v1"
+    }
+  },
+  "models": {
+    "llama2:7b-chat": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962"
+  },
+  "ollama_version": "0.40.22",
+  "python": "3.15.2",
+  "packages": {
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "openai": "3.68.0",
+    "requests": "2.34.2",
+    "pyyaml": "6.0.4",
+    "python-dotenv": "1.2.4",
+    "tqdm": "4.70.1"
+  },
+  "machine": "Surface Laptop, Snapdragon X2 Plus (ARM64), 16 GB RAM, CPU only",
+  "prompt_files": {
+    "prompts/debate_inflation_v1.txt": "10bfaba17f10a352c95a8e4d7b28f85e201c38f60014997f382d6343a525e20a",
+    "prompts/debate_unemployment_v1.txt": "97f29fb88629a81c626edb4670ebdab96eac53ccb324731e68bee63167749df5",
+    "prompts/fundamentals_A_v1.txt": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "prompts/fundamentals_A_v1_short.txt": "0c6bdcbf86d74bef13fb8100e8680021841d626c883707cc96be081caa9eb52e",
+    "prompts/fundamentals_B_v1.txt": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "prompts/inflation_v1.txt": "3fb9d249af343c8d501ad4805025c55572d35f5fe467d912fbb19c0229b95ad1",
+    "prompts/inflation_v1_short.txt": "45b515c5bc1260b348c0f599beb22ec6b8ea9bebb3fc2571feb5bd5efd275ca1",
+    "prompts/unemployment_v1.txt": "5cfa9ea31e7cda2b3f92cf7a5177c3719e7d15c26a0cc5ded5ec7c613649b83e",
+    "prompts/unemployment_v1_short.txt": "4b6c3587e704b0ed31a0eb0914aadfc8aed28f5ca67c78351e884cc6ae17271c"
+  },
+  "data_manifest_sha256": "510659fdc221688564e18b7e5ff2698a86d512e829364e4d30320990bcc201e0",
+  "seed": 42,
+  "counts": {
+    "quarters_done_A": 14,
+    "quarters_total": 14,
+    "failures": 0
+  },
+  "llm_stats_last_session": {
+    "calls": 46,
+    "cache_hits": 0,
+    "live_calls": 46,
+    "llm_seconds": 3984.106750011444,
+    "parse_failures": 0,
+    "errors": 0
+  }
+}

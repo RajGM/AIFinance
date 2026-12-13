@@ -1,0 +1,27 @@
+{
+  "cache_key": "9e090af129d76e5fa0fefba0bff16d28ae0faf327c88dd26a2ecdd4f09edb213",
+  "model": "llama3.2:3b",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an economics knowledge test. Answer from memory only. If you do not know, say 'unknown'. Return ONLY a JSON object: {\"quarter\": \"...\", \"us_cpi_yoy_percent\": a number or \"unknown\", \"comment\": \"one short sentence\"}"
+      },
+      {
+        "role": "user",
+        "content": "What was the US CPI inflation rate year-on-year (percent, quarterly average) in 2025Q2? Answer with a number or 'unknown'."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 120
+  },
+  "raw_output": "{\"quarter\": \"2025Q2\", \"us_cpi_yoy_percent\": \"unknown\", \"comment\": \"No data available\"}",
+  "usage": {
+    "prompt_tokens": 111,
+    "completion_tokens": 29
+  },
+  "finish_reason": "stop",
+  "latency_s": 2.15,
+  "created": "2026-12-13T18:26:34Z"
+}

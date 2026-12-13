@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q2",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "2260542cbc613f0fbbc59ffaf3aeac77d2b99c2f33497ee43307793fb66cc428"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:05:37Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 918,
+      "completion_tokens": 160
+    },
+    "latency_s": 23.84,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q2",
+    "forecast": "down",
+    "probability_up": 0.4,
+    "allocation": "nominal_duration",
+    "rationale": "Taking into account the objections from both sentiment agents, I revise my forecast. The Inflation Sentiment Agent's revised inflation pressure of 0.2 suggests a moderate downward pressure on inflation, while the Unemployment Sentiment Agent's revised implied inflation pressure of -0.8 indicates a stronger easing of inflationary pressures. Given the stronger signal from the Unemployment Sentiment Agent, I now trust their forecast. The forecast is 'down' because both agents agree on a downward pressure on inflation, indicating a decrease in inflationary pressures. The revised probability_up reflects a more balanced assessment of the two signals.",
+    "debate_round": true
+  }
+}

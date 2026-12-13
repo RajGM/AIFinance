@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2023Q2",
+  "agent": "inflation",
+  "query": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+  "window": [
+    "2023-04-01",
+    "2023-06-30"
+  ],
+  "built_at": "2026-12-13T20:35:25Z",
+  "counts": {
+    "total_available": 1084,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 31,
+    "dropped_no_us_marker": 9,
+    "n_after_filter": 60,
+    "n_given_to_agent": 8,
+    "date_min": "2023-04-12",
+    "date_max": "2023-06-24"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2023/jun/14/fed-interest-rate-pause-inflation",
+      "date": "2023-06-14",
+      "url": "https://www.theguardian.com/business/2023/jun/14/fed-interest-rate-pause-inflation",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "Federal Reserve officials announce pause in US interest-rate hikes",
+      "text": "Federal Reserve officials announce pause in US interest-rate hikes - Even with the pause, Fed officials suggest further increases may come depending on how close economy gets to 2% inflation target"
+    },
+    {
+      "n": 2,
+      "id": "business/live/2023/apr/12/elon-musk-twitter-roughly-break-even-painful-us-inflation-imf-business-live",
+      "date": "2023-04-12",
+      "url": "https://www.theguardian.com/business/live/2023/apr/12/elon-musk-twitter-roughly-break-even-painful-us-inflation-imf-business-live",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "US inflation rate falls to 5.0%; BoE’s Andrew Bailey doesn’t see ‘systemic banking crisis’ – as it happened",
+      "text": "US inflation rate falls to 5.0%; BoE’s Andrew Bailey doesn’t see ‘systemic banking crisis’ – as it happened - US CPI dropped more expected last month, but core inflation rose"
+    },
+    {
+      "n": 3,
+      "id": "us-news/2023/jun/13/us-inflation-rate-may-2023-cpi",
+      "date": "2023-06-13",
+      "url": "https://www.theguardian.com/us-news/2023/jun/13/us-inflation-rate-may-2023-cpi",
+      "section": "us-news",
+      "guardian_rank": 3,
+      "headline": "US prices rose 4% over the last year as Fed considers pause in rate hikes",
+      "text": "US prices rose 4% over the last year as Fed considers pause in rate hikes - Inflation year-over-year in May was down 0.9% compared with April and is the lowest rate since April 2021"
+    },
+    {
+      "n": 4,
+      "id": "business/2023/may/03/interest-rates-increase-federal-reserve-vote",
+      "date": "2023-05-03",
+      "url": "https://www.theguardian.com/business/2023/may/03/interest-rates-increase-federal-reserve-vote",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "US Federal Reserve votes to increase interest rates to 16-year high",
+      "text": "US Federal Reserve votes to increase interest rates to 16-year high - Rise in benchmark interest rate is 10th hike since March 2022, when the Fed started its rapid inflation-fighting campaign"
+    },
+    {
+      "n": 5,
+      "id": "business/2023/jun/24/brexit-beyonce-uk-inflation-high-europe-us-falling",
+      "date": "2023-06-24",
+      "url": "https://www.theguardian.com/business/2023/jun/24/brexit-beyonce-uk-inflation-high-europe-us-falling",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "From Brexit to Beyoncé: why UK inflation is still so painfully high",
+      "text": "From Brexit to Beyoncé: why UK inflation is still so painfully high - The cost of living is falling in Europe and the US but is still rising in Britain. We look at the major culprits"
+    },
+    {
+      "n": 6,
+      "id": "business/2023/may/03/fed-to-raise-interest-rate-again-amid-core-inflation-pressure",
+      "date": "2023-05-03",
+      "url": "https://www.theguardian.com/business/2023/may/03/fed-to-raise-interest-rate-again-amid-core-inflation-pressure",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "Fed to raise interest rate again amid core inflation pressure",
+      "text": "Fed to raise interest rate again amid core inflation pressure - Expected hike in benchmark rate to a range of 5% to 5.25% could push US into recession"
+    },
+    {
+      "n": 7,
+      "id": "business/2023/jun/21/will-rishi-sunak-december-deadline-halve-inflation",
+      "date": "2023-06-21",
+      "url": "https://www.theguardian.com/business/2023/jun/21/will-rishi-sunak-december-deadline-halve-inflation",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Will Rishi Sunak meet his December deadline to halve UK inflation?",
+      "text": "Will Rishi Sunak meet his December deadline to halve UK inflation? - As Bank raises interest rates again and big business greedflation pushes prices higher, the PM’s vow is a gamble"
+    },
+    {
+      "n": 8,
+      "id": "business/2023/apr/27/jerome-powell-russia-prank-call-zelenskiy",
+      "date": "2023-04-27",
+      "url": "https://www.theguardian.com/business/2023/apr/27/jerome-powell-russia-prank-call-zelenskiy",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Chair of US Fed prank-called by Russians pretending to be Zelenskiy",
+      "text": "Chair of US Fed prank-called by Russians pretending to be Zelenskiy - Jerome Powell appears to address inflation and Russian central bank in video broadcast on Russian state television"
+    }
+  ],
+  "text_block": "[1] (2023-06-14) Federal Reserve officials announce pause in US interest-rate hikes - Even with the pause, Fed officials suggest further increases may come depending on how close economy gets to 2% inflation target\n[2] (2023-04-12) US inflation rate falls to 5.0%; BoE’s Andrew Bailey doesn’t see ‘systemic banking crisis’ – as it happened - US CPI dropped more expected last month, but core inflation rose\n[3] (2023-06-13) US prices rose 4% over the last year as Fed considers pause in rate hikes - Inflation year-over-year in May was down 0.9% compared with April and is the lowest rate since April 2021\n[4] (2023-05-03) US Federal Reserve votes to increase interest rates to 16-year high - Rise in benchmark interest rate is 10th hike since March 2022, when the Fed started its rapid inflation-fighting campaign\n[5] (2023-06-24) From Brexit to Beyoncé: why UK inflation is still so painfully high - The cost of living is falling in Europe and the US but is still rising in Britain. We look at the major culprits\n[6] (2023-05-03) Fed to raise interest rate again amid core inflation pressure - Expected hike in benchmark rate to a range of 5% to 5.25% could push US into recession\n[7] (2023-06-21) Will Rishi Sunak meet his December deadline to halve UK inflation? - As Bank raises interest rates again and big business greedflation pushes prices higher, the PM’s vow is a gamble\n[8] (2023-04-27) Chair of US Fed prank-called by Russians pretending to be Zelenskiy - Jerome Powell appears to address inflation and Russian central bank in video broadcast on Russian state television"
+}

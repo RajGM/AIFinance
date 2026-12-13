@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q2",
+    "agent": "fundamentals_draft",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2024Q2_fundamentals.json",
+    "cache_keys": [
+      "eb1d5b54f0c117263119d3e9ecdd5fe96593fef3a3eb5b7e6bb37a949e984a6b"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:26:36Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 772,
+      "completion_tokens": 150
+    },
+    "latency_s": 37.97,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q2",
+    "forecast": "down",
+    "probability_up": 0.23,
+    "weight_on_sentiment": 0.77,
+    "weight_on_data": 0.23,
+    "allocation": "nominal_duration",
+    "rationale": "The Inflation Sentiment Agent suggests a strong downward pressure on inflation, while the Unemployment Sentiment Agent indicates a loosening labour market. The recent decline in monthly CPI readings and the decrease in the inflation rate this quarter support this forecast. The weight on sentiment is higher due to the Inflation Sentiment Agent's stronger confidence and more relevant key drivers. The weight on data is lower due to the relatively small change in the inflation rate this quarter."
+  }
+}

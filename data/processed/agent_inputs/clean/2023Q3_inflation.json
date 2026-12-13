@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2023Q3",
+  "agent": "inflation",
+  "query": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+  "window": [
+    "2023-07-01",
+    "2023-09-30"
+  ],
+  "built_at": "2026-12-13T20:35:26Z",
+  "counts": {
+    "total_available": 1065,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 28,
+    "dropped_no_us_marker": 6,
+    "n_after_filter": 66,
+    "n_given_to_agent": 8,
+    "date_min": "2023-07-12",
+    "date_max": "2023-09-27"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2023/aug/16/uk-inflation-falls-sharply-as-cost-of-living-pressures-ease",
+      "date": "2023-08-16",
+      "url": "https://www.theguardian.com/business/2023/aug/16/uk-inflation-falls-sharply-as-cost-of-living-pressures-ease",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "UK inflation falls sharply to 6.8% as cost of living pressures ease",
+      "text": "UK inflation falls sharply to 6.8% as cost of living pressures ease - Lower energy costs behind drop in annual rate in July, as wage increases finally overtake price rises"
+    },
+    {
+      "n": 2,
+      "id": "business/2023/sep/20/fed-interest-rate-inflation",
+      "date": "2023-09-20",
+      "url": "https://www.theguardian.com/business/2023/sep/20/fed-interest-rate-inflation",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "US interest rate will remain unchanged at 22-year high, Federal Reserve says",
+      "text": "US interest rate will remain unchanged at 22-year high, Federal Reserve says - Federal funds rate will remain at the the same level as the central bank announced in July, when it last raised rates"
+    },
+    {
+      "n": 3,
+      "id": "business/2023/jul/12/ftse-100-marks-best-day-2023-us-inflation-falls-to-3-percent",
+      "date": "2023-07-12",
+      "url": "https://www.theguardian.com/business/2023/jul/12/ftse-100-marks-best-day-2023-us-inflation-falls-to-3-percent",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "FTSE 100 marks best day of 2023 as US inflation falls to 3%",
+      "text": "FTSE 100 marks best day of 2023 as US inflation falls to 3% - ‘Not too early to start chilling the champagne,’ says one analyst as traders toast drop in consumer inflation"
+    },
+    {
+      "n": 4,
+      "id": "business/live/2023/aug/31/electric-cars-uk-factories-manufacturing-eurozone-inflation-us-ecb-bank-of-england-ftse-100-sterling-business-live",
+      "date": "2023-08-31",
+      "url": "https://www.theguardian.com/business/live/2023/aug/31/electric-cars-uk-factories-manufacturing-eurozone-inflation-us-ecb-bank-of-england-ftse-100-sterling-business-live",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "Bank of England must ‘see job through’ on cost of living; eurozone inflation higher than expected – as it happened",
+      "text": "Bank of England must ‘see job through’ on cost of living; eurozone inflation higher than expected – as it happened - Live, rolling coverage of business, economics and financial markets as easing of chip shortage boosts British car manufacturing by a third"
+    },
+    {
+      "n": 5,
+      "id": "business/2023/aug/25/fed-chair-inflation-jerome-powell",
+      "date": "2023-08-25",
+      "url": "https://www.theguardian.com/business/2023/aug/25/fed-chair-inflation-jerome-powell",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "Fed chair warns US inflation battle not over and hints at further rate rises",
+      "text": "Fed chair warns US inflation battle not over and hints at further rate rises - Jay Powell tells symposium in Wyoming that inflation is still too high but that US central bank will ‘keep at it until the job is done’"
+    },
+    {
+      "n": 6,
+      "id": "business/2023/jul/14/jp-morgan-defaults-cost-of-living-crisis-interest-rates",
+      "date": "2023-07-14",
+      "url": "https://www.theguardian.com/business/2023/jul/14/jp-morgan-defaults-cost-of-living-crisis-interest-rates",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "JP Morgan puts more money aside for defaults amid cost of living crisis",
+      "text": "JP Morgan puts more money aside for defaults amid cost of living crisis - Wall Street bank’s profits rise 40% to $13.3bn as interest rates charged to borrowers increase"
+    },
+    {
+      "n": 7,
+      "id": "business/2023/sep/27/australia-august-inflation-rate-cpi",
+      "date": "2023-09-27",
+      "url": "https://www.theguardian.com/business/2023/sep/27/australia-august-inflation-rate-cpi",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Australia’s CPI rose to 5.2% in August as attempts to tame inflation falter",
+      "text": "Australia’s CPI rose to 5.2% in August as attempts to tame inflation falter - Jump in CPI could stir debate around another RBA cash rate hike, although the spike in the oil price could prove to be transitory"
+    },
+    {
+      "n": 8,
+      "id": "business/live/2023/sep/20/uk-inflation-august-cost-of-living-petrol-clothing-food-bank-of-england-federal-reserve-business-live",
+      "date": "2023-09-20",
+      "url": "https://www.theguardian.com/business/live/2023/sep/20/uk-inflation-august-cost-of-living-petrol-clothing-food-bank-of-england-federal-reserve-business-live",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Investors cut bets on UK interest rate rise after surprise fall in inflation – as it happened",
+      "text": "Investors cut bets on UK interest rate rise after surprise fall in inflation – as it happened - Odds of an increase in UK interest rates on Thursday fall below 50%, after inflation rate dropped unexpectedly in August to an 18-month low"
+    }
+  ],
+  "text_block": "[1] (2023-08-16) UK inflation falls sharply to 6.8% as cost of living pressures ease - Lower energy costs behind drop in annual rate in July, as wage increases finally overtake price rises\n[2] (2023-09-20) US interest rate will remain unchanged at 22-year high, Federal Reserve says - Federal funds rate will remain at the the same level as the central bank announced in July, when it last raised rates\n[3] (2023-07-12) FTSE 100 marks best day of 2023 as US inflation falls to 3% - ‘Not too early to start chilling the champagne,’ says one analyst as traders toast drop in consumer inflation\n[4] (2023-08-31) Bank of England must ‘see job through’ on cost of living; eurozone inflation higher than expected – as it happened - Live, rolling coverage of business, economics and financial markets as easing of chip shortage boosts British car manufacturing by a third\n[5] (2023-08-25) Fed chair warns US inflation battle not over and hints at further rate rises - Jay Powell tells symposium in Wyoming that inflation is still too high but that US central bank will ‘keep at it until the job is done’\n[6] (2023-07-14) JP Morgan puts more money aside for defaults amid cost of living crisis - Wall Street bank’s profits rise 40% to $13.3bn as interest rates charged to borrowers increase\n[7] (2023-09-27) Australia’s CPI rose to 5.2% in August as attempts to tame inflation falter - Jump in CPI could stir debate around another RBA cash rate hike, although the spike in the oil price could prove to be transitory\n[8] (2023-09-20) Investors cut bets on UK interest rate rise after surprise fall in inflation – as it happened - Odds of an increase in UK interest rates on Thursday fall below 50%, after inflation rate dropped unexpectedly in August to an 18-month low"
+}

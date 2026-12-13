@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q1",
+    "agent": "fundamentals_draft",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2024Q1_fundamentals.json",
+    "cache_keys": [
+      "cd8e79ec8fc91337ef6b9c1b28ec38aacd668970c9e31a0a7a239b9772066abe"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:25:11Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 809,
+      "completion_tokens": 153
+    },
+    "latency_s": 40.12,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q1",
+    "forecast": "down",
+    "probability_up": 0.23,
+    "weight_on_sentiment": 0.78,
+    "weight_on_data": 0.22,
+    "allocation": "nominal_duration",
+    "rationale": "The Inflation Sentiment Agent has a higher confidence level (0.7) and a more coherent rationale, suggesting that price pressures are easing. Although the data shows a small increase in the inflation rate, the sentiment agents' direction is downward, and the labour market indicators (labour tightness and implied inflation pressure) also point to a cooling inflation rate. The nominal_duration allocation is chosen as the data-driven forecast is not strong enough to overcome the sentiment consensus."
+  }
+}

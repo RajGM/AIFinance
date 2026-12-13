@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2025Q2",
+  "agent": "inflation",
+  "query": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+  "window": [
+    "2025-04-01",
+    "2025-06-30"
+  ],
+  "built_at": "2026-12-13T20:35:29Z",
+  "counts": {
+    "total_available": 888,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 22,
+    "dropped_no_us_marker": 2,
+    "n_after_filter": 76,
+    "n_given_to_agent": 8,
+    "date_min": "2025-04-04",
+    "date_max": "2025-06-24"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2025/jun/18/federal-reserve-interest-rate-announcement",
+      "date": "2025-06-18",
+      "url": "https://www.theguardian.com/business/2025/jun/18/federal-reserve-interest-rate-announcement",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "Federal Reserve holds interest rates, defying Trump’s demand to lower them",
+      "text": "Federal Reserve holds interest rates, defying Trump’s demand to lower them - Hours before the decision, the president called the Fed’s chair, Jerome Powell, ‘stupid’ for anticipated rate hold"
+    },
+    {
+      "n": 2,
+      "id": "business/2025/may/07/federal-reserve-interest-rate-decision",
+      "date": "2025-05-07",
+      "url": "https://www.theguardian.com/business/2025/may/07/federal-reserve-interest-rate-decision",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "Federal Reserve warns of inflation and jobs risks amid Trump’s erratic trade strategy",
+      "text": "Federal Reserve warns of inflation and jobs risks amid Trump’s erratic trade strategy - Central bank says ‘uncertainty has increased’ as it opts to maintain benchmark interest rate for third time in a row"
+    },
+    {
+      "n": 3,
+      "id": "business/2025/jun/24/fed-jerome-powell-trump-interest-rates",
+      "date": "2025-06-24",
+      "url": "https://www.theguardian.com/business/2025/jun/24/fed-jerome-powell-trump-interest-rates",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "Federal Reserve chair defends holding interest rates after fresh Trump attacks",
+      "text": "Federal Reserve chair defends holding interest rates after fresh Trump attacks - Jerome Powell says central bank is waiting to see tariffs’ impact on US prices as president claims ‘incompetence’"
+    },
+    {
+      "n": 4,
+      "id": "business/2025/may/29/federal-reserve-chair-powell-trump",
+      "date": "2025-05-29",
+      "url": "https://www.theguardian.com/business/2025/may/29/federal-reserve-chair-powell-trump",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "Federal Reserve issues rare statement asserting independence amid Trump pressure",
+      "text": "Federal Reserve issues rare statement asserting independence amid Trump pressure - Central bank emphasizes nonpartisan role in brief memo after chair Jerome Powell meets with US president"
+    },
+    {
+      "n": 5,
+      "id": "technology/2025/apr/16/us-trade-restriction-on-nvidia-sends-markets-tumbling",
+      "date": "2025-04-16",
+      "url": "https://www.theguardian.com/technology/2025/apr/16/us-trade-restriction-on-nvidia-sends-markets-tumbling",
+      "section": "us-news",
+      "guardian_rank": 5,
+      "headline": "Fed chair says Trump tariffs could make inflation worse as US stocks slide further",
+      "text": "Fed chair says Trump tariffs could make inflation worse as US stocks slide further - Value of Nvidia dropped by billions on Wednesday after president imposed new restrictions on the chip giant"
+    },
+    {
+      "n": 6,
+      "id": "business/2025/may/13/us-inflation-trump-tariffs",
+      "date": "2025-05-13",
+      "url": "https://www.theguardian.com/business/2025/may/13/us-inflation-trump-tariffs",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "US monthly inflation rate slows amid Trump tariffs",
+      "text": "US monthly inflation rate slows amid Trump tariffs - Bureau of Labor Statistics figures show April inflation rate of 2.3% as Americans report economic anxiety under Trump"
+    },
+    {
+      "n": 7,
+      "id": "food/2025/apr/10/egg-prices-break-record-high-consecutive-months-inflation",
+      "date": "2025-04-10",
+      "url": "https://www.theguardian.com/food/2025/apr/10/egg-prices-break-record-high-consecutive-months-inflation",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "US egg prices break record high for third consecutive month even as inflation drops",
+      "text": "US egg prices break record high for third consecutive month even as inflation drops - The 12-month inflation rate of 2.4%, down from 2.8% in February, was largely fueled by a sharp fall in gas prices"
+    },
+    {
+      "n": 8,
+      "id": "us-news/2025/apr/04/trump-tariffs-higher-inflation-slower-growth-fed-chair",
+      "date": "2025-04-04",
+      "url": "https://www.theguardian.com/us-news/2025/apr/04/trump-tariffs-higher-inflation-slower-growth-fed-chair",
+      "section": "us-news",
+      "guardian_rank": 9,
+      "headline": "Trump’s tariffs will likely mean ‘higher inflation and slower growth’, says Fed chair",
+      "text": "Trump’s tariffs will likely mean ‘higher inflation and slower growth’, says Fed chair - While the US economy remains robust, Jerome Powell cautions there is high uncertainty over its direction"
+    }
+  ],
+  "text_block": "[1] (2025-06-18) Federal Reserve holds interest rates, defying Trump’s demand to lower them - Hours before the decision, the president called the Fed’s chair, Jerome Powell, ‘stupid’ for anticipated rate hold\n[2] (2025-05-07) Federal Reserve warns of inflation and jobs risks amid Trump’s erratic trade strategy - Central bank says ‘uncertainty has increased’ as it opts to maintain benchmark interest rate for third time in a row\n[3] (2025-06-24) Federal Reserve chair defends holding interest rates after fresh Trump attacks - Jerome Powell says central bank is waiting to see tariffs’ impact on US prices as president claims ‘incompetence’\n[4] (2025-05-29) Federal Reserve issues rare statement asserting independence amid Trump pressure - Central bank emphasizes nonpartisan role in brief memo after chair Jerome Powell meets with US president\n[5] (2025-04-16) Fed chair says Trump tariffs could make inflation worse as US stocks slide further - Value of Nvidia dropped by billions on Wednesday after president imposed new restrictions on the chip giant\n[6] (2025-05-13) US monthly inflation rate slows amid Trump tariffs - Bureau of Labor Statistics figures show April inflation rate of 2.3% as Americans report economic anxiety under Trump\n[7] (2025-04-10) US egg prices break record high for third consecutive month even as inflation drops - The 12-month inflation rate of 2.4%, down from 2.8% in February, was largely fueled by a sharp fall in gas prices\n[8] (2025-04-04) Trump’s tariffs will likely mean ‘higher inflation and slower growth’, says Fed chair - While the US economy remains robust, Jerome Powell cautions there is high uncertainty over its direction"
+}

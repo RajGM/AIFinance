@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q1",
+    "agent": "unemployment_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/unemployment_v1.txt",
+    "prompt_sha256": "70049375eb902afb90e8efcc45b5b24e86b7d7bdb72526b955eb5f637f8f8b0f",
+    "input_file": "data/processed/agent_inputs/main/2023Q1_unemployment.json",
+    "cache_keys": [
+      "ffa4fe30cbda03376528a6f932f9390357a66970efbaf229195e99293cb69ab6"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:10:42Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4146,
+      "completion_tokens": 130
+    },
+    "latency_s": 193.89,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "sub_answers": [
+      "answer 1",
+      "answer 2",
+      "answer 3"
+    ],
+    "labour_tightness": 1.0,
+    "implied_inflation_pressure": 1.0,
+    "direction": "up",
+    "confidence": 0.8,
+    "key_drivers": [
+      "huge gain for labor market",
+      "strong hiring boom"
+    ],
+    "evidence_article_ids": [
+      1,
+      2
+    ],
+    "rationale": "Strong hiring and job growth, despite rising interest rates, indicate a tight labour market. Wage growth is slowing, but inflation remains high, implying rising price pressure."
+  }
+}

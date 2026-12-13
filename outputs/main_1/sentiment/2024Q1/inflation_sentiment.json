@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q1",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "3fb9d249af343c8d501ad4805025c55572d35f5fe467d912fbb19c0229b95ad1",
+    "input_file": "data/processed/agent_inputs/main/2024Q1_inflation.json",
+    "cache_keys": [
+      "faac989b8245db8204fa472a014f4e4530486f2feb30d504a0f1fdf0d77156d7"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:55:23Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4175,
+      "completion_tokens": 167
+    },
+    "latency_s": 191.03,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q1",
+    "sub_answers": [
+      "rising",
+      "holding",
+      "no significant changes"
+    ],
+    "inflation_pressure": 0.0,
+    "direction": "down",
+    "confidence": 0.7,
+    "key_drivers": [
+      "easing inflation",
+      "stronger labor market"
+    ],
+    "evidence_article_ids": [
+      2,
+      10
+    ],
+    "rationale": "Although inflation ticked up in December, the core CPI slowed to 3.9% and energy inflation rose 0.4%, offsetting some of the increase. The Fed signaled it expects to cut rates three times this year, and the UK inflation rate has been stabilizing, with the annual rate falling to 3.4%. This suggests that price pressures are easing, which implies a downward direction for the inflation rate."
+  }
+}

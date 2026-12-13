@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q3",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2023Q3_fundamentals.json",
+    "cache_keys": [
+      "7fb3ae054f0466e5b361f3dee0e87b69ff449d980cff045570a02e6f309e770d"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:22:50Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1113,
+      "completion_tokens": 142
+    },
+    "latency_s": 23.13,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q3",
+    "forecast": "down",
+    "probability_up": 0.42,
+    "weight_on_sentiment": 0.58,
+    "weight_on_data": 0.42,
+    "allocation": "nominal_duration",
+    "rationale": "Taking into account the revised objections, the Inflation Sentiment Agent suggests a decrease in price pressure due to easing inflation and Federal Reserve holding rates, while the Unemployment Sentiment Agent emphasizes the cooling labour market with weak hiring growth and cooling wage growth. The revised inflation pressure from the Inflation Sentiment Agent (-0.1) is incorporated into the forecast, increasing the probability of a forecasted",
+    "debate_round": true
+  }
+}

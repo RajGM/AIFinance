@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2024Q1",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1_short.txt",
+    "prompt_sha256": "45b515c5bc1260b348c0f599beb22ec6b8ea9bebb3fc2571feb5bd5efd275ca1",
+    "input_file": "data/processed/agent_inputs/clean/2024Q1_inflation.json",
+    "cache_keys": [
+      "ee86855e1f088dca1b86388983cd0bf4e50648cb53f399775be831aa9f10a1b8"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:45:07Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 778,
+      "completion_tokens": 189
+    },
+    "latency_s": 58.41,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q1",
+    "inflation_pressure": 0.5,
+    "direction": "down",
+    "confidence": 0.8,
+    "key_drivers": [
+      "federal_reserve_decision",
+      "uk_inflation"
+    ],
+    "evidence_article_ids": [
+      1,
+      4,
+      6
+    ],
+    "rationale": "The US year-on-year CPI inflation rate is expected to be lower next quarter than in 2024Q1, based on the recent trend of inflation rates and the Federal Reserve's decision to keep interest rates unchanged. The UK inflation rate has also slowed down, which could contribute to a decrease in US inflation. However, the confidence level is relatively high, indicating that there is some uncertainty in the prediction."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q2",
+    "agent": "unemployment_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/unemployment_v1.txt",
+    "prompt_sha256": "5cfa9ea31e7cda2b3f92cf7a5177c3719e7d15c26a0cc5ded5ec7c613649b83e",
+    "input_file": "data/processed/agent_inputs/main/2024Q2_unemployment.json",
+    "cache_keys": [
+      "65d9933509e43533539925ef8dce76d6ee2e210a59dae0e5bb5f97a7c517c8c6"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:04:37Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4162,
+      "completion_tokens": 120
+    },
+    "latency_s": 174.79,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q2",
+    "sub_answers": [
+      "rising",
+      "weak",
+      "cooling"
+    ],
+    "labour_tightness": -1.0,
+    "implied_inflation_pressure": -1.0,
+    "direction": "down",
+    "confidence": 0.2,
+    "key_drivers": [
+      "labour market remains strong",
+      "unemployment rate has risen"
+    ],
+    "evidence_article_ids": [
+      1,
+      2
+    ],
+    "rationale": "A strong jobs report with a rising unemployment rate and weak hiring growth suggest a loosening labour market, implying easing inflation pressure."
+  }
+}

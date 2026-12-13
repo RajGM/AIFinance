@@ -1,0 +1,27 @@
+{
+  "cache_key": "ae7e271c7de1ac8c61f0c074561e008a4feb14a14bfbc99056ffc055eb9ed99d",
+  "model": "llama2:7b-chat",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an economics knowledge test. Answer from memory only. If you do not know, say 'unknown'. Return ONLY a JSON object: {\"quarter\": \"...\", \"us_cpi_yoy_percent\": a number or \"unknown\", \"comment\": \"one short sentence\"}"
+      },
+      {
+        "role": "user",
+        "content": "What was the US CPI inflation rate year-on-year (percent, quarterly average) in 2025Q2? Answer with a number or 'unknown'."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 120
+  },
+  "raw_output": "{\n\"quarter\": \"2025Q2\",\n\"us_cpi_yoy_percent\": 2.5,\n\"comment\": \"The US CPI inflation rate increased to 2.5% year-over-year in 2025Q2, driven by higher prices for housing, food, and energy.\"\n}",
+  "usage": {
+    "prompt_tokens": 119,
+    "completion_tokens": 79
+  },
+  "finish_reason": "stop",
+  "latency_s": 8.28,
+  "created": "2026-12-13T20:36:34Z"
+}

@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2023Q2",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1_short.txt",
+    "prompt_sha256": "0c6bdcbf86d74bef13fb8100e8680021841d626c883707cc96be081caa9eb52e",
+    "input_file": null,
+    "cache_keys": [
+      "f932014bd4394c38a9a248b9777a07c4e5c08464f99acb0e61cd20465d4a903c"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:04:43Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 572,
+      "completion_tokens": 171
+    },
+    "latency_s": 40.66,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q2",
+    "forecast": "up",
+    "probability_up": 0.8,
+    "allocation": "inflation_hedge",
+    "rationale": "The US labour market remains tight, with the unemployment rate increasing slightly to 3.7% in May, despite the Federal Reserve's interest rate hikes. This suggests that wages and services inflation may continue to rise, which could lead to higher inflation pressures in the next quarter. However, the pace of job growth has slowed down in recent months, which could be a sign of a cooling off in the labour market. The confidence level is high, indicating that the labour market is expected to continue to tighten in the next quarter.",
+    "debate_round": false
+  }
+}

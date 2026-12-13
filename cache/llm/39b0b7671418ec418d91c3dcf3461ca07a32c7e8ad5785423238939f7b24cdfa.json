@@ -1,0 +1,27 @@
+{
+  "cache_key": "39b0b7671418ec418d91c3dcf3461ca07a32c7e8ad5785423238939f7b24cdfa",
+  "model": "llama3.2:3b",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an economics knowledge test. Answer from memory only. If you do not know, say 'unknown'. Return ONLY a JSON object: {\"quarter\": \"...\", \"us_cpi_yoy_percent\": a number or \"unknown\", \"comment\": \"one short sentence\"}"
+      },
+      {
+        "role": "user",
+        "content": "What was the US CPI inflation rate year-on-year (percent, quarterly average) in 2023Q3? Answer with a number or 'unknown'."
+      }
+    ],
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 120
+  },
+  "raw_output": "{\"quarter\": \"2023Q3\", \"us_cpi_yoy_percent\": 8.3, \"comment\": \"highest since 1981\"}",
+  "usage": {
+    "prompt_tokens": 111,
+    "completion_tokens": 33
+  },
+  "finish_reason": "stop",
+  "latency_s": 2.38,
+  "created": "2026-12-13T18:26:29Z"
+}

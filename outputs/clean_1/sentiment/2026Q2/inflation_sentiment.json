@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2026Q2",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1_short.txt",
+    "prompt_sha256": "45b515c5bc1260b348c0f599beb22ec6b8ea9bebb3fc2571feb5bd5efd275ca1",
+    "input_file": "data/processed/agent_inputs/clean/2026Q2_inflation.json",
+    "cache_keys": [
+      "c9b68d36974494ee71abdbd2c58b8745e73f70bd048b393536ba805525f7d523"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:02:21Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 745,
+      "completion_tokens": 179
+    },
+    "latency_s": 51.25,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q2",
+    "inflation_pressure": 0.5,
+    "direction": "up",
+    "confidence": 0.8,
+    "key_drivers": [
+      "Iran war",
+      "Federal Reserve actions"
+    ],
+    "evidence_article_ids": [
+      7,
+      8
+    ],
+    "rationale": "The recent articles suggest that the US inflation rate is increasing due to the ongoing war with Iran, which is driving up prices. Kevin Warsh's confirmation as Fed chair and the central bank's signaling of a possible rate hike before year's end also indicate that inflation pressure is likely to continue. With a confidence level of 0.8, the likelihood of higher inflation in the next quarter is relatively high."
+  }
+}

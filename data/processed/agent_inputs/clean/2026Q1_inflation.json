@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2026Q1",
+  "agent": "inflation",
+  "query": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+  "window": [
+    "2026-01-01",
+    "2026-03-31"
+  ],
+  "built_at": "2026-12-13T20:35:30Z",
+  "counts": {
+    "total_available": 913,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 19,
+    "dropped_no_us_marker": 5,
+    "n_after_filter": 76,
+    "n_given_to_agent": 8,
+    "date_min": "2026-01-12",
+    "date_max": "2026-03-28"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2026/jan/13/us-inflation-trump",
+      "date": "2026-01-13",
+      "url": "https://www.theguardian.com/business/2026/jan/13/us-inflation-trump",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US inflation held firm in December amid pressure on Trump over cost of living",
+      "text": "US inflation held firm in December amid pressure on Trump over cost of living - Consumer price index rose 2.7% in year to December, in line with November, as president feuds with Fed over rate cuts"
+    },
+    {
+      "n": 2,
+      "id": "us-news/2026/mar/28/treasury-department-financial-times-federal-reserve",
+      "date": "2026-03-28",
+      "url": "https://www.theguardian.com/us-news/2026/mar/28/treasury-department-financial-times-federal-reserve",
+      "section": "us-news",
+      "guardian_rank": 2,
+      "headline": "US treasury department demands retraction of story on increased oversight of Federal Reserve",
+      "text": "US treasury department demands retraction of story on increased oversight of Federal Reserve - Treasury department said Financial Times article about Scott Bessent’s views on Fed oversight was ‘manufactured’"
+    },
+    {
+      "n": 3,
+      "id": "business/2026/jan/30/donald-trump-nominate-new-us-federal-reserve-chair",
+      "date": "2026-01-30",
+      "url": "https://www.theguardian.com/business/2026/jan/30/donald-trump-nominate-new-us-federal-reserve-chair",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "Donald Trump expected to nominate Kevin Warsh as US Federal Reserve chair",
+      "text": "Donald Trump expected to nominate Kevin Warsh as US Federal Reserve chair - Choice of former Fed governor to succeed Jerome Powell comes amid attack on central bank’s independence"
+    },
+    {
+      "n": 4,
+      "id": "business/2026/jan/13/jp-morgan-donald-trump-attack-federal-reserve-central-bank-independence",
+      "date": "2026-01-13",
+      "url": "https://www.theguardian.com/business/2026/jan/13/jp-morgan-donald-trump-attack-federal-reserve-central-bank-independence",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "JP Morgan boss says Trump attacks on Federal Reserve could push up inflation",
+      "text": "JP Morgan boss says Trump attacks on Federal Reserve could push up inflation - Jamie Dimon says pressure on chair Jerome Powell could ultimately increase interest rates"
+    },
+    {
+      "n": 5,
+      "id": "business/2026/jan/13/trump-economy-cost-of-living",
+      "date": "2026-01-13",
+      "url": "https://www.theguardian.com/business/2026/jan/13/trump-economy-cost-of-living",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "Trump claims victory on US economy despite many Americans’ cost of living concerns",
+      "text": "Trump claims victory on US economy despite many Americans’ cost of living concerns - In speech, president delivers triumph assessment, claiming US prices are down despite official data showing otherwise"
+    },
+    {
+      "n": 6,
+      "id": "business/2026/feb/13/january-inflation-tariffs-trump",
+      "date": "2026-02-13",
+      "url": "https://www.theguardian.com/business/2026/feb/13/january-inflation-tariffs-trump",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "US inflation falls to 2.4% in January after Trump’s tariffs led to price fluctuations",
+      "text": "US inflation falls to 2.4% in January after Trump’s tariffs led to price fluctuations - Economists predicted a slight easing of inflation, although it’s unclear whether Fed will again cut interest rates"
+    },
+    {
+      "n": 7,
+      "id": "business/2026/jan/30/donald-trump-nominates-kevin-warsh-us-federal-reserve-chair",
+      "date": "2026-01-30",
+      "url": "https://www.theguardian.com/business/2026/jan/30/donald-trump-nominates-kevin-warsh-us-federal-reserve-chair",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Trump nominates Federal Reserve critic Kevin Warsh as its next chair",
+      "text": "Trump nominates Federal Reserve critic Kevin Warsh as its next chair - Pick of former Fed governor to replace Jerome Powell comes as White House seeks to tighten grip on central bank"
+    },
+    {
+      "n": 8,
+      "id": "business/2026/jan/12/trump-fed-us-central-bank-risks-70s-style-inflation-economy",
+      "date": "2026-01-12",
+      "url": "https://www.theguardian.com/business/2026/jan/12/trump-fed-us-central-bank-risks-70s-style-inflation-economy",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Trump’s attempts to influence Fed risk 1970s-style inflation and global backlash’",
+      "text": "Trump’s attempts to influence Fed risk 1970s-style inflation and global backlash’ - Analysts warn that White House pressure on US central bank to cut interest rates could put economy in danger"
+    }
+  ],
+  "text_block": "[1] (2026-01-13) US inflation held firm in December amid pressure on Trump over cost of living - Consumer price index rose 2.7% in year to December, in line with November, as president feuds with Fed over rate cuts\n[2] (2026-03-28) US treasury department demands retraction of story on increased oversight of Federal Reserve - Treasury department said Financial Times article about Scott Bessent’s views on Fed oversight was ‘manufactured’\n[3] (2026-01-30) Donald Trump expected to nominate Kevin Warsh as US Federal Reserve chair - Choice of former Fed governor to succeed Jerome Powell comes amid attack on central bank’s independence\n[4] (2026-01-13) JP Morgan boss says Trump attacks on Federal Reserve could push up inflation - Jamie Dimon says pressure on chair Jerome Powell could ultimately increase interest rates\n[5] (2026-01-13) Trump claims victory on US economy despite many Americans’ cost of living concerns - In speech, president delivers triumph assessment, claiming US prices are down despite official data showing otherwise\n[6] (2026-02-13) US inflation falls to 2.4% in January after Trump’s tariffs led to price fluctuations - Economists predicted a slight easing of inflation, although it’s unclear whether Fed will again cut interest rates\n[7] (2026-01-30) Trump nominates Federal Reserve critic Kevin Warsh as its next chair - Pick of former Fed governor to replace Jerome Powell comes as White House seeks to tighten grip on central bank\n[8] (2026-01-12) Trump’s attempts to influence Fed risk 1970s-style inflation and global backlash’ - Analysts warn that White House pressure on US central bank to cut interest rates could put economy in danger"
+}

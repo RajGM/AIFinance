@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2026Q1",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1_short.txt",
+    "prompt_sha256": "0c6bdcbf86d74bef13fb8100e8680021841d626c883707cc96be081caa9eb52e",
+    "input_file": null,
+    "cache_keys": [
+      "cf74073457cbb7b93f8b05c663d7fc4aee386bd46ebe22759bb63f9547ad663a"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:41:29Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 606,
+      "completion_tokens": 159
+    },
+    "latency_s": 45.24,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q1",
+    "forecast": "up",
+    "probability_up": 0.8,
+    "allocation": "inflation_hedge",
+    "rationale": "The Inflation Sentiment Agent's prediction of an increase in inflation pressure due to President Trump's pressure on the Federal Reserve to cut interest rates and the recent oil price shock suggests that the year-on-year CPI inflation rate will be higher in the next quarter. The tightening labour market and the recent miss in the US jobs report also contribute to this trend. However, the confidence in this prediction is relatively low due to the uncertainty surrounding the Fed's decision-making process.",
+    "debate_round": false
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2024Q3",
+  "agent": "unemployment",
+  "query": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+  "window": [
+    "2024-07-01",
+    "2024-09-30"
+  ],
+  "built_at": "2026-12-13T20:35:33Z",
+  "counts": {
+    "total_available": 437,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 14,
+    "dropped_no_us_marker": 5,
+    "n_after_filter": 81,
+    "n_given_to_agent": 8,
+    "date_min": "2024-07-05",
+    "date_max": "2024-09-18"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/article/2024/aug/14/us-july-inflation-interest-rates",
+      "date": "2024-08-14",
+      "url": "https://www.theguardian.com/business/article/2024/aug/14/us-july-inflation-interest-rates",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US inflation dipped in July as Federal Reserve expected to cut interest rates",
+      "text": "US inflation dipped in July as Federal Reserve expected to cut interest rates - Prices rose at an annual rate of 2.9% in July, as inflation dipped below 3% for the first time since 2021"
+    },
+    {
+      "n": 2,
+      "id": "business/live/2024/aug/02/stock-markets-nikkei-ftse-us-gdp-growth-non-farm-payrolls-nfp-bank-of-england-andrew-bailey-business-live",
+      "date": "2024-08-02",
+      "url": "https://www.theguardian.com/business/live/2024/aug/02/stock-markets-nikkei-ftse-us-gdp-growth-non-farm-payrolls-nfp-bank-of-england-andrew-bailey-business-live",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "Federal Reserve interest rate cut bets rise as US jobs disappointment fuels growth fears – as it happened",
+      "text": "Federal Reserve interest rate cut bets rise as US jobs disappointment fuels growth fears – as it happened - Non-farm payrolls show US economy created 114,000 jobs in July, well below expectations, sparking speculation of an emergency interest rate cut"
+    },
+    {
+      "n": 3,
+      "id": "business/article/2024/aug/23/us-feds-cut-interest-rates-powell",
+      "date": "2024-08-23",
+      "url": "https://www.theguardian.com/business/article/2024/aug/23/us-feds-cut-interest-rates-powell",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "‘Time has come’ for US Federal Reserve to cut interest rates, says Powell",
+      "text": "‘Time has come’ for US Federal Reserve to cut interest rates, says Powell - Fed chairman hails progress in battle to bring down inflation, with cut rates starting from September"
+    },
+    {
+      "n": 4,
+      "id": "business/article/2024/jul/05/us-economy-jobs-labor-market",
+      "date": "2024-07-05",
+      "url": "https://www.theguardian.com/business/article/2024/jul/05/us-economy-jobs-labor-market",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "US economy adds 206,000 June jobs as labor market cools slightly",
+      "text": "US economy adds 206,000 June jobs as labor market cools slightly - Number is close to what was expected, as unemployment rate creeps above 4% for first time in two years"
+    },
+    {
+      "n": 5,
+      "id": "business/live/2024/sep/05/royal-mail-must-improve-deliveries-second-class-ofcom-primark-hit-by-bad-weather-us-jobs-payrolls-business-live",
+      "date": "2024-09-05",
+      "url": "https://www.theguardian.com/business/live/2024/sep/05/royal-mail-must-improve-deliveries-second-class-ofcom-primark-hit-by-bad-weather-us-jobs-payrolls-business-live",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "UK housebuilding growth fastest since mini-budget; US job layoffs surge as hiring weakens – as it happened",
+      "text": "UK housebuilding growth fastest since mini-budget; US job layoffs surge as hiring weakens – as it happened - UK construction sector has “turned a corner” after a difficult start to the year, as housing activity rises at quickest pace since September 2022"
+    },
+    {
+      "n": 6,
+      "id": "business/2024/sep/18/fed-rate-cut-inflation",
+      "date": "2024-09-18",
+      "url": "https://www.theguardian.com/business/2024/sep/18/fed-rate-cut-inflation",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "What will a Federal Reserve interest rate cut mean for you?",
+      "text": "What will a Federal Reserve interest rate cut mean for you? - The Fed has announced an interest-rate cut for the first time in four years – what effect will it have on consumers?"
+    },
+    {
+      "n": 7,
+      "id": "business/2024/sep/15/the-federal-reserve-is-about-to-cut-rates-but-by-how-much",
+      "date": "2024-09-15",
+      "url": "https://www.theguardian.com/business/2024/sep/15/the-federal-reserve-is-about-to-cut-rates-but-by-how-much",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "The Federal Reserve is about to cut rates … but by how much?",
+      "text": "The Federal Reserve is about to cut rates … but by how much? - The move is widely expected – but will still be studied closely as dark clouds loom on the US horizon"
+    },
+    {
+      "n": 8,
+      "id": "business/2024/sep/18/inflation-fed-rate-cut",
+      "date": "2024-09-18",
+      "url": "https://www.theguardian.com/business/2024/sep/18/inflation-fed-rate-cut",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Federal Reserve cuts US interest rates for the first time in four years",
+      "text": "Federal Reserve cuts US interest rates for the first time in four years - Central bank makes cuts after holding rates at two-decade high in aggressive bid to cool inflation"
+    }
+  ],
+  "text_block": "[1] (2024-08-14) US inflation dipped in July as Federal Reserve expected to cut interest rates - Prices rose at an annual rate of 2.9% in July, as inflation dipped below 3% for the first time since 2021\n[2] (2024-08-02) Federal Reserve interest rate cut bets rise as US jobs disappointment fuels growth fears – as it happened - Non-farm payrolls show US economy created 114,000 jobs in July, well below expectations, sparking speculation of an emergency interest rate cut\n[3] (2024-08-23) ‘Time has come’ for US Federal Reserve to cut interest rates, says Powell - Fed chairman hails progress in battle to bring down inflation, with cut rates starting from September\n[4] (2024-07-05) US economy adds 206,000 June jobs as labor market cools slightly - Number is close to what was expected, as unemployment rate creeps above 4% for first time in two years\n[5] (2024-09-05) UK housebuilding growth fastest since mini-budget; US job layoffs surge as hiring weakens – as it happened - UK construction sector has “turned a corner” after a difficult start to the year, as housing activity rises at quickest pace since September 2022\n[6] (2024-09-18) What will a Federal Reserve interest rate cut mean for you? - The Fed has announced an interest-rate cut for the first time in four years – what effect will it have on consumers?\n[7] (2024-09-15) The Federal Reserve is about to cut rates … but by how much? - The move is widely expected – but will still be studied closely as dark clouds loom on the US horizon\n[8] (2024-09-18) Federal Reserve cuts US interest rates for the first time in four years - Central bank makes cuts after holding rates at two-decade high in aggressive bid to cool inflation"
+}

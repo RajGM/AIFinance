@@ -1,0 +1,11 @@
+﻿Hardware / runtime record
+-------------------------
+Machine : Surface Laptop, Snapdragon X2 Plus (ARM64, ~4.0 GHz), 15.5 GB RAM, CPU only (no discrete GPU)
+OS      : Windows 10.0.28000, Python 3.15.2 (venv), Ollama 0.40.22 (native ARM64)
+Ollama env: OLLAMA_CONTEXT_LENGTH=8192, OLLAMA_MAX_LOADED_MODELS=1 (verified: 'ollama ps' shows CONTEXT 8192, 100% CPU)
+
+Speed test (ollama run llama3.2:3b --verbose "Say OK"):
+  load 4.4 s, prompt eval 25.4 tokens/s (27 tokens), generation 39.9 tokens/s
+Measured inside the pipeline (main profile, ~4,000-token article prompts, ~200 completion tokens):
+  ~190-205 s per sentiment call (prompt-processing bound, ~21 prompt tokens/s); ~24 s per fundamentals/debate call
+Per-call latency for every run is in logs/{run_id}/calls.jsonl (latency_s, prompt_tokens, completion_tokens).

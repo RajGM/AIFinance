@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q2",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "3fb9d249af343c8d501ad4805025c55572d35f5fe467d912fbb19c0229b95ad1",
+    "input_file": "data/processed/agent_inputs/main/2023Q2_inflation.json",
+    "cache_keys": [
+      "cd76e06e3d7c7461186f33e26a90083493bffc2b1f0f12a5be4ecb635615799f"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:35:57Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4104,
+      "completion_tokens": 123
+    },
+    "latency_s": 192.27,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q2",
+    "sub_answers": [
+      "rising",
+      "holding",
+      "no"
+    ],
+    "inflation_pressure": 0.2,
+    "direction": "down",
+    "confidence": 0.6,
+    "key_drivers": [
+      "slowing price increases",
+      "energy prices",
+      "core inflation"
+    ],
+    "evidence_article_ids": [
+      3,
+      9,
+      12
+    ],
+    "rationale": "Despite rising prices, the Fed has paused interest rate hikes, and inflation has been slowing. Energy prices have fallen, and core inflation remains steady, suggesting a decrease in price pressure."
+  }
+}

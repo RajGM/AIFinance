@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2024Q1",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1_short.txt",
+    "prompt_sha256": "0c6bdcbf86d74bef13fb8100e8680021841d626c883707cc96be081caa9eb52e",
+    "input_file": null,
+    "cache_keys": [
+      "d5b06fdc3b2a30ce9fa4a1763a0b32e21760a80586e169b21bc07338065e8d93"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:36:17Z",
+    "attempts": 1,
+    "warnings": [
+      "allocation inflation_hedge inconsistent with forecast=down; set to nominal_duration"
+    ],
+    "usage": {
+      "prompt_tokens": 569,
+      "completion_tokens": 195
+    },
+    "latency_s": 53.12,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q1",
+    "forecast": "down",
+    "probability_up": 0.5,
+    "allocation": "nominal_duration",
+    "rationale": "Based on the sentiment signals from the Inflation Sentiment Agent and the Unemployment Sentiment Agent, the US year-on-year CPI inflation rate is expected to be lower next quarter than in 2024Q1. The Inflation Sentiment Agent predicts a decrease in inflation due to the Federal Reserve's decision to keep interest rates unchanged and the UK inflation rate slowing down. The Unemployment Sentiment Agent predicts higher inflation pressures due to the tightening labour market, with solid job gains and slowed wage growth. However, the confidence levels are relatively high, indicating some uncertainty in the prediction.",
+    "debate_round": false
+  }
+}

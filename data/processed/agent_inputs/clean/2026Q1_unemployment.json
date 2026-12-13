@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2026Q1",
+  "agent": "unemployment",
+  "query": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+  "window": [
+    "2026-01-01",
+    "2026-03-31"
+  ],
+  "built_at": "2026-12-13T20:35:35Z",
+  "counts": {
+    "total_available": 460,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 34,
+    "dropped_no_us_marker": 1,
+    "n_after_filter": 65,
+    "n_given_to_agent": 8,
+    "date_min": "2026-01-09",
+    "date_max": "2026-03-06"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/live/2026/feb/11/markets-us-jobs-report-non-farm-payrolls-bank-of-england-business-live-news-latest",
+      "date": "2026-02-11",
+      "url": "https://www.theguardian.com/business/live/2026/feb/11/markets-us-jobs-report-non-farm-payrolls-bank-of-england-business-live-news-latest",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US jobs report beats forecasts with 130,000 increase in January – as it happened",
+      "text": "US jobs report beats forecasts with 130,000 increase in January – as it happened - Wall Street futures extend gains after the data; unemployment rate dips to 4.3%"
+    },
+    {
+      "n": 2,
+      "id": "business/2026/feb/11/delayed-us-january-jobs-report",
+      "date": "2026-02-11",
+      "url": "https://www.theguardian.com/business/2026/feb/11/delayed-us-january-jobs-report",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "US added 130,000 jobs in January, surpassing expectations as 2025 growth is slashed",
+      "text": "US added 130,000 jobs in January, surpassing expectations as 2025 growth is slashed - Unemployment rate was 4.3% in January with gains 13,000 less than the 143,000 jobs added a year ago, report shows"
+    },
+    {
+      "n": 3,
+      "id": "business/2026/jan/09/us-jobs-data-december-2025",
+      "date": "2026-01-09",
+      "url": "https://www.theguardian.com/business/2026/jan/09/us-jobs-data-december-2025",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "US hiring held firm in December capping weakest year of growth since pandemic",
+      "text": "US hiring held firm in December capping weakest year of growth since pandemic - White House is meanwhile facing questions about an apparent embargo breach over Trump’s social media post"
+    },
+    {
+      "n": 4,
+      "id": "business/live/2026/jan/09/rio-tinto-glencore-merger-talks-mining-sainsbury-us-jobs-report-business-live-news-updates",
+      "date": "2026-01-09",
+      "url": "https://www.theguardian.com/business/live/2026/jan/09/rio-tinto-glencore-merger-talks-mining-sainsbury-us-jobs-report-business-live-news-updates",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "US economy added fewer jobs than forecast in December, but January interest rate cut very unlikely – as it happened",
+      "text": "US economy added fewer jobs than forecast in December, but January interest rate cut very unlikely – as it happened - Economists say fall in US unemployment rate last month means Federal Reserve likely to leave borrowing costs unchanged at this month’s meeting"
+    },
+    {
+      "n": 5,
+      "id": "business/2026/mar/06/february-jobs-report",
+      "date": "2026-03-06",
+      "url": "https://www.theguardian.com/business/2026/mar/06/february-jobs-report",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "US lost 92,000 jobs in February just before Trump joined Iran conflict",
+      "text": "US lost 92,000 jobs in February just before Trump joined Iran conflict - The unemployment rate was 4.4% in February, with 126,000 jobs added in January"
+    },
+    {
+      "n": 6,
+      "id": "business/2026/feb/05/us-job-openings-five-year-low-december-report",
+      "date": "2026-02-05",
+      "url": "https://www.theguardian.com/business/2026/feb/05/us-job-openings-five-year-low-december-report",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "US job openings dropped to a five-year low in December 2025, report shows",
+      "text": "US job openings dropped to a five-year low in December 2025, report shows - Data from November 2025 was also revised lower amid a softening in labor market conditions at the end of the year"
+    },
+    {
+      "n": 7,
+      "id": "business/live/2026/mar/06/oil-biggest-weekly-gain-four-years-strait-of-hormuz-traffic-halt-stock-markets-dollar-imf-news-updates",
+      "date": "2026-03-06",
+      "url": "https://www.theguardian.com/business/live/2026/mar/06/oil-biggest-weekly-gain-four-years-strait-of-hormuz-traffic-halt-stock-markets-dollar-imf-news-updates",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Brent crude hits $90 as Kuwait ‘starts cutting oil production’; shock as US economy loses 92,000 jobs in February – as it happened",
+      "text": "Brent crude hits $90 as Kuwait ‘starts cutting oil production’; shock as US economy loses 92,000 jobs in February – as it happened - Huge miss in US jobs report suggests labor market weakening, as Middle East crisis drives oil price higher and higher"
+    },
+    {
+      "n": 8,
+      "id": "business/live/2026/feb/17/uk-unemployment-rate-hits-five-year-high-wage-growth-slows-rachel-reeves-bonds-borrowing-costs-news-updates",
+      "date": "2026-02-17",
+      "url": "https://www.theguardian.com/business/live/2026/feb/17/uk-unemployment-rate-hits-five-year-high-wage-growth-slows-rachel-reeves-bonds-borrowing-costs-news-updates",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "UK interest rate cut likely in March as unemployment rate rises; youth joblessness to ‘increase significantly’ in coming months – as it happened",
+      "text": "UK interest rate cut likely in March as unemployment rate rises; youth joblessness to ‘increase significantly’ in coming months – as it happened - City traders expect cut to UK interest rates next month after jobless rate rises to 5.2%"
+    }
+  ],
+  "text_block": "[1] (2026-02-11) US jobs report beats forecasts with 130,000 increase in January – as it happened - Wall Street futures extend gains after the data; unemployment rate dips to 4.3%\n[2] (2026-02-11) US added 130,000 jobs in January, surpassing expectations as 2025 growth is slashed - Unemployment rate was 4.3% in January with gains 13,000 less than the 143,000 jobs added a year ago, report shows\n[3] (2026-01-09) US hiring held firm in December capping weakest year of growth since pandemic - White House is meanwhile facing questions about an apparent embargo breach over Trump’s social media post\n[4] (2026-01-09) US economy added fewer jobs than forecast in December, but January interest rate cut very unlikely – as it happened - Economists say fall in US unemployment rate last month means Federal Reserve likely to leave borrowing costs unchanged at this month’s meeting\n[5] (2026-03-06) US lost 92,000 jobs in February just before Trump joined Iran conflict - The unemployment rate was 4.4% in February, with 126,000 jobs added in January\n[6] (2026-02-05) US job openings dropped to a five-year low in December 2025, report shows - Data from November 2025 was also revised lower amid a softening in labor market conditions at the end of the year\n[7] (2026-03-06) Brent crude hits $90 as Kuwait ‘starts cutting oil production’; shock as US economy loses 92,000 jobs in February – as it happened - Huge miss in US jobs report suggests labor market weakening, as Middle East crisis drives oil price higher and higher\n[8] (2026-02-17) UK interest rate cut likely in March as unemployment rate rises; youth joblessness to ‘increase significantly’ in coming months – as it happened - City traders expect cut to UK interest rates next month after jobless rate rises to 5.2%"
+}

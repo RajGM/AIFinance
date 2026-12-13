@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q4",
+    "agent": "unemployment_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/unemployment_v1.txt",
+    "prompt_sha256": "5cfa9ea31e7cda2b3f92cf7a5177c3719e7d15c26a0cc5ded5ec7c613649b83e",
+    "input_file": "data/processed/agent_inputs/main/2025Q4_unemployment.json",
+    "cache_keys": [
+      "9fa1b9100d40acc08df5e93eb43b4b4c2abfe27d367d4b08433e4a8046bc76de"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:42:43Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4210,
+      "completion_tokens": 152
+    },
+    "latency_s": 191.87,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q4",
+    "sub_answers": [
+      "rising",
+      "weak",
+      "cooling"
+    ],
+    "labour_tightness": -1.0,
+    "implied_inflation_pressure": -1.0,
+    "direction": "down",
+    "confidence": 0.2,
+    "key_drivers": [
+      "unemployment rising",
+      "hiring freezes"
+    ],
+    "evidence_article_ids": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      9,
+      10,
+      11,
+      13,
+      14
+    ],
+    "rationale": "Unemployment and jobless claims are rising, hiring and payroll growth are weak, and wage growth is cooling, indicating a loosening labour market, which should reduce wage and price pressure."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2026Q2",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1_short.txt",
+    "prompt_sha256": "0c6bdcbf86d74bef13fb8100e8680021841d626c883707cc96be081caa9eb52e",
+    "input_file": null,
+    "cache_keys": [
+      "edc5284177b60b20c0325f9fbe00c7079a5c493e21eb589090876c7db788e094"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:42:12Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 624,
+      "completion_tokens": 152
+    },
+    "latency_s": 42.62,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q2",
+    "forecast": "up",
+    "probability_up": 0.8,
+    "allocation": "inflation_hedge",
+    "rationale": "The recent sentiment signals suggest that the US inflation rate is likely to increase in the next quarter due to the ongoing Iran war and the Federal Reserve's signaling of a possible rate hike before year's end. With a confidence level of 0.8, the likelihood of higher inflation is relatively high, and it is important to hedge against this risk. Therefore, I allocate a higher proportion of the portfolio to inflation-hedging assets.",
+    "debate_round": false
+  }
+}

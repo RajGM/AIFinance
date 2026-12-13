@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2026Q1",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "3fb9d249af343c8d501ad4805025c55572d35f5fe467d912fbb19c0229b95ad1",
+    "input_file": "data/processed/agent_inputs/main/2026Q1_inflation.json",
+    "cache_keys": [
+      "40cb08d24db841ae9fa0c7b01619e79a4b8e4952a27450d6996d1e3d03cf220f"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:45:59Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 3978,
+      "completion_tokens": 171
+    },
+    "latency_s": 195.84,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q1",
+    "sub_answers": [
+      "Prices are described as rising, driven by distortions from the longest US government shutdown.",
+      "The Federal Reserve's stance is expected to tighten, with Trump nominating Kevin Warsh as Fed chair.",
+      "There are supply shocks, tariffs, and wage pressures that would change prices next quarter."
+    ],
+    "inflation_pressure": 0.5,
+    "direction": "up",
+    "confidence": 0.8,
+    "key_drivers": [
+      "rising prices",
+      "tightening Fed stance"
+    ],
+    "evidence_article_ids": [
+      1,
+      3,
+      4
+    ],
+    "rationale": "Rising prices, tightening Fed stance, and supply shocks/tariffs/wage pressures suggest inflation will rise next quarter."
+  }
+}

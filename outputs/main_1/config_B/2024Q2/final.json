@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q2",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2024Q2_fundamentals.json",
+    "cache_keys": [
+      "b3f5b6dc180e218a51499f81975dd589cddff7a2d9f8916850b8d4701a2c7540"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:27:24Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1124,
+      "completion_tokens": 188
+    },
+    "latency_s": 27.28,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q2",
+    "forecast": "down",
+    "probability_up": 0.42,
+    "weight_on_sentiment": 0.58,
+    "weight_on_data": 0.42,
+    "allocation": "nominal_duration",
+    "rationale": "The Inflation Sentiment Agent's revised inflation pressure of 0.2 is more in line with the recent decline in monthly CPI readings and the decrease in the inflation rate this quarter. The Unemployment Sentiment Agent's revised implied inflation pressure of -0.5 suggests a loosening labour market, which is also reflected in the recent decline in monthly CPI readings. The weight on sentiment is higher due to the Inflation Sentiment Agent's revised inflation pressure, while the weight on data is higher due to the Unemployment Sentiment Agent's revised implied inflation pressure. The allocation remains nominal_duration due to the forecast of a lower inflation rate.",
+    "debate_round": true
+  }
+}

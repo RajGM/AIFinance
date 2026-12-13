@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q1",
+    "agent": "debate_unemployment",
+    "config": "A",
+    "prompt_file": "prompts/debate_unemployment_v1.txt",
+    "prompt_sha256": "97f29fb88629a81c626edb4670ebdab96eac53ccb324731e68bee63167749df5",
+    "input_file": null,
+    "cache_keys": [
+      "6a872ced31c553063e2a9dbc5931baef071c07c8ce624232e51af90ef7ca57f5"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:20:31Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 444,
+      "completion_tokens": 53
+    },
+    "latency_s": 18.87,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "agent": "unemployment_sentiment",
+    "agree": false,
+    "objection": "Under-weights the labour-market link to prices",
+    "revised_implied_inflation_pressure": -0.2
+  }
+}

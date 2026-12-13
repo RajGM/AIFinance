@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2026Q1",
+    "agent": "debate_unemployment",
+    "config": "A",
+    "prompt_file": "prompts/debate_unemployment_v1.txt",
+    "prompt_sha256": "97f29fb88629a81c626edb4670ebdab96eac53ccb324731e68bee63167749df5",
+    "input_file": null,
+    "cache_keys": [
+      "dd27408a7918aec5d457a98f4203ef6c9ab4d2ae41cb4263b92fa3f817caa562"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:15:59Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 490,
+      "completion_tokens": 85
+    },
+    "latency_s": 23.11,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q1",
+    "agent": "unemployment_sentiment",
+    "agree": true,
+    "objection": "The draft under-weights the labour-market link to prices, which is a key driver of inflation. It also over-weights the Fed's tightening stance, which may not be as significant in the next quarter.",
+    "revised_implied_inflation_pressure": -0.2
+  }
+}

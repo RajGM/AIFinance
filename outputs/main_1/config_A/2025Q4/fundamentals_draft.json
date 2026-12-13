@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q4",
+    "agent": "fundamentals_draft",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "aad4e1097b317113e459e170a38a21759a5a3eec2244b897e28897755f56356b"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:13:41Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 557,
+      "completion_tokens": 137
+    },
+    "latency_s": 26.84,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q4",
+    "forecast": "down",
+    "probability_up": 0.3,
+    "allocation": "nominal_duration",
+    "rationale": "Although the Inflation Sentiment Agent indicates rising price pressures, the Unemployment Sentiment Agent suggests a loosening labour market with weak hiring and cooling wage growth. The labour-market link to prices is weak and lagged, and the Unemployment Sentiment Agent's low confidence level suggests its signal should be taken with caution. The Inflation Sentiment Agent's high confidence level does not outweigh the Unemployment Sentiment Agent's signal, leading to a forecast of lower inflation in the next quarter."
+  }
+}

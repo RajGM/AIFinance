@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q2",
+    "agent": "unemployment_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/unemployment_v1.txt",
+    "prompt_sha256": "70049375eb902afb90e8efcc45b5b24e86b7d7bdb72526b955eb5f637f8f8b0f",
+    "input_file": "data/processed/agent_inputs/main/2025Q2_unemployment.json",
+    "cache_keys": [
+      "a6de62f5d5729d5bc1a3b165568f502e1f2564f1c545190636641c464ee960d0"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:16:57Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4015,
+      "completion_tokens": 156
+    },
+    "latency_s": 181.48,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "sub_answers": [
+      "answer 1",
+      "answer 2",
+      "answer 3"
+    ],
+    "labour_tightness": -1.0,
+    "implied_inflation_pressure": 0.0,
+    "direction": "down",
+    "confidence": 0.5,
+    "key_drivers": [
+      "loosening labour market",
+      "hiring slowdown"
+    ],
+    "evidence_article_ids": [
+      2,
+      6
+    ],
+    "rationale": "A tightening labour market, with a hiring slowdown and rising unemployment, suggests a loosening labour market. This is driven by a slowdown in hiring and a rise in job losses, particularly in the federal sector. The labour market is tightening, but the impact on wage growth and inflation is uncertain."
+  }
+}

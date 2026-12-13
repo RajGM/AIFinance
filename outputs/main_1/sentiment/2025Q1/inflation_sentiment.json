@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q1",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "3fb9d249af343c8d501ad4805025c55572d35f5fe467d912fbb19c0229b95ad1",
+    "input_file": "data/processed/agent_inputs/main/2025Q1_inflation.json",
+    "cache_keys": [
+      "c1a0b6457bd54c5fcd10d56f127de36dad66e482d754f97c0420333f45795475"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:21:06Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4105,
+      "completion_tokens": 153
+    },
+    "latency_s": 198.98,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q1",
+    "sub_answers": [
+      "rising",
+      "holding",
+      "tariffs and wage pressures"
+    ],
+    "inflation_pressure": 0.3,
+    "direction": "down",
+    "confidence": 0.7,
+    "key_drivers": [
+      "uncertainty around the economic outlook",
+      "potential changes in trade and immigration policy"
+    ],
+    "evidence_article_ids": [
+      1,
+      6
+    ],
+    "rationale": "The Fed is holding interest rates steady amid uncertainty, and inflation remains above target levels. The Trump administration's policies, including tariffs and potential changes in immigration policy, are expected to increase inflation. However, the Fed is focused on separating the signal from the noise, and the outlook is not expected to change significantly."
+  }
+}

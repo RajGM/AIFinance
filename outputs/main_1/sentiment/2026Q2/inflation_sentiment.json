@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2026Q2",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "3fb9d249af343c8d501ad4805025c55572d35f5fe467d912fbb19c0229b95ad1",
+    "input_file": "data/processed/agent_inputs/main/2026Q2_inflation.json",
+    "cache_keys": [
+      "5094d9685149fa702002d93ad1a60e2f46de5a0583dca10815037a909691465f"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:52:15Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 3992,
+      "completion_tokens": 174
+    },
+    "latency_s": 189.43,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q2",
+    "sub_answers": [
+      "rising",
+      "tightening",
+      "tariffs and war pressures"
+    ],
+    "inflation_pressure": 0.5,
+    "direction": "down",
+    "confidence": 0.7,
+    "key_drivers": [
+      "rising inflation",
+      "tightening monetary policy"
+    ],
+    "evidence_article_ids": [
+      4,
+      5
+    ],
+    "rationale": "The articles suggest that price pressures are rising, but the Fed is expected to hold interest rates steady, and the war in the Middle East is expected to ease inflationary pressures. The Fed's new chair, Kevin Warsh, is expected to tighten monetary policy, but the articles do not suggest that he will raise interest rates. The overall effect is a slight increase in inflation pressure, but the Fed's actions are expected to keep inflation in check."
+  }
+}

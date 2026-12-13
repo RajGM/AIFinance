@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2026Q1",
+    "agent": "unemployment_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/unemployment_v1.txt",
+    "prompt_sha256": "5cfa9ea31e7cda2b3f92cf7a5177c3719e7d15c26a0cc5ded5ec7c613649b83e",
+    "input_file": "data/processed/agent_inputs/main/2026Q1_unemployment.json",
+    "cache_keys": [
+      "6631fffe96a5748eeeb052fabc259871196f92b24e8efb62e20d2c8acd63ab51"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:49:06Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4146,
+      "completion_tokens": 146
+    },
+    "latency_s": 186.81,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q1",
+    "sub_answers": [
+      "loosening",
+      "weak",
+      "cooling"
+    ],
+    "labour_tightness": -1.0,
+    "implied_inflation_pressure": -1.0,
+    "direction": "down",
+    "confidence": 0.6,
+    "key_drivers": [
+      "labour market weakening",
+      "oil price surge"
+    ],
+    "evidence_article_ids": [
+      5,
+      6,
+      8
+    ],
+    "rationale": "A tightening labour market is indicated by the recent decline in job openings and the unexpected loss of 92,000 jobs in February. The oil price surge and weakening labour market suggest a loosening labour market, which would reduce wage and price pressure."
+  }
+}

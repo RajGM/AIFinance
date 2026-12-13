@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2025Q4",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1_short.txt",
+    "prompt_sha256": "0c6bdcbf86d74bef13fb8100e8680021841d626c883707cc96be081caa9eb52e",
+    "input_file": null,
+    "cache_keys": [
+      "5b5fe290863b59f5ae362412afc51f8e4e7c63dd12c01c2a9b019b5e5c1bea99"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:40:44Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 486,
+      "completion_tokens": 105
+    },
+    "latency_s": 36.81,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q4",
+    "forecast": "up",
+    "probability_up": 0.8,
+    "allocation": "inflation_hedge",
+    "rationale": "The cancellation of the October inflation report and the Fed's decision to cut interest rates twice this year suggest that inflation pressure may be building in the US economy, which warrants a higher allocation to inflation hedging assets.",
+    "debate_round": false
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2023Q3",
+  "agent": "unemployment",
+  "query": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+  "window": [
+    "2023-07-01",
+    "2023-09-30"
+  ],
+  "built_at": "2026-12-13T20:35:31Z",
+  "counts": {
+    "total_available": 400,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 34,
+    "dropped_no_us_marker": 2,
+    "n_after_filter": 64,
+    "n_given_to_agent": 8,
+    "date_min": "2023-07-07",
+    "date_max": "2023-09-14"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2023/aug/04/us-economy-july-jobs-labor-market",
+      "date": "2023-08-04",
+      "url": "https://www.theguardian.com/business/2023/aug/04/us-economy-july-jobs-labor-market",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US economy adds 187,000 July jobs in sign labor market is cooling",
+      "text": "US economy adds 187,000 July jobs in sign labor market is cooling - Figure is less than expected in first jobs report since Fed raised interest rate to 22-year high"
+    },
+    {
+      "n": 2,
+      "id": "business/2023/sep/01/us-jobs-report-august-2023-inflation",
+      "date": "2023-09-01",
+      "url": "https://www.theguardian.com/business/2023/sep/01/us-jobs-report-august-2023-inflation",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "Biden hails strength of economy as US adds 187,000 jobs in August",
+      "text": "Biden hails strength of economy as US adds 187,000 jobs in August - Number of new jobs matches July’s total, reflecting resilience of labor market even with high interest rates"
+    },
+    {
+      "n": 3,
+      "id": "business/live/2023/aug/04/uk-economy-hunt-bank-of-england-interest-rates-us-jobs-report-business-live",
+      "date": "2023-08-04",
+      "url": "https://www.theguardian.com/business/live/2023/aug/04/uk-economy-hunt-bank-of-england-interest-rates-us-jobs-report-business-live",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "Hopes of ‘soft landing’ as US jobs growth slows; UK economy caught ‘in low-growth trap’ – as it happened",
+      "text": "Hopes of ‘soft landing’ as US jobs growth slows; UK economy caught ‘in low-growth trap’ – as it happened - Fewer jobs created last month than expected, but economists hope the US can avoid recession"
+    },
+    {
+      "n": 4,
+      "id": "business/live/2023/jul/07/uk-house-prices-fall-halifax-stock-markets-us-jobs-ftse-bonds-business-live",
+      "date": "2023-07-07",
+      "url": "https://www.theguardian.com/business/live/2023/jul/07/uk-house-prices-fall-halifax-stock-markets-us-jobs-ftse-bonds-business-live",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "US wage growth stronger than expected in June, but job creation slows – as it happened",
+      "text": "US wage growth stronger than expected in June, but job creation slows – as it happened - Wages rose by 0.4% last month, while total nonfarm payroll employment increased by 209,000, and the unemployment rate has dropped to 3.6%"
+    },
+    {
+      "n": 5,
+      "id": "business/2023/jul/07/june-jobs-report-2023-unemployment-rate",
+      "date": "2023-07-07",
+      "url": "https://www.theguardian.com/business/2023/jul/07/june-jobs-report-2023-unemployment-rate",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "US economy adds 209,000 jobs in June as hiring slows",
+      "text": "US economy adds 209,000 jobs in June as hiring slows - Rise was lower than the 240,000 jobs economists had expected though job market remains robust"
+    },
+    {
+      "n": 6,
+      "id": "business/live/2023/sep/01/uk-house-prices-fall-rail-strikes-ticket-office-closures-bank-of-england-us-non-farm-payrolls-jobs-ftse-100-business-live",
+      "date": "2023-09-01",
+      "url": "https://www.theguardian.com/business/live/2023/sep/01/uk-house-prices-fall-rail-strikes-ticket-office-closures-bank-of-england-us-non-farm-payrolls-jobs-ftse-100-business-live",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "Surprise jump in US unemployment; UK economy hit pre-pandemic levels in 2021, new data shows – as it happened",
+      "text": "Surprise jump in US unemployment; UK economy hit pre-pandemic levels in 2021, new data shows – as it happened - Live, rolling coverage of business, economics and financial markets"
+    },
+    {
+      "n": 7,
+      "id": "business/live/2023/aug/02/markets-fall--us-credit-downgrade-taylor-wimpey-warns-rising-interest-rates-weakened-housing-market",
+      "date": "2023-08-02",
+      "url": "https://www.theguardian.com/business/live/2023/aug/02/markets-fall--us-credit-downgrade-taylor-wimpey-warns-rising-interest-rates-weakened-housing-market",
+      "section": "business",
+      "guardian_rank": 10,
+      "headline": "Wall Street opens in the red amid global market rout after US credit downgrade – as it happened",
+      "text": "Wall Street opens in the red amid global market rout after US credit downgrade – as it happened - Global stock markets tumble after Fitch downgrade; US ADP jobs report much stronger than expected"
+    },
+    {
+      "n": 8,
+      "id": "business/2023/sep/14/australian-economy-august-jobs-numbers-increase",
+      "date": "2023-09-14",
+      "url": "https://www.theguardian.com/business/2023/sep/14/australian-economy-august-jobs-numbers-increase",
+      "section": "business",
+      "guardian_rank": 13,
+      "headline": "Australian economy adds 65,000 jobs in August, raising prospect of further rate hikes",
+      "text": "Australian economy adds 65,000 jobs in August, raising prospect of further rate hikes - Unemployment rate remains steady at 3.7% in a sign that the economy could avoid a hard landing as impact of 12 interest rate rises is felt by households"
+    }
+  ],
+  "text_block": "[1] (2023-08-04) US economy adds 187,000 July jobs in sign labor market is cooling - Figure is less than expected in first jobs report since Fed raised interest rate to 22-year high\n[2] (2023-09-01) Biden hails strength of economy as US adds 187,000 jobs in August - Number of new jobs matches July’s total, reflecting resilience of labor market even with high interest rates\n[3] (2023-08-04) Hopes of ‘soft landing’ as US jobs growth slows; UK economy caught ‘in low-growth trap’ – as it happened - Fewer jobs created last month than expected, but economists hope the US can avoid recession\n[4] (2023-07-07) US wage growth stronger than expected in June, but job creation slows – as it happened - Wages rose by 0.4% last month, while total nonfarm payroll employment increased by 209,000, and the unemployment rate has dropped to 3.6%\n[5] (2023-07-07) US economy adds 209,000 jobs in June as hiring slows - Rise was lower than the 240,000 jobs economists had expected though job market remains robust\n[6] (2023-09-01) Surprise jump in US unemployment; UK economy hit pre-pandemic levels in 2021, new data shows – as it happened - Live, rolling coverage of business, economics and financial markets\n[7] (2023-08-02) Wall Street opens in the red amid global market rout after US credit downgrade – as it happened - Global stock markets tumble after Fitch downgrade; US ADP jobs report much stronger than expected\n[8] (2023-09-14) Australian economy adds 65,000 jobs in August, raising prospect of further rate hikes - Unemployment rate remains steady at 3.7% in a sign that the economy could avoid a hard landing as impact of 12 interest rate rises is felt by households"
+}

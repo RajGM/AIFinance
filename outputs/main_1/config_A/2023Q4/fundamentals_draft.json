@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q4",
+    "agent": "fundamentals_draft",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "255b19049b19d53b3aa9dae64b8b9f93123b72a267aea2da8318f43c3837adaf"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:01:06Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 566,
+      "completion_tokens": 210
+    },
+    "latency_s": 32.42,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q4",
+    "forecast": "down",
+    "probability_up": 0.3,
+    "allocation": "nominal_duration",
+    "rationale": "Both sentiment agents agree that inflation pressure is easing, with the Inflation Sentiment Agent citing easing prices and expected rate cuts, and the Unemployment Sentiment Agent pointing to a cooling labour market and a tightening labour market. The agents' confidence levels are also relatively high, with the Inflation Sentiment Agent being more confident (0.8) than the Unemployment Sentiment Agent (0.6). However, the Unemployment Sentiment Agent's implied inflation pressure (-1.0) is slightly stronger than the Inflation Sentiment Agent's (-0.2), suggesting that the labour market link to prices may be more significant. Given the overall consensus and the agents' confidence levels, I trust the Unemployment Sentiment Agent's view, which suggests a downward pressure on inflation rates, with prices expected to continue slowing."
+  }
+}

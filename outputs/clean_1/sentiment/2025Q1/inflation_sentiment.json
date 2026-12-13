@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2025Q1",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1_short.txt",
+    "prompt_sha256": "45b515c5bc1260b348c0f599beb22ec6b8ea9bebb3fc2571feb5bd5efd275ca1",
+    "input_file": "data/processed/agent_inputs/clean/2025Q1_inflation.json",
+    "cache_keys": [
+      "90f0a9c13f8741a01404d39954bbd4e93f7378cbe4c704fe82d46f895aea3762"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:52:52Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 765,
+      "completion_tokens": 209
+    },
+    "latency_s": 56.34,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q1",
+    "inflation_pressure": 0.7,
+    "direction": "up",
+    "confidence": 0.8,
+    "key_drivers": [
+      "government policies",
+      "trade war"
+    ],
+    "evidence_article_ids": [
+      1,
+      2,
+      3,
+      4,
+      7
+    ],
+    "rationale": "The US year-on-year CPI inflation rate is expected to increase in 2025Q2, driven by recent government policies and the ongoing trade war. While inflation has declined from its peak in 2022, it remains above the Federal Reserve's target rate of 2%, and the central bank is expected to keep interest rates low to support economic growth. However, the uncertainty surrounding the trade war and potential impact on inflation is high, leading to a lower level of confidence in the inflation outlook."
+  }
+}

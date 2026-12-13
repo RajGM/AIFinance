@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q3",
+    "agent": "debate_inflation",
+    "config": "B",
+    "prompt_file": "prompts/debate_inflation_v1.txt",
+    "prompt_sha256": "10bfaba17f10a352c95a8e4d7b28f85e201c38f60014997f382d6343a525e20a",
+    "input_file": null,
+    "cache_keys": [
+      "0dfd96921f5cdf6791fc5c895a0f92eee6f047759e933b3addcd418fe572eb9e"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:22:17Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 448,
+      "completion_tokens": 69
+    },
+    "latency_s": 10.12,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q3",
+    "agent": "inflation_sentiment",
+    "agree": false,
+    "objection": "Under-weights the impact of easing inflation and Federal Reserve holding rates, over-weighting data on a cooling labour market and recent CPI readings.",
+    "revised_inflation_pressure": -0.1
+  }
+}

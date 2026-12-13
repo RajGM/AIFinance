@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q2",
+    "agent": "fundamentals_draft",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2025Q2_fundamentals.json",
+    "cache_keys": [
+      "977bcacac7fc0f9236738840dfaca5f1311494def0a36c2c2a08ef9739c5bba2"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:45:16Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 777,
+      "completion_tokens": 117
+    },
+    "latency_s": 8.93,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "forecast": "down",
+    "probability_up": 0.23,
+    "weight_on_sentiment": 0.38,
+    "weight_on_data": 0.62,
+    "allocation": "nominal_duration",
+    "rationale": "Data shows a decline in the inflation rate, while sentiment agents disagree, with the Inflation Sentiment Agent expecting an increase and the Unemployment Sentiment Agent expecting a decrease, but data suggests a cooling labour market, which is more consistent with the Unemployment Sentiment Agent's view."
+  }
+}

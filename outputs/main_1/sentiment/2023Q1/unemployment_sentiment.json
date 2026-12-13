@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q1",
+    "agent": "unemployment_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/unemployment_v1.txt",
+    "prompt_sha256": "5cfa9ea31e7cda2b3f92cf7a5177c3719e7d15c26a0cc5ded5ec7c613649b83e",
+    "input_file": "data/processed/agent_inputs/main/2023Q1_unemployment.json",
+    "cache_keys": [
+      "ce804853624ab361e38b80727064bc51efe0294813ed8c1769414b461a52e0f6"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:32:44Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4160,
+      "completion_tokens": 139
+    },
+    "latency_s": 191.88,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "sub_answers": [
+      "rising",
+      "strong",
+      "accelerating"
+    ],
+    "labour_tightness": 1.0,
+    "implied_inflation_pressure": 1.0,
+    "direction": "up",
+    "confidence": 0.8,
+    "key_drivers": [
+      "strong job growth",
+      "accelerating wage growth"
+    ],
+    "evidence_article_ids": [
+      1,
+      2
+    ],
+    "rationale": "Strong job growth and accelerating wage growth suggest a tight labour market, with inflationary pressures rising. The Fed's interest rate hikes are aimed at cooling the economy, but the labour market remains strong, indicating a tight labour market."
+  }
+}

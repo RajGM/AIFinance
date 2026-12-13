@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q3",
+    "agent": "unemployment_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/unemployment_v1.txt",
+    "prompt_sha256": "5cfa9ea31e7cda2b3f92cf7a5177c3719e7d15c26a0cc5ded5ec7c613649b83e",
+    "input_file": "data/processed/agent_inputs/main/2024Q3_unemployment.json",
+    "cache_keys": [
+      "a5b8b588e8a26f5ed23115c348303bc6fb62685a6bf1bee656da3d69a15f3059"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:11:11Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4039,
+      "completion_tokens": 159
+    },
+    "latency_s": 195.83,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q3",
+    "sub_answers": [
+      "rising",
+      "weak",
+      "cooling"
+    ],
+    "labour_tightness": -1.0,
+    "implied_inflation_pressure": -1.0,
+    "direction": "down",
+    "confidence": 0.6,
+    "key_drivers": [
+      "labour market cooling",
+      "interest rate cut"
+    ],
+    "evidence_article_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rationale": "A tightening labour market, cooling job growth, and a strong expectation of interest rate cuts suggest a loosening labour market, easing inflation pressure."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2025Q2",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1_short.txt",
+    "prompt_sha256": "45b515c5bc1260b348c0f599beb22ec6b8ea9bebb3fc2571feb5bd5efd275ca1",
+    "input_file": "data/processed/agent_inputs/clean/2025Q2_inflation.json",
+    "cache_keys": [
+      "218abf81f313864a1d463933b22a61641a1411661acd3782dc1483d682645205"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:54:48Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 730,
+      "completion_tokens": 158
+    },
+    "latency_s": 54.33,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "inflation_pressure": 0.5,
+    "direction": "up",
+    "confidence": 0.8,
+    "key_drivers": [
+      "tariffs",
+      "trade_strategy"
+    ],
+    "evidence_article_ids": [
+      4,
+      7
+    ],
+    "rationale": "The Federal Reserve has held interest rates despite Trump's demands to lower them, citing concerns about inflation and jobs risks. The central bank has also warned of the impact of tariffs on US prices, and the inflation rate has slowed in recent months. These factors suggest that inflation pressure may be increasing in the near term."
+  }
+}

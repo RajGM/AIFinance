@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q1",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2023Q1_fundamentals.json",
+    "cache_keys": [
+      "1b1d3c98c50bc0e18602e3ba61dd20d828021ebcf4b3b7df7e10696d6e9b6624"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:19:56Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1122,
+      "completion_tokens": 213
+    },
+    "latency_s": 30.3,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "forecast": "down",
+    "probability_up": 0.45,
+    "weight_on_sentiment": 0.55,
+    "weight_on_data": 0.45,
+    "allocation": "nominal_duration",
+    "rationale": "Taking into account the objections from the sentiment agents, the Inflation Sentiment Agent suggests a stronger impact of the strong labor market on the inflation signal, which increases the inflation pressure. The Unemployment Sentiment Agent highlights the importance of labor market tightness, which also supports a higher inflation pressure. However, the data still shows a decline in the year-on-year CPI inflation rate this quarter (-1.36 pp), which remains the primary driver of the forecast. The weight on data is adjusted to reflect the increased importance of the labor market signals, while the weight on sentiment is adjusted to reflect the stronger inflation pressure. The allocation remains set to nominal_duration due to the forecast of a lower inflation rate, which is more in line with the nominal bond market's expectations.",
+    "debate_round": true
+  }
+}

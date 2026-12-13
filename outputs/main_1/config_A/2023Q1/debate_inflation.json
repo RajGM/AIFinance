@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q1",
+    "agent": "debate_inflation",
+    "config": "A",
+    "prompt_file": "prompts/debate_inflation_v1.txt",
+    "prompt_sha256": "10bfaba17f10a352c95a8e4d7b28f85e201c38f60014997f382d6343a525e20a",
+    "input_file": null,
+    "cache_keys": [
+      "5b0318607199fbb92f4176183b561b7b70dc92688df06e7ed611e929eeb6cd13"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:56:27Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 469,
+      "completion_tokens": 86
+    },
+    "latency_s": 22.01,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "agent": "inflation_sentiment",
+    "agree": false,
+    "objection": "The draft over-weights the Unemployment Sentiment Agent's indicators, which are weakly linked to inflationary pressures, and under-weights the Inflation Sentiment Agent's stronger confidence and more direct indicators of easing inflation.",
+    "revised_inflation_pressure": -0.1
+  }
+}

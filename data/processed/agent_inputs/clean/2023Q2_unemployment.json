@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2023Q2",
+  "agent": "unemployment",
+  "query": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+  "window": [
+    "2023-04-01",
+    "2023-06-30"
+  ],
+  "built_at": "2026-12-13T20:35:31Z",
+  "counts": {
+    "total_available": 405,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 32,
+    "dropped_no_us_marker": 8,
+    "n_after_filter": 60,
+    "n_given_to_agent": 8,
+    "date_min": "2023-04-07",
+    "date_max": "2023-06-14"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/2023/apr/07/us-jobs-report-march-2023",
+      "date": "2023-04-07",
+      "url": "https://www.theguardian.com/business/2023/apr/07/us-jobs-report-march-2023",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US adds 236,000 jobs in March as labor market weakens",
+      "text": "US adds 236,000 jobs in March as labor market weakens - March saw fewer jobs added to economy compared with February as effects of Fed’s interest rate increases are felt"
+    },
+    {
+      "n": 2,
+      "id": "business/live/2023/may/05/pound-dollar-us-banking-turmoil-jobs-report-inflation-recession-business-live",
+      "date": "2023-05-05",
+      "url": "https://www.theguardian.com/business/live/2023/may/05/pound-dollar-us-banking-turmoil-jobs-report-inflation-recession-business-live",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "US economy beats forecasts with 253,000 new jobs in April, as jobless rate falls to 3.4% – as it happened",
+      "text": "US economy beats forecasts with 253,000 new jobs in April, as jobless rate falls to 3.4% – as it happened - Latest US jobs report beats forecasts, although February and March’s data has been revised down"
+    },
+    {
+      "n": 3,
+      "id": "business/2023/jun/14/fed-interest-rate-pause-inflation",
+      "date": "2023-06-14",
+      "url": "https://www.theguardian.com/business/2023/jun/14/fed-interest-rate-pause-inflation",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "Federal Reserve officials announce pause in US interest-rate hikes",
+      "text": "Federal Reserve officials announce pause in US interest-rate hikes - Even with the pause, Fed officials suggest further increases may come depending on how close economy gets to 2% inflation target"
+    },
+    {
+      "n": 4,
+      "id": "business/2023/may/05/us-economy-april-jobs-growth-interest-rates",
+      "date": "2023-05-05",
+      "url": "https://www.theguardian.com/business/2023/may/05/us-economy-april-jobs-growth-interest-rates",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "US employers added 253,000 jobs in April showing jobs market remains robust",
+      "text": "US employers added 253,000 jobs in April showing jobs market remains robust - April broke downward trend in growth of labor market, which has been slowing over the last few months"
+    },
+    {
+      "n": 5,
+      "id": "business/2023/may/03/interest-rates-increase-federal-reserve-vote",
+      "date": "2023-05-03",
+      "url": "https://www.theguardian.com/business/2023/may/03/interest-rates-increase-federal-reserve-vote",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "US Federal Reserve votes to increase interest rates to 16-year high",
+      "text": "US Federal Reserve votes to increase interest rates to 16-year high - Rise in benchmark interest rate is 10th hike since March 2022, when the Fed started its rapid inflation-fighting campaign"
+    },
+    {
+      "n": 6,
+      "id": "business/live/2023/jun/02/france-threat-credit-rating-downgrade-standard-poors-fiat-us-jobs-report-markets-business-live",
+      "date": "2023-06-02",
+      "url": "https://www.theguardian.com/business/live/2023/jun/02/france-threat-credit-rating-downgrade-standard-poors-fiat-us-jobs-report-markets-business-live",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "FTSE 100 posts biggest jump since March as US economy adds 339,000 new jobs – as it happened",
+      "text": "FTSE 100 posts biggest jump since March as US economy adds 339,000 new jobs – as it happened - US economy added more jobs than forecast last month, with March and April’s data revised higher too, but unemployment rate has jumped to 3.7%"
+    },
+    {
+      "n": 7,
+      "id": "business/2023/jun/02/us-jobs-report-may-unemployment-rate",
+      "date": "2023-06-02",
+      "url": "https://www.theguardian.com/business/2023/jun/02/us-jobs-report-may-unemployment-rate",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "US jobs market remains strong despite high interest rates and debt ceiling fight",
+      "text": "US jobs market remains strong despite high interest rates and debt ceiling fight - US adds 339,000 jobs in May, surpassing forecasts, as unemployment rate increases slightly to 3.7%"
+    },
+    {
+      "n": 8,
+      "id": "business/live/2023/jun/08/uk-housing-market-housebuilder-interest-rate-rises-stock-market-ftse-business-live",
+      "date": "2023-06-08",
+      "url": "https://www.theguardian.com/business/live/2023/jun/08/uk-housing-market-housebuilder-interest-rate-rises-stock-market-ftse-business-live",
+      "section": "business",
+      "guardian_rank": 10,
+      "headline": "Eurozone falls into recession; US jobless claims jump; storm clouds over UK housing – business live",
+      "text": "Eurozone falls into recession; US jobless claims jump; storm clouds over UK housing – business live - Eurozone economy shrank by 0.1% in the final quarter of last year, and the first three months of 2023, putting it into technical recession"
+    }
+  ],
+  "text_block": "[1] (2023-04-07) US adds 236,000 jobs in March as labor market weakens - March saw fewer jobs added to economy compared with February as effects of Fed’s interest rate increases are felt\n[2] (2023-05-05) US economy beats forecasts with 253,000 new jobs in April, as jobless rate falls to 3.4% – as it happened - Latest US jobs report beats forecasts, although February and March’s data has been revised down\n[3] (2023-06-14) Federal Reserve officials announce pause in US interest-rate hikes - Even with the pause, Fed officials suggest further increases may come depending on how close economy gets to 2% inflation target\n[4] (2023-05-05) US employers added 253,000 jobs in April showing jobs market remains robust - April broke downward trend in growth of labor market, which has been slowing over the last few months\n[5] (2023-05-03) US Federal Reserve votes to increase interest rates to 16-year high - Rise in benchmark interest rate is 10th hike since March 2022, when the Fed started its rapid inflation-fighting campaign\n[6] (2023-06-02) FTSE 100 posts biggest jump since March as US economy adds 339,000 new jobs – as it happened - US economy added more jobs than forecast last month, with March and April’s data revised higher too, but unemployment rate has jumped to 3.7%\n[7] (2023-06-02) US jobs market remains strong despite high interest rates and debt ceiling fight - US adds 339,000 jobs in May, surpassing forecasts, as unemployment rate increases slightly to 3.7%\n[8] (2023-06-08) Eurozone falls into recession; US jobless claims jump; storm clouds over UK housing – business live - Eurozone economy shrank by 0.1% in the final quarter of last year, and the first three months of 2023, putting it into technical recession"
+}

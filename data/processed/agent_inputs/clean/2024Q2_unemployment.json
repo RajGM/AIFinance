@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2024Q2",
+  "agent": "unemployment",
+  "query": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+  "window": [
+    "2024-04-01",
+    "2024-06-30"
+  ],
+  "built_at": "2026-12-13T20:35:32Z",
+  "counts": {
+    "total_available": 399,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 28,
+    "dropped_no_us_marker": 8,
+    "n_after_filter": 64,
+    "n_given_to_agent": 8,
+    "date_min": "2024-05-01",
+    "date_max": "2024-06-13"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/live/2024/jun/07/uk-house-prices-stable-may-interest-rates-us-jobs-report-employment-business-live",
+      "date": "2024-06-07",
+      "url": "https://www.theguardian.com/business/live/2024/jun/07/uk-house-prices-stable-may-interest-rates-us-jobs-report-employment-business-live",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US dollar rallies as strong jobs report dampens rate cut hopes – as it happened",
+      "text": "US dollar rallies as strong jobs report dampens rate cut hopes – as it happened - US economy created many more jobs than expected in May, but unemployment rate has risen to 4%"
+    },
+    {
+      "n": 2,
+      "id": "business/article/2024/jun/07/may-jobs-report",
+      "date": "2024-06-07",
+      "url": "https://www.theguardian.com/business/article/2024/jun/07/may-jobs-report",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "US adds 272,000 jobs as labor market holds unexpectedly strong",
+      "text": "US adds 272,000 jobs as labor market holds unexpectedly strong - Figures show unexpected resiliency of job market as Fed keeps interest rates high try to tamp down 3.4% inflation"
+    },
+    {
+      "n": 3,
+      "id": "business/article/2024/may/03/us-april-jobs-report",
+      "date": "2024-05-03",
+      "url": "https://www.theguardian.com/business/article/2024/may/03/us-april-jobs-report",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "US adds 175,000 April jobs as hiring slows and unemployment stays steady",
+      "text": "US adds 175,000 April jobs as hiring slows and unemployment stays steady - April’s figure was lower than forecast and unemployment rate ticked up over the month but still market remains strong"
+    },
+    {
+      "n": 4,
+      "id": "business/article/2024/jun/13/australias-unemployment-rate-dips-to-4-as-economy-adds-40000-new-jobs",
+      "date": "2024-06-13",
+      "url": "https://www.theguardian.com/business/article/2024/jun/13/australias-unemployment-rate-dips-to-4-as-economy-adds-40000-new-jobs",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "Australia’s unemployment rate dips to 4% as economy adds 40,000 new jobs",
+      "text": "Australia’s unemployment rate dips to 4% as economy adds 40,000 new jobs - Jobless rate eases as employers shrug off rising costs to keep adding to their workforces"
+    },
+    {
+      "n": 5,
+      "id": "business/2024/may/01/federal-reserve-interest-rates",
+      "date": "2024-05-01",
+      "url": "https://www.theguardian.com/business/2024/may/01/federal-reserve-interest-rates",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "US Federal Reserve holds interest rates steady as inflation ticks up",
+      "text": "US Federal Reserve holds interest rates steady as inflation ticks up - Fed announces it will keep interest rates at 5.25% to 5.5% as rate of inflation remains above target of 2%"
+    },
+    {
+      "n": 6,
+      "id": "business/article/2024/jun/12/inflation-economy-presidential-election",
+      "date": "2024-06-12",
+      "url": "https://www.theguardian.com/business/article/2024/jun/12/inflation-economy-presidential-election",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "Federal Reserve holds interest rates at two-decade high as it waits for inflation to cool",
+      "text": "Federal Reserve holds interest rates at two-decade high as it waits for inflation to cool - Instead of cutting rates, central bank keeps them between 5.25% and 5.5%, where they have been for nearly a year"
+    },
+    {
+      "n": 7,
+      "id": "business/live/2024/may/03/oil-prices-weekly-drop-us-jobs-market-wages-stock-markets-business-live",
+      "date": "2024-05-03",
+      "url": "https://www.theguardian.com/business/live/2024/may/03/oil-prices-weekly-drop-us-jobs-market-wages-stock-markets-business-live",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Interest rate cut bets rise as US job creation slows; FTSE 100 at record high – as it happened",
+      "text": "Interest rate cut bets rise as US job creation slows; FTSE 100 at record high – as it happened - Rolling coverage of the latest economic and financial news"
+    },
+    {
+      "n": 8,
+      "id": "business/live/2024/jun/11/uk-unemployment-rate-rises-labour-market-cools-wage-growth-sticky-business-live",
+      "date": "2024-06-11",
+      "url": "https://www.theguardian.com/business/live/2024/jun/11/uk-unemployment-rate-rises-labour-market-cools-wage-growth-sticky-business-live",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Pre-election UK interest rate cut unlikely despite cooling jobs market and rising mortgage arrears; Moody’s warns France over snap election – as it happened",
+      "text": "Pre-election UK interest rate cut unlikely despite cooling jobs market and rising mortgage arrears; Moody’s warns France over snap election – as it happened - Latest UK labour market report shows signs of cooling, as jobless rate hits highest since 2021"
+    }
+  ],
+  "text_block": "[1] (2024-06-07) US dollar rallies as strong jobs report dampens rate cut hopes – as it happened - US economy created many more jobs than expected in May, but unemployment rate has risen to 4%\n[2] (2024-06-07) US adds 272,000 jobs as labor market holds unexpectedly strong - Figures show unexpected resiliency of job market as Fed keeps interest rates high try to tamp down 3.4% inflation\n[3] (2024-05-03) US adds 175,000 April jobs as hiring slows and unemployment stays steady - April’s figure was lower than forecast and unemployment rate ticked up over the month but still market remains strong\n[4] (2024-06-13) Australia’s unemployment rate dips to 4% as economy adds 40,000 new jobs - Jobless rate eases as employers shrug off rising costs to keep adding to their workforces\n[5] (2024-05-01) US Federal Reserve holds interest rates steady as inflation ticks up - Fed announces it will keep interest rates at 5.25% to 5.5% as rate of inflation remains above target of 2%\n[6] (2024-06-12) Federal Reserve holds interest rates at two-decade high as it waits for inflation to cool - Instead of cutting rates, central bank keeps them between 5.25% and 5.5%, where they have been for nearly a year\n[7] (2024-05-03) Interest rate cut bets rise as US job creation slows; FTSE 100 at record high – as it happened - Rolling coverage of the latest economic and financial news\n[8] (2024-06-11) Pre-election UK interest rate cut unlikely despite cooling jobs market and rising mortgage arrears; Moody’s warns France over snap election – as it happened - Latest UK labour market report shows signs of cooling, as jobless rate hits highest since 2021"
+}

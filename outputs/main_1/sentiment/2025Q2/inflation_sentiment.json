@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q2",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "3fb9d249af343c8d501ad4805025c55572d35f5fe467d912fbb19c0229b95ad1",
+    "input_file": "data/processed/agent_inputs/main/2025Q2_inflation.json",
+    "cache_keys": [
+      "a74b98b8f2e1926a00cb28ea3cfe7231ce47a4beda613ff2db21404fa881f95e"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:27:15Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4024,
+      "completion_tokens": 110
+    },
+    "latency_s": 179.89,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "sub_answers": [
+      "rising",
+      "holding",
+      "tariffs and wage pressures"
+    ],
+    "inflation_pressure": 0.5,
+    "direction": "up",
+    "confidence": 0.6,
+    "key_drivers": [
+      "tariffs and wage pressures",
+      "Federal Reserve's stance"
+    ],
+    "evidence_article_ids": [
+      2,
+      5
+    ],
+    "rationale": "The Fed's stance is holding, but tariffs and wage pressures are rising, indicating a potential increase in inflation pressure."
+  }
+}

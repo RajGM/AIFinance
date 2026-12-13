@@ -1,0 +1,26 @@
+{
+  "profile": "main",
+  "quarter": "2024Q4",
+  "agent": "fundamentals",
+  "built_at": "2026-12-13T21:44:07Z",
+  "note": "Only observations dated on or before the end of the quarter. No t+1 values.",
+  "table": {
+    "quarter": "2024Q4",
+    "months": [
+      "Oct 2024",
+      "Nov 2024",
+      "Dec 2024"
+    ],
+    "pi_t": 2.72,
+    "pi_t_minus_1": 2.66,
+    "delta_pi": 0.07,
+    "monthly_yoy": [
+      2.58,
+      2.72,
+      2.87
+    ],
+    "u_t": 4.13,
+    "du_t": -0.03
+  },
+  "table_text": "OFFICIAL US DATA (FRED) AVAILABLE AT THE END OF 2024Q4\n- CPI inflation, year-on-year, quarterly average, 2024Q4 (pi_t): 2.72%\n- Previous quarter (pi_t-1): 2.66%\n- Change in the inflation rate this quarter (pi_t - pi_t-1): +0.07 pp\n- Last three monthly CPI year-on-year readings: Oct 2024: 2.58%, Nov 2024: 2.72%, Dec 2024: 2.87%\n- Unemployment rate, quarterly average (u_t): 4.13%\n- Change in unemployment rate this quarter (du_t): -0.03 pp"
+}

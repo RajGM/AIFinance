@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q1",
+    "agent": "fundamentals_final",
+    "config": "A",
+    "prompt_file": "prompts/fundamentals_A_v1.txt",
+    "prompt_sha256": "e585015b33e682292a32b6042f42f02b675c44f084a00b3564d6fc48b97bf911",
+    "input_file": null,
+    "cache_keys": [
+      "42db1078c14c5bd066ac47ad40aaabc4c1a392ed53bb6769f254ab896c44985b"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T19:57:16Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 930,
+      "completion_tokens": 167
+    },
+    "latency_s": 26.65,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "forecast": "up",
+    "probability_up": 0.55,
+    "allocation": "inflation_hedge",
+    "rationale": "The Unemployment Sentiment Agent's stronger confidence and more direct indicators of inflationary pressures, combined with the labour-market indicators suggesting a tight labour market, outweigh the Inflation Sentiment Agent's weaker indicators of easing inflation. The labour-market link to prices is weak, but the Unemployment Sentiment Agent's indicators are more consistent with higher inflation. The Inflation Sentiment Agent's revised inflation pressure (-0.1) suggests a slight easing of inflation, but the overall trend is still up. The allocation to inflation_hedge reflects the expected increase in inflationary pressures, while nominal_duration is too conservative given the labour-market tightness.",
+    "debate_round": true
+  }
+}

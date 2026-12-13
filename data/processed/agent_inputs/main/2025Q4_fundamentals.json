@@ -1,0 +1,26 @@
+{
+  "profile": "main",
+  "quarter": "2025Q4",
+  "agent": "fundamentals",
+  "built_at": "2026-12-13T21:44:07Z",
+  "note": "Only observations dated on or before the end of the quarter. No t+1 values.",
+  "table": {
+    "quarter": "2025Q4",
+    "months": [
+      "Oct 2025",
+      "Nov 2025",
+      "Dec 2025"
+    ],
+    "pi_t": 2.83,
+    "pi_t_minus_1": 2.9,
+    "delta_pi": -0.07,
+    "monthly_yoy": [
+      null,
+      2.7,
+      2.65
+    ],
+    "u_t": 4.45,
+    "du_t": 0.12
+  },
+  "table_text": "OFFICIAL US DATA (FRED) AVAILABLE AT THE END OF 2025Q4\n- CPI inflation, year-on-year, quarterly average, 2025Q4 (pi_t): 2.83%\n- Previous quarter (pi_t-1): 2.90%\n- Change in the inflation rate this quarter (pi_t - pi_t-1): -0.07 pp\n- Last three monthly CPI year-on-year readings: Oct 2025: not published, Nov 2025: 2.70%, Dec 2025: 2.65%\n- Unemployment rate, quarterly average (u_t): 4.45%\n- Change in unemployment rate this quarter (du_t): +0.12 pp"
+}

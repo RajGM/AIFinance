@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "run_id": "main_test",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q1",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1.txt",
+    "prompt_sha256": "d8ad02b21a7cf1f5d21bf6d59e0a831b71638311868ba2273403fb46e85a6cc8",
+    "input_file": "data/processed/agent_inputs/main/2023Q1_inflation.json",
+    "cache_keys": [
+      "927effcd7fe6a7059e19a3ced5b5a8931247477d821b2cb227507ca7499266da"
+    ],
+    "calls_log": "logs/main_test/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T18:07:28Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 4086,
+      "completion_tokens": 209
+    },
+    "latency_s": 204.74,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "sub_answers": [
+      "Prices are easing, with inflation slowing to 6.5% in December, down from 7.1% in November.",
+      "The Federal Reserve is expected to maintain its tightening stance, with Fed Chair Jerome Powell indicating that more interest rate rises will be needed to cool inflation.",
+      "There are no supply shocks, tariffs, or wage pressures mentioned in the articles that would change prices next quarter."
+    ],
+    "inflation_pressure": -0.2,
+    "direction": "down",
+    "confidence": 0.6,
+    "key_drivers": [
+      "Prices are easing",
+      "Inflation slowing"
+    ],
+    "evidence_article_ids": [
+      4,
+      6
+    ],
+    "rationale": "The articles suggest that inflation is slowing, with prices easing and the Federal Reserve maintaining its tightening stance. This implies that the inflation rate is likely to be lower next quarter than it was in 2023Q1."
+  }
+}

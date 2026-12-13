@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2023Q1",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1_short.txt",
+    "prompt_sha256": "45b515c5bc1260b348c0f599beb22ec6b8ea9bebb3fc2571feb5bd5efd275ca1",
+    "input_file": "data/processed/agent_inputs/clean/2023Q1_inflation.json",
+    "cache_keys": [
+      "377e6b2c51617180de6dfa363787fff0117f78c1c5c31cca596abb307956806c"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:37:36Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 794,
+      "completion_tokens": 216
+    },
+    "latency_s": 61.69,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "inflation_pressure": 0.5,
+    "direction": "down",
+    "confidence": 0.8,
+    "key_drivers": [
+      "Fed's rate hike",
+      "banking turmoil"
+    ],
+    "evidence_article_ids": [
+      1,
+      2,
+      4,
+      6,
+      7
+    ],
+    "rationale": "The US year-on-year CPI inflation rate is expected to be lower next quarter than in 2023Q1, due to the Federal Reserve's rate hike and the ongoing banking crisis. The confidence in this prediction is moderate, based on the articles highlighting the slowdown in inflation and the potential for further rate hikes. The key drivers of this prediction are the Fed's monetary tightening and the banking turmoil, which are expected to continue to exert downward pressure on inflation."
+  }
+}

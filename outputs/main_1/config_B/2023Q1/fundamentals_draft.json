@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2023Q1",
+    "agent": "fundamentals_draft",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2023Q1_fundamentals.json",
+    "cache_keys": [
+      "615b4d9f249711fc0ba31896d33c2ab344481c9888be0d407a210044fb1d9e15"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:19:03Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 772,
+      "completion_tokens": 210
+    },
+    "latency_s": 43.2,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2023Q1",
+    "forecast": "down",
+    "probability_up": 0.23,
+    "weight_on_sentiment": 0.43,
+    "weight_on_data": 0.57,
+    "allocation": "nominal_duration",
+    "rationale": "Although the Inflation Sentiment Agent suggests a slowdown in price pressures due to easing inflation and a strong labor market, the Unemployment Sentiment Agent indicates a tight labor market with rising inflationary pressures. However, the data shows a decline in the year-on-year CPI inflation rate this quarter (-1.36 pp), which contradicts the sentiment agents' expectations. The weight on data is higher due to the recent trend in the monthly CPI year-on-year readings, which have been declining, and the decline in the unemployment rate this quarter (-0.03 pp). The allocation is set to nominal_duration due to the forecast of a lower inflation rate, which is more in line with the nominal bond market's expectations."
+  }
+}

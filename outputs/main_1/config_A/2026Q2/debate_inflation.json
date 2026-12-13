@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2026Q2",
+    "agent": "debate_inflation",
+    "config": "A",
+    "prompt_file": "prompts/debate_inflation_v1.txt",
+    "prompt_sha256": "10bfaba17f10a352c95a8e4d7b28f85e201c38f60014997f382d6343a525e20a",
+    "input_file": null,
+    "cache_keys": [
+      "9e42513cc366cfc4b689f674e3c08d9ecf38f2f3e9225fea1f8fe267a47dc155"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:17:27Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 522,
+      "completion_tokens": 92
+    },
+    "latency_s": 25.6,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q2",
+    "agent": "inflation_sentiment",
+    "agree": false,
+    "objection": "The draft under-weights the impact of the Fed's new chair, Kevin Warsh, who is expected to tighten monetary policy, and over-weights the Unemployment Sentiment Agent's view, which is based on a weak labour-market link to prices.",
+    "revised_inflation_pressure": -0.2
+  }
+}

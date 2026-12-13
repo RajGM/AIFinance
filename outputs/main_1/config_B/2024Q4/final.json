@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2024Q4",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2024Q4_fundamentals.json",
+    "cache_keys": [
+      "c1e4e353f0cde9ea128869e0cbc0783e73ebbaac16240f52abbc883c12174555"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:30:35Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1203,
+      "completion_tokens": 197
+    },
+    "latency_s": 30.23,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q4",
+    "forecast": "down",
+    "probability_up": 0.42,
+    "weight_on_sentiment": 0.43,
+    "weight_on_data": 0.57,
+    "allocation": "nominal_duration",
+    "rationale": "The revised sentiment signals from both agents strengthen the case for a forecast of lower inflation. The Inflation Sentiment Agent's revised inflation pressure of 0.15 is still below 0, indicating a decrease in price pressure, while the Unemployment Sentiment Agent's revised implied inflation pressure of -0.5 suggests a loosening labour market. The official data still shows a small increase in the inflation rate, but the revised sentiment signals suggest that this increase is not sufficient to overcome the overall trend of decelerating inflation. The weight on data has been increased to 57% to reflect the importance of the official data, but the sentiment signals remain the dominant factor in the forecast.",
+    "debate_round": true
+  }
+}

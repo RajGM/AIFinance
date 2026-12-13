@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2023Q4",
+  "agent": "inflation",
+  "query": "(inflation OR \"consumer prices\" OR CPI OR \"cost of living\") AND (US OR \"United States\" OR \"Federal Reserve\" OR Fed)",
+  "window": [
+    "2023-10-01",
+    "2023-12-31"
+  ],
+  "built_at": "2026-12-13T20:35:26Z",
+  "counts": {
+    "total_available": 1012,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 30,
+    "dropped_no_us_marker": 7,
+    "n_after_filter": 63,
+    "n_given_to_agent": 8,
+    "date_min": "2023-10-12",
+    "date_max": "2023-12-14"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/live/2023/dec/12/uk-wage-growth-slows-jobs-market-us-inflation-interest-rates-business-live",
+      "date": "2023-12-12",
+      "url": "https://www.theguardian.com/business/live/2023/dec/12/uk-wage-growth-slows-jobs-market-us-inflation-interest-rates-business-live",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US inflation eases to 3.1%; UK wage growth slows and vacancies drop – business live",
+      "text": "US inflation eases to 3.1%; UK wage growth slows and vacancies drop – business live - US consumer prices rose at a slower rate last month, with energy costs dropping in a boost to America’s drivers"
+    },
+    {
+      "n": 2,
+      "id": "business/live/2023/oct/18/uk-inflation-report-price-rises-september-food-clothing-petrol-business-live",
+      "date": "2023-10-18",
+      "url": "https://www.theguardian.com/business/live/2023/oct/18/uk-inflation-report-price-rises-september-food-clothing-petrol-business-live",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "UK has highest inflation in G7 after CPI fails to fall in September – as it happened",
+      "text": "UK has highest inflation in G7 after CPI fails to fall in September – as it happened - UK consumer prices inflation remained at 6.7% in September, dashing hopes of a fall, as petrol and diesel prices increase"
+    },
+    {
+      "n": 3,
+      "id": "business/2023/dec/13/federal-interest-rates-us-inflation",
+      "date": "2023-12-13",
+      "url": "https://www.theguardian.com/business/2023/dec/13/federal-interest-rates-us-inflation",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "Dow closes at record high after Fed signals it will cut interest rates in 2024",
+      "text": "Dow closes at record high after Fed signals it will cut interest rates in 2024 - US central bank holds interest rates at 22-year high, but expects to cut rates three times next year as inflation continues to fade"
+    },
+    {
+      "n": 4,
+      "id": "business/2023/oct/12/us-price-growth-federal-reserve-inflation",
+      "date": "2023-10-12",
+      "url": "https://www.theguardian.com/business/2023/oct/12/us-price-growth-federal-reserve-inflation",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "US price growth holds steady as Fed mulls next move in inflation battle",
+      "text": "US price growth holds steady as Fed mulls next move in inflation battle - Official data shows consumer price index up to 3.7% as central bank keeps watchful eye on latest inflation figures"
+    },
+    {
+      "n": 5,
+      "id": "business/2023/dec/14/wall-street-fed-interest-rate-cuts",
+      "date": "2023-12-14",
+      "url": "https://www.theguardian.com/business/2023/dec/14/wall-street-fed-interest-rate-cuts",
+      "section": "business",
+      "guardian_rank": 5,
+      "headline": "Wall Street closes at fresh record high as Fed signals rate cuts",
+      "text": "Wall Street closes at fresh record high as Fed signals rate cuts - Federal Reserve indicated borrowing costs would be lower next year as inflation falls faster than expected"
+    },
+    {
+      "n": 6,
+      "id": "business/2023/nov/14/us-inflation-fuel-housing-cpi-fed",
+      "date": "2023-11-14",
+      "url": "https://www.theguardian.com/business/2023/nov/14/us-inflation-fuel-housing-cpi-fed",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "US inflation cools to 3.2% as fuel prices drop and rise in housing costs slows",
+      "text": "US inflation cools to 3.2% as fuel prices drop and rise in housing costs slows - Consumer price rises were down from 3.7% in September continuing a downward trend from high of 9.1% in June 2022"
+    },
+    {
+      "n": 7,
+      "id": "business/2023/dec/07/greedflation-corporate-profiteering-boosted-global-prices-study",
+      "date": "2023-12-07",
+      "url": "https://www.theguardian.com/business/2023/dec/07/greedflation-corporate-profiteering-boosted-global-prices-study",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "Greedflation: corporate profiteering ‘significantly’ boosted global prices, study shows",
+      "text": "Greedflation: corporate profiteering ‘significantly’ boosted global prices, study shows - Multinationals in particular hiked prices far above rise in costs to deliver an outsize impact on cost of living crisis, report concludes"
+    },
+    {
+      "n": 8,
+      "id": "business/2023/nov/01/fed-us-interest-rates-inflation",
+      "date": "2023-11-01",
+      "url": "https://www.theguardian.com/business/2023/nov/01/fed-us-interest-rates-inflation",
+      "section": "business",
+      "guardian_rank": 8,
+      "headline": "Fed leaves US rates unchanged but ‘long way to go’ in inflation battle",
+      "text": "Fed leaves US rates unchanged but ‘long way to go’ in inflation battle - Central bank maintains benchmark federal funds rate but chair Jerome Powell leaves door open to further increases"
+    }
+  ],
+  "text_block": "[1] (2023-12-12) US inflation eases to 3.1%; UK wage growth slows and vacancies drop – business live - US consumer prices rose at a slower rate last month, with energy costs dropping in a boost to America’s drivers\n[2] (2023-10-18) UK has highest inflation in G7 after CPI fails to fall in September – as it happened - UK consumer prices inflation remained at 6.7% in September, dashing hopes of a fall, as petrol and diesel prices increase\n[3] (2023-12-13) Dow closes at record high after Fed signals it will cut interest rates in 2024 - US central bank holds interest rates at 22-year high, but expects to cut rates three times next year as inflation continues to fade\n[4] (2023-10-12) US price growth holds steady as Fed mulls next move in inflation battle - Official data shows consumer price index up to 3.7% as central bank keeps watchful eye on latest inflation figures\n[5] (2023-12-14) Wall Street closes at fresh record high as Fed signals rate cuts - Federal Reserve indicated borrowing costs would be lower next year as inflation falls faster than expected\n[6] (2023-11-14) US inflation cools to 3.2% as fuel prices drop and rise in housing costs slows - Consumer price rises were down from 3.7% in September continuing a downward trend from high of 9.1% in June 2022\n[7] (2023-12-07) Greedflation: corporate profiteering ‘significantly’ boosted global prices, study shows - Multinationals in particular hiked prices far above rise in costs to deliver an outsize impact on cost of living crisis, report concludes\n[8] (2023-11-01) Fed leaves US rates unchanged but ‘long way to go’ in inflation battle - Central bank maintains benchmark federal funds rate but chair Jerome Powell leaves door open to further increases"
+}

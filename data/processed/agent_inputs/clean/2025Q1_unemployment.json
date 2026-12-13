@@ -1,0 +1,105 @@
+{
+  "profile": "clean",
+  "quarter": "2025Q1",
+  "agent": "unemployment",
+  "query": "(unemployment OR jobless OR \"jobs report\" OR payrolls OR \"labor market\" OR \"labour market\" OR layoffs OR hiring) AND (US OR \"United States\" OR \"Federal Reserve\")",
+  "window": [
+    "2025-01-01",
+    "2025-03-31"
+  ],
+  "built_at": "2026-12-13T20:35:33Z",
+  "counts": {
+    "total_available": 541,
+    "pages_fetched": 2,
+    "n_retrieved": 100,
+    "dropped_section": 8,
+    "dropped_no_us_marker": 3,
+    "n_after_filter": 89,
+    "n_given_to_agent": 8,
+    "date_min": "2025-01-10",
+    "date_max": "2025-03-07"
+  },
+  "articles": [
+    {
+      "n": 1,
+      "id": "business/live/2025/mar/07/china-imports-trade-war-fears-market-selloff-us-jobs-payroll-business-live-news",
+      "date": "2025-03-07",
+      "url": "https://www.theguardian.com/business/live/2025/mar/07/china-imports-trade-war-fears-market-selloff-us-jobs-payroll-business-live-news",
+      "section": "business",
+      "guardian_rank": 1,
+      "headline": "US unemployment rate rises to 4.1% as economy added 151,000 new jobs in February – as it happened",
+      "text": "US unemployment rate rises to 4.1% as economy added 151,000 new jobs in February – as it happened - US dollar hits four-month low after February’s US jobs report shows rise in jobless rate and hiring"
+    },
+    {
+      "n": 2,
+      "id": "business/2025/mar/07/us-february-jobs-report",
+      "date": "2025-03-07",
+      "url": "https://www.theguardian.com/business/2025/mar/07/us-february-jobs-report",
+      "section": "business",
+      "guardian_rank": 2,
+      "headline": "US job market grows amid threats of mass federal layoffs and Trump tariffs",
+      "text": "US job market grows amid threats of mass federal layoffs and Trump tariffs - Economy adds 151,000 jobs in February, up from January as unemployment unchanged from last month"
+    },
+    {
+      "n": 3,
+      "id": "business/2025/feb/07/job-growth-unemployment",
+      "date": "2025-02-07",
+      "url": "https://www.theguardian.com/business/2025/feb/07/job-growth-unemployment",
+      "section": "business",
+      "guardian_rank": 3,
+      "headline": "US economy shows steady job growth in January amid Biden-Trump transition",
+      "text": "US economy shows steady job growth in January amid Biden-Trump transition - Labor department data shows 143,000 jobs added with unemployment rate steady at relatively low 4%"
+    },
+    {
+      "n": 4,
+      "id": "business/2025/jan/10/us-december-jobs-report",
+      "date": "2025-01-10",
+      "url": "https://www.theguardian.com/business/2025/jan/10/us-december-jobs-report",
+      "section": "business",
+      "guardian_rank": 4,
+      "headline": "US job market soars past expectations in last report before Trump retakes White House",
+      "text": "US job market soars past expectations in last report before Trump retakes White House - Economy adds 256,000 jobs in December, with Biden boasting of 16.6m jobs created during presidency"
+    },
+    {
+      "n": 5,
+      "id": "us-news/2025/feb/27/trump-federal-worker-layoffs-memo",
+      "date": "2025-02-27",
+      "url": "https://www.theguardian.com/us-news/2025/feb/27/trump-federal-worker-layoffs-memo",
+      "section": "us-news",
+      "guardian_rank": 5,
+      "headline": "White House demands agencies identify hundreds of thousands of potential layoffs",
+      "text": "White House demands agencies identify hundreds of thousands of potential layoffs - A memo from the Trump administration gives federal officials until 13 March to submit plans for additional firings"
+    },
+    {
+      "n": 6,
+      "id": "business/live/2025/jan/10/sainsbury-hike-wages-christmas-pound-dips-bond-sell-off-us-jobs-payrolls-december-business-live-news",
+      "date": "2025-01-10",
+      "url": "https://www.theguardian.com/business/live/2025/jan/10/sainsbury-hike-wages-christmas-pound-dips-bond-sell-off-us-jobs-payrolls-december-business-live-news",
+      "section": "business",
+      "guardian_rank": 6,
+      "headline": "Pound and UK bonds fall after strong US jobs report; UK gas storage levels are ‘concerningly low’ – as it happened",
+      "text": "Pound and UK bonds fall after strong US jobs report; UK gas storage levels are ‘concerningly low’ – as it happened - Plunging temperatures and high demand for gas fired power stations have reduced UK winter gas storage levels, reports Centrica"
+    },
+    {
+      "n": 7,
+      "id": "business/live/2025/feb/27/rolls-royce-dividend-share-buyback-gatwick-runway-decision-eu-tariffs-us-growth-business-live-news",
+      "date": "2025-02-27",
+      "url": "https://www.theguardian.com/business/live/2025/feb/27/rolls-royce-dividend-share-buyback-gatwick-runway-decision-eu-tariffs-us-growth-business-live-news",
+      "section": "business",
+      "guardian_rank": 7,
+      "headline": "European carmaker shares hit by US tariff threat, as jobless claims rise – as it happened",
+      "text": "European carmaker shares hit by US tariff threat, as jobless claims rise – as it happened - Rolling coverage of the latest economic and financial news"
+    },
+    {
+      "n": 8,
+      "id": "us-news/2025/feb/13/elon-musk-doge-delete-agencies",
+      "date": "2025-02-13",
+      "url": "https://www.theguardian.com/us-news/2025/feb/13/elon-musk-doge-delete-agencies",
+      "section": "us-news",
+      "guardian_rank": 9,
+      "headline": "Trump and Musk launch mass layoffs at several US federal agencies",
+      "text": "Trump and Musk launch mass layoffs at several US federal agencies - Termination notices sent to Department of Education and CFPB as Musk pushes to ‘delete entire agencies’"
+    }
+  ],
+  "text_block": "[1] (2025-03-07) US unemployment rate rises to 4.1% as economy added 151,000 new jobs in February – as it happened - US dollar hits four-month low after February’s US jobs report shows rise in jobless rate and hiring\n[2] (2025-03-07) US job market grows amid threats of mass federal layoffs and Trump tariffs - Economy adds 151,000 jobs in February, up from January as unemployment unchanged from last month\n[3] (2025-02-07) US economy shows steady job growth in January amid Biden-Trump transition - Labor department data shows 143,000 jobs added with unemployment rate steady at relatively low 4%\n[4] (2025-01-10) US job market soars past expectations in last report before Trump retakes White House - Economy adds 256,000 jobs in December, with Biden boasting of 16.6m jobs created during presidency\n[5] (2025-02-27) White House demands agencies identify hundreds of thousands of potential layoffs - A memo from the Trump administration gives federal officials until 13 March to submit plans for additional firings\n[6] (2025-01-10) Pound and UK bonds fall after strong US jobs report; UK gas storage levels are ‘concerningly low’ – as it happened - Plunging temperatures and high demand for gas fired power stations have reduced UK winter gas storage levels, reports Centrica\n[7] (2025-02-27) European carmaker shares hit by US tariff threat, as jobless claims rise – as it happened - Rolling coverage of the latest economic and financial news\n[8] (2025-02-13) Trump and Musk launch mass layoffs at several US federal agencies - Termination notices sent to Department of Education and CFPB as Musk pushes to ‘delete entire agencies’"
+}

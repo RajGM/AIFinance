@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "run_id": "clean_1",
+    "profile": "clean",
+    "model": "llama2:7b-chat",
+    "model_digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+    "quarter": "2024Q3",
+    "agent": "inflation_sentiment",
+    "config": "shared",
+    "prompt_file": "prompts/inflation_v1_short.txt",
+    "prompt_sha256": "45b515c5bc1260b348c0f599beb22ec6b8ea9bebb3fc2571feb5bd5efd275ca1",
+    "input_file": "data/processed/agent_inputs/clean/2024Q3_inflation.json",
+    "cache_keys": [
+      "ca506bbaf48f2c133709e87ecbaef588bb2575687783046d370afd7cabed4d26"
+    ],
+    "calls_log": "logs/clean_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T20:49:03Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 733,
+      "completion_tokens": 169
+    },
+    "latency_s": 58.0,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2024Q3",
+    "inflation_pressure": 0.5,
+    "direction": "up",
+    "confidence": 0.8,
+    "key_drivers": [
+      "federal_reserve_cut_rates",
+      "inflation_softens"
+    ],
+    "evidence_article_ids": [
+      1,
+      4,
+      6
+    ],
+    "rationale": "The Federal Reserve has cut interest rates for the first time in four years, signaling a shift in monetary policy towards easing. This, combined with recent softening of inflation, suggests that the pressure on prices may be easing. However, the confidence in this prediction is moderate due to the ongoing economic uncertainties."
+  }
+}
