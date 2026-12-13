@@ -1,2 +1,11 @@
 run_id,profile,model,key,label,n,n_correct,accuracy,balanced_acc,binom_p,tp,fp,fn,tn,brier,sharpe,mean_ret_bp,acc_pre_cutoff,n_pre,acc_post_cutoff,n_post,accuracy_qoq_target,run_key
-clean_1,clean,"Llama 2 7B, pre-2023 cutoff",A_clean,"A. Sentiment-only (Llama 2 7B, pre-2023 cutoff)",14,7.0000,0.5000,0.6111,1.0000,5.0000,7.0000,0.0000,2.0000,0.3593,-0.0356,-0.1651,,0.0000,0.5000,14.0000,0.6429,A
+clean_1,clean,"Llama 2 7B, pre-2023 cutoff",A_clean,A. Sentiment-only (Llama 2),14,7.0000,0.5000,0.6111,1.0000,5.0000,7.0000,0.0000,2.0000,0.3593,-0.0356,-0.1651,,0.0000,0.5000,14.0000,0.6429,A
+main_1,main,Llama 3.2 3B,A_main,A. Sentiment-only (Llama 3.2),14,8.0000,0.5714,0.4444,0.7905,0.0000,1.0000,5.0000,8.0000,0.2325,-0.2056,-0.9486,0.5000,4.0000,0.6000,10.0000,0.4286,A
+main_1,main,Llama 3.2 3B,B_main,B. Combined (Llama 3.2),14,9.0000,0.6429,0.5000,0.4240,0.0000,0.0000,5.0000,9.0000,0.2481,-0.0050,-0.0232,0.7500,4.0000,0.6000,10.0000,0.5000,B
+main_1,main,Llama 3.2 3B,persistence,Persistence,14,6.0000,0.4286,0.3778,0.7905,1.0000,4.0000,4.0000,5.0000,,-0.5115,-2.2942,0.7500,4.0000,0.3000,10.0000,0.2857,persistence
+main_1,main,Llama 3.2 3B,majority,Majority (always down),14,9.0000,0.6429,0.5000,0.4240,0.0000,0.0000,5.0000,9.0000,,-0.0050,-0.0232,0.7500,4.0000,0.6000,10.0000,0.5000,majority
+main_1,main,Llama 3.2 3B,rule_sentiment,Rule-based sentiment score,14,8.0000,0.5714,0.4444,0.7905,0.0000,1.0000,5.0000,8.0000,,-0.2056,-0.9486,0.5000,4.0000,0.6000,10.0000,0.4286,rule_sentiment
+main_1,main,Llama 3.2 3B,infl_signal,Inflation agent alone,14,10.0000,0.7143,0.6444,0.1796,2.0000,1.0000,3.0000,8.0000,,0.6271,2.7671,0.7500,4.0000,0.7000,10.0000,0.7143,infl_signal
+main_1,main,Llama 3.2 3B,unemp_signal,Unemployment agent alone,14,8.0000,0.5714,0.4444,0.7905,0.0000,1.0000,5.0000,8.0000,,-0.2056,-0.9486,0.5000,4.0000,0.6000,10.0000,0.4286,unemp_signal
+main_1,main,Llama 3.2 3B,infl_score_sign,Inflation score sign,14,5.0000,0.3571,0.4111,0.4240,3.0000,7.0000,2.0000,2.0000,,-0.0233,-0.1081,0.0000,4.0000,0.5000,10.0000,0.5000,infl_score_sign
+main_1,main,Llama 3.2 3B,always_hedge,Always inflation hedge (long breakeven),14,,,,,,,,,,0.0050,0.0232,,,,,,always_hedge

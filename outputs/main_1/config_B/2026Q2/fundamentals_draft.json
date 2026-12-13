@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2026Q2",
+    "agent": "fundamentals_draft",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2026Q2_fundamentals.json",
+    "cache_keys": [
+      "6398119ff1563b28cc7d395b34a4212acd5d882b5cd8e351a453de3af060873d"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:52:21Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 864,
+      "completion_tokens": 178
+    },
+    "latency_s": 40.86,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q2",
+    "forecast": "down",
+    "probability_up": 0.23,
+    "weight_on_sentiment": 0.23,
+    "weight_on_data": 0.77,
+    "allocation": "nominal_duration",
+    "rationale": "The data suggests a recent increase in inflation pressure, but the year-on-year rate is still relatively low. The Inflation Sentiment Agent's confidence is low, and the Unemployment Sentiment Agent's implied inflation pressure is also negative, indicating a decrease in wage and price pressure. The recent trend in monthly CPI readings is mixed, but the overall trend is downward. The data suggests that the recent increase in inflation pressure may be due to base effects, and the Fed's actions are expected to keep inflation in check. The low probability_up reflects the dominance of the data over the sentiment signals."
+  }
+}

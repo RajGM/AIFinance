@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q4",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2025Q4_fundamentals.json",
+    "cache_keys": [
+      "8a632db2a5f1e7516911067e02234963533f74b2f2ee94b2cb7383abead78737"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:49:50Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1095,
+      "completion_tokens": 185
+    },
+    "latency_s": 25.11,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q4",
+    "forecast": "down",
+    "probability_up": 0.45,
+    "weight_on_sentiment": 0.55,
+    "weight_on_data": 0.45,
+    "allocation": "nominal_duration",
+    "rationale": "Taking into account the objections from the sentiment agents, the revised inflation pressure from the Inflation Sentiment Agent is -0.2, indicating a decrease in price pressures. The revised implied inflation pressure from the Unemployment Sentiment Agent is -0.3, further supporting the loosening labour market signal. The decline in the inflation rate this quarter (-0.07 pp) and the recent monthly CPI readings (2.70% and 2.65%) suggest that the labour market loosening signal is gaining strength. The weight on data (45%) now reflects the increased influence of the labour market indicators on the forecast.",
+    "debate_round": true
+  }
+}

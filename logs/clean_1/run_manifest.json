@@ -2,9 +2,9 @@
   "run_id": "clean_1",
   "profile": "clean",
   "started": "2026-12-13T20:35:18Z",
-  "last_started": "2026-12-13T20:35:18Z",
-  "finished": "2026-12-13T21:43:45Z",
-  "git_commit": "d1a50b701040547cd3e8becf6e184effeee0f622",
+  "last_started": "2026-12-13T21:54:43Z",
+  "finished": "2026-12-13T21:56:06Z",
+  "git_commit": "0072b71e007784b9fee5496b68abb5b014fa57aa",
   "config_yaml_sha256": "46f9baf09df904204e8073d8dda6f1c5eb8e614d322b248d7298776d9d72089b",
   "config_snapshot": {
     "llm": {
@@ -74,10 +74,10 @@
     "failures": 0
   },
   "llm_stats_last_session": {
-    "calls": 46,
+    "calls": 0,
     "cache_hits": 0,
-    "live_calls": 46,
-    "llm_seconds": 3984.106750011444,
+    "live_calls": 0,
+    "llm_seconds": 0.0,
     "parse_failures": 0,
     "errors": 0
   }

@@ -2,9 +2,9 @@
   "run_id": "main_1",
   "profile": "main",
   "started": "2026-12-13T18:25:59Z",
-  "last_started": "2026-12-13T21:43:50Z",
-  "finished": null,
-  "git_commit": "d1a50b701040547cd3e8becf6e184effeee0f622",
+  "last_started": "2026-12-13T22:03:23Z",
+  "finished": "2026-12-13T22:04:16Z",
+  "git_commit": "0072b71e007784b9fee5496b68abb5b014fa57aa",
   "config_yaml_sha256": "46f9baf09df904204e8073d8dda6f1c5eb8e614d322b248d7298776d9d72089b",
   "config_snapshot": {
     "llm": {
@@ -68,5 +68,19 @@
     "prompts/unemployment_v1_short.txt": "4b6c3587e704b0ed31a0eb0914aadfc8aed28f5ca67c78351e884cc6ae17271c"
   },
   "data_manifest_sha256": "510659fdc221688564e18b7e5ff2698a86d512e829364e4d30320990bcc201e0",
-  "seed": 42
+  "seed": 42,
+  "counts": {
+    "quarters_done_A": 14,
+    "quarters_done_B": 14,
+    "quarters_total": 14,
+    "failures": 0
+  },
+  "llm_stats_last_session": {
+    "calls": 0,
+    "cache_hits": 0,
+    "live_calls": 0,
+    "llm_seconds": 0.0,
+    "parse_failures": 0,
+    "errors": 0
+  }
 }

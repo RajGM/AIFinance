@@ -116,3 +116,35 @@
 2026-12-13 21:43:45,929 INFO figures[clean_1]: wrote D:\AIFinance\results\clean_1\figures
 2026-12-13 21:43:45,938 INFO SUMMARY clean_1: done {'A': 14} of 14; failures logged 0; LLM calls 46 (cache hits 0, live 46); total LLM time 3984s; mean latency 86.6s; parse failures 0
 2026-12-13 21:43:45,949 INFO finished in 4108s
+2026-12-13 21:54:43,241 INFO run_id=clean_1 profile=clean quarters=14
+2026-12-13 21:54:48,283 INFO === stage fetch_fred ===
+2026-12-13 21:54:49,206 INFO fetch_fred SKIP CPIAUCSL (snapshot exists)
+2026-12-13 21:54:49,207 INFO fetch_fred SKIP UNRATE (snapshot exists)
+2026-12-13 21:54:49,207 INFO fetch_fred SKIP T10YIE (snapshot exists)
+2026-12-13 21:54:49,331 WARNING quarter 2025Q4 has only 2 CPI months in FRED (averaged over available months)
+2026-12-13 21:54:49,331 WARNING quarter 2026Q4 has only 2 CPI months in FRED (averaged over available months)
+2026-12-13 21:54:49,331 INFO SKIP {'fetched': 0, 'skipped': 3}
+2026-12-13 21:54:49,332 INFO === stage fetch_guardian ===
+2026-12-13 21:54:50,014 INFO SKIP {'fetched': 0, 'skipped': 56, 'manifest_reconciled': 0}
+2026-12-13 21:54:50,014 INFO === stage build_inputs ===
+2026-12-13 21:55:13,853 INFO build_inputs[clean] inflation: retrieved 1400, after US filter 981, given to agent 112 (min per quarter 8)
+2026-12-13 21:55:13,854 INFO build_inputs[clean] unemployment: retrieved 1400, after US filter 983, given to agent 112 (min per quarter 8)
+2026-12-13 21:55:13,854 INFO DONE (rebuilt deterministically)
+2026-12-13 21:55:13,854 INFO === stage leakage_probe ===
+2026-12-13 21:55:13,855 INFO leakage_probe SKIP (exists)
+2026-12-13 21:55:13,856 INFO === stage run_sentiment ===
+2026-12-13 21:55:13,865 INFO run_sentiment[clean_1]: 0 of 28 agent-quarters to do
+2026-12-13 21:55:13,866 INFO SKIP {'done': 0, 'skipped': 28, 'failed': 0}
+2026-12-13 21:55:13,866 INFO === stage run_fundamentals ===
+2026-12-13 21:55:13,870 INFO run_fundamentals[clean_1]: done A=14 of 14 quarters per config
+2026-12-13 21:55:13,874 INFO SKIP {'done': 0, 'skipped': 14, 'failed': 0}
+2026-12-13 21:55:13,874 INFO === stage lexicon ===
+2026-12-13 21:56:01,405 INFO lexicon_score: 28 agent-quarters scored (finbert=True)
+2026-12-13 21:56:01,500 INFO === stage backtest ===
+2026-12-13 21:56:03,463 INFO backtest[clean_1]: wrote results/clean_1 (6 strategies)
+2026-12-13 21:56:03,475 INFO === stage figures ===
+2026-12-13 21:56:06,596 INFO figures[clean_1]: wrote D:\AIFinance\results\clean_1\figures
+2026-12-13 21:56:06,603 INFO SUMMARY clean_1: done {'A': 14} of 14; failures logged 0; LLM calls 0 (cache hits 0, live 0); total LLM time 0s; mean latency 0.0s; parse failures 0
+2026-12-13 21:56:06,605 INFO finished in 83s
+2026-12-13 21:57:27,175 INFO backtest[clean_1]: wrote results/clean_1 (7 strategies)
+2026-12-13 21:58:05,648 INFO backtest[clean_1]: wrote results/clean_1 (7 strategies)

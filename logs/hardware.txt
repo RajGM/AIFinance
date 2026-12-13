@@ -9,3 +9,5 @@ Speed test (ollama run llama3.2:3b --verbose "Say OK"):
 Measured inside the pipeline (main profile, ~4,000-token article prompts, ~200 completion tokens):
   ~190-205 s per sentiment call (prompt-processing bound, ~21 prompt tokens/s); ~24 s per fundamentals/debate call
 Per-call latency for every run is in logs/{run_id}/calls.jsonl (latency_s, prompt_tokens, completion_tokens).
+
+Full runs: main_1 sentiment 28 calls x ~190 s + 112 fundamentals/debate calls x ~25 s (about 2.5 h incl. resume); clean_1 (Llama 2 7B) 46 calls, mean 86.6 s, total LLM time 3,984 s.

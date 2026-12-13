@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2026Q2",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2026Q2_fundamentals.json",
+    "cache_keys": [
+      "192f713f746bba8f907b9c35cd9b8facc07e973c110d00ebe513397dc15456da"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:53:37Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1265,
+      "completion_tokens": 168
+    },
+    "latency_s": 27.28,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q2",
+    "forecast": "down",
+    "probability_up": 0.42,
+    "weight_on_sentiment": 0.58,
+    "weight_on_data": 0.42,
+    "allocation": "nominal_duration",
+    "rationale": "The Inflation Sentiment Agent's revised signal takes into account the rising inflation and tightening monetary policy drivers, which suggests a slight increase in inflation pressure. However, the overall effect is still expected to be a slight decrease in inflation pressure due to the Fed's actions. The Unemployment Sentiment Agent's revised signal acknowledges the potential impact of the Iran war on the economy, but the overall tone of the draft remains aligned with the data. The increased weight on sentiment signals reflects the growing concern about inflation, but the data still dominates the forecast.",
+    "debate_round": true
+  }
+}

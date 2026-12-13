@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q2",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2025Q2_fundamentals.json",
+    "cache_keys": [
+      "9b544aa5110f33f8c5eb2a2eb0d3515125f3e6cf559bef8c71154caeae5088a7"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:46:21Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1090,
+      "completion_tokens": 162
+    },
+    "latency_s": 21.88,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q2",
+    "forecast": "down",
+    "probability_up": 0.45,
+    "weight_on_sentiment": 0.55,
+    "weight_on_data": 0.45,
+    "allocation": "nominal_duration",
+    "rationale": "After considering the objections, the Inflation Sentiment Agent's signal is revised to -0.8, indicating a stronger downward pressure on inflation, while the Unemployment Sentiment Agent's signal is revised to -0.8, reinforcing the view that the labour market is cooling. The revised weights on sentiment and data are adjusted to reflect the increased confidence in the signals, while maintaining a balanced view. The forecast is adjusted to reflect the stronger influence of the signals, but still leans towards the data-driven view.",
+    "debate_round": true
+  }
+}

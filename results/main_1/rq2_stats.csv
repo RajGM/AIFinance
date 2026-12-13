@@ -1,0 +1,12 @@
+x,y,description,n,pearson_r,pearson_p,spearman_rho,spearman_p
+infl_pressure,d_pi_next,news -> next change (forecasting),14,0.209,0.474,0.043,0.883
+infl_pressure,d_pi,news vs change just printed (reaction),14,0.264,0.361,0.255,0.378
+infl_pressure,pi_yoy,news vs inflation LEVEL,14,-0.059,0.840,-0.182,0.533
+labour_tight,d_pi_next,labour tightness -> next change,14,-0.728,0.003,-0.447,0.109
+implied_pressure,d_pi_next,unemployment-implied pressure -> next change,14,-0.728,0.003,-0.447,0.109
+labour_tight,unrate_avg,labour tightness vs unemployment level (should be negative),14,-0.458,0.100,-0.414,0.141
+labour_tight,d_unrate,labour tightness vs change in unemployment (should be negative),14,-0.252,0.385,-0.276,0.339
+lex_vader_mean,d_pi_next,vader_mean tone -> next change,14,-0.475,0.086,-0.336,0.240
+lex_vader_mean,infl_pressure,vader_mean tone vs LLM inflation pressure,14,-0.495,0.072,-0.527,0.053
+lex_finbert_mean,d_pi_next,finbert_mean tone -> next change,14,-0.201,0.491,-0.367,0.197
+lex_finbert_mean,infl_pressure,finbert_mean tone vs LLM inflation pressure,14,0.503,0.067,0.342,0.231

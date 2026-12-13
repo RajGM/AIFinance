@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2026Q1",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2026Q1_fundamentals.json",
+    "cache_keys": [
+      "468839c6ba485933ace9a5a6258290af78c6c576ba49d20151cfd899117e5859"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:51:40Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1117,
+      "completion_tokens": 216
+    },
+    "latency_s": 27.66,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2026Q1",
+    "forecast": "down",
+    "probability_up": 0.43,
+    "weight_on_sentiment": 0.57,
+    "weight_on_data": 0.43,
+    "allocation": "nominal_duration",
+    "rationale": "Taking into account the objections from the sentiment agents, I have revised the forecast to reflect a greater weight on the labour market news. The inflation sentiment agent's revised inflation pressure (-0.2) suggests a more nuanced view of the inflation outlook, while the unemployment sentiment agent's revised implied inflation pressure (-0.8) highlights the potential for a loosening labour market to reduce wage and price pressure. The data still indicates a decline in the year-on-year CPI inflation rate (-0.13 pp) and a loosening labour market (-0.12 pp change in unemployment rate), which supports the forecast of a lower inflation rate in the next quarter. The revised weights on sentiment and data reflect a more balanced view of the forecast, with a greater emphasis on the labour market news.",
+    "debate_round": true
+  }
+}

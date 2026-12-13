@@ -65,7 +65,10 @@ def main():
 
     # ---------- numbers.tex ----------
     n = int(get("B_main", "n")) if not pd.isna(get("B_main", "n")) else len(rq2)
-    agree = int((rq2["infl_pressure"].apply(lambda v: "up" if v > 0 else "down") == rq2["actual_next"]).sum())
+    if "infl_direction" in rq2.columns:   # the Inflation Sentiment Agent's own up/down call
+        agree = int((rq2["infl_direction"] == rq2["actual_next"]).sum())
+    else:
+        agree = int((rq2["infl_pressure"].apply(lambda v: "up" if v > 0 else "down") == rq2["actual_next"]).sum())
     top = rq2.sort_values("divergence", ascending=False).head(3)["quarter"].tolist()
     wrong_a = int((rq2["A_forecast"] != rq2["actual_next"]).sum())
 
@@ -109,7 +112,8 @@ def main():
     (out / "numbers.tex").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     # ---------- tables/metrics.tex ----------
-    order = [k for k in ["A_main", "B_main", "A_clean", "A_big", "B_big", "persistence", "majority"] if k in m.index]
+    order = [k for k in ["A_main", "B_main", "A_clean", "A_big", "B_big", "infl_signal", "unemp_signal",
+                         "persistence", "majority"] if k in m.index]
     rows = []
     for k in order:
         r = m.loc[k]
@@ -129,12 +133,12 @@ def main():
         q = f"\\textbf{{{r['quarter']}}}" if r["quarter"] in top_set else str(r["quarter"])
         body.append(
             f"{q} & {num(r['pi_yoy'])} & {num(r['d_pi_next'])} & {arrow.get(str(r['actual_next']), '?')} & "
-            f"{num(r['infl_pressure'])} & {num(r['labour_tight'])} & "
+            f"{num(r['infl_pressure'])} & {arrow.get(str(r.get('infl_direction')), '?')} & {num(r['labour_tight'])} & "
             f"{arrow.get(str(r['A_forecast']), '?')} & {arrow.get(str(r['B_forecast']), '?')} & "
             f"{num(r['divergence'])} \\\\")
     (out / "tables" / "rq2.tex").write_text(
-        "% AUTO-GENERATED (bold = three largest divergences)\n\\begin{tabular}{@{}lcccccccc@{}}\n\\toprule\n"
-        "Quarter & $\\pi_t$ (\\%) & $\\Delta\\pi_{t+1}$ & Actual & Infl.\\ sent. & Labour sent. & A & B & Diverg. \\\\\n"
+        "% AUTO-GENERATED (bold = three largest divergences)\n\\begin{tabular}{@{}lccccccccc@{}}\n\\toprule\n"
+        "Quarter & $\\pi_t$ (\\%) & $\\Delta\\pi_{t+1}$ & Actual & Infl.\\ score & Infl.\\ call & Labour score & A & B & Diverg. \\\\\n"
         "\\midrule\n" + "\n".join(body) + "\n\\bottomrule\n\\end{tabular}\n", encoding="utf-8")
 
     # ---------- figures ----------

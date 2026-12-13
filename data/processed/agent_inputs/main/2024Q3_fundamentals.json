@@ -2,7 +2,7 @@
   "profile": "main",
   "quarter": "2024Q3",
   "agent": "fundamentals",
-  "built_at": "2026-12-13T21:44:07Z",
+  "built_at": "2026-12-13T22:03:33Z",
   "note": "Only observations dated on or before the end of the quarter. No t+1 values.",
   "table": {
     "quarter": "2024Q3",

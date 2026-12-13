@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q4",
+    "agent": "fundamentals_draft",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2025Q4_fundamentals.json",
+    "cache_keys": [
+      "c9aefa8a133f4b97245a6d8f7538a4c74750a0cd1e5ac0c221fc4647060fc4ee"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:48:44Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 773,
+      "completion_tokens": 153
+    },
+    "latency_s": 36.9,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q4",
+    "forecast": "down",
+    "probability_up": 0.23,
+    "weight_on_sentiment": 0.78,
+    "weight_on_data": 0.22,
+    "allocation": "nominal_duration",
+    "rationale": "Although the Inflation Sentiment Agent indicates rising price pressures, the Unemployment Sentiment Agent suggests a loosening labour market with weak hiring growth and cooling wage growth. The recent monthly CPI readings show a decline in year-on-year inflation, and the change in the inflation rate this quarter is negative. The weight on data (22%) suggests that the official data, particularly the decline in the inflation rate, should have a greater influence on the forecast than the sentiment signals."
+  }
+}

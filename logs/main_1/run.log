@@ -240,3 +240,81 @@ llm.LLMUnavailable: InternalServerError: Error code: 500 - prediction aborted, t
 2026-12-13 21:44:15,447 INFO fundamentals 2025Q2 config B
 2026-12-13 21:45:07,214 WARNING fundamentals_draft 2025Q2 B: generation failed (InternalServerError: Error code: 500 - prediction aborted, token repeat limit reached); one retry with a brevity instruction
 2026-12-13 21:45:16,145 DEBUG call fundamentals_draft 2025Q2 B attempt=2 hit=False parse_ok=True tok=777/117 8.9s
+2026-12-13 21:45:37,636 DEBUG call debate_inflation 2025Q2 B attempt=1 hit=False parse_ok=True tok=414/92 21.5s
+2026-12-13 21:45:59,981 DEBUG call debate_unemployment 2025Q2 B attempt=1 hit=False parse_ok=True tok=440/86 22.3s
+2026-12-13 21:46:21,871 DEBUG call fundamentals_final 2025Q2 B attempt=1 hit=False parse_ok=True tok=1090/162 21.9s
+2026-12-13 21:46:21,874 INFO fundamentals 2025Q3 config B
+2026-12-13 21:46:59,329 DEBUG call fundamentals_draft 2025Q3 B attempt=1 hit=False parse_ok=True tok=803/159 37.5s
+2026-12-13 21:47:20,347 DEBUG call debate_inflation 2025Q3 B attempt=1 hit=False parse_ok=True tok=478/77 21.0s
+2026-12-13 21:47:43,915 DEBUG call debate_unemployment 2025Q3 B attempt=1 hit=False parse_ok=True tok=503/94 23.6s
+2026-12-13 21:48:07,764 DEBUG call fundamentals_final 2025Q3 B attempt=1 hit=False parse_ok=True tok=1168/138 23.8s
+2026-12-13 21:48:07,766 INFO fundamentals 2025Q4 config B
+2026-12-13 21:48:44,673 DEBUG call fundamentals_draft 2025Q4 B attempt=1 hit=False parse_ok=True tok=773/153 36.9s
+2026-12-13 21:49:05,779 DEBUG call debate_inflation 2025Q4 B attempt=1 hit=False parse_ok=True tok=464/81 21.1s
+2026-12-13 21:49:25,835 DEBUG call debate_unemployment 2025Q4 B attempt=1 hit=False parse_ok=True tok=477/53 20.1s
+2026-12-13 21:49:50,947 DEBUG call fundamentals_final 2025Q4 B attempt=1 hit=False parse_ok=True tok=1095/185 25.1s
+2026-12-13 21:49:50,949 INFO fundamentals 2026Q1 config B
+2026-12-13 21:50:29,611 DEBUG call fundamentals_draft 2026Q1 B attempt=1 hit=False parse_ok=True tok=772/178 38.7s
+2026-12-13 21:50:50,099 DEBUG call debate_inflation 2026Q1 B attempt=1 hit=False parse_ok=True tok=473/62 20.5s
+2026-12-13 21:51:12,565 DEBUG call debate_unemployment 2026Q1 B attempt=1 hit=False parse_ok=True tok=515/70 22.5s
+2026-12-13 21:51:40,234 DEBUG call fundamentals_final 2026Q1 B attempt=1 hit=False parse_ok=True tok=1117/216 27.7s
+2026-12-13 21:51:40,235 INFO fundamentals 2026Q2 config B
+2026-12-13 21:52:21,098 DEBUG call fundamentals_draft 2026Q2 B attempt=1 hit=False parse_ok=True tok=864/178 40.9s
+2026-12-13 21:52:44,815 DEBUG call debate_inflation 2026Q2 B attempt=1 hit=False parse_ok=True tok=538/87 23.7s
+2026-12-13 21:53:09,814 DEBUG call debate_unemployment 2026Q2 B attempt=1 hit=False parse_ok=True tok=542/101 25.0s
+2026-12-13 21:53:37,096 DEBUG call fundamentals_final 2026Q2 B attempt=1 hit=False parse_ok=True tok=1265/168 27.3s
+2026-12-13 21:53:37,097 INFO DONE {'done': 5, 'skipped': 23, 'failed': 0}
+2026-12-13 21:53:37,097 INFO === stage lexicon ===
+2026-12-13 21:54:34,335 INFO lexicon_score: 28 agent-quarters scored (finbert=True)
+2026-12-13 21:54:34,439 INFO === stage backtest ===
+2026-12-13 21:54:35,900 INFO backtest[main_1]: wrote results/main_1 (7 strategies)
+2026-12-13 21:54:35,909 INFO === stage figures ===
+2026-12-13 21:54:39,250 INFO figures[main_1]: wrote D:\AIFinance\results\main_1\figures
+2026-12-13 21:54:39,264 INFO SUMMARY main_1: done {'A': 14, 'B': 14} of 14; failures logged 0; LLM calls 21 (cache hits 0, live 20); total LLM time 510s; mean latency 25.5s; parse failures 0
+2026-12-13 21:54:39,272 INFO finished in 648s
+2026-12-13 21:56:10,042 INFO run_id=main_1 profile=main quarters=14
+2026-12-13 21:56:10,449 INFO === stage backtest ===
+2026-12-13 21:56:13,856 INFO backtest[main_1]: wrote results/main_1 (7 strategies)
+2026-12-13 21:56:13,877 INFO SUMMARY main_1: done {'A': 14, 'B': 14} of 14; failures logged 0; LLM calls 0 (cache hits 0, live 0); total LLM time 0s; mean latency 0.0s; parse failures 0
+2026-12-13 21:56:13,877 INFO finished in 3s
+2026-12-13 21:56:14,862 INFO run_id=main_1 profile=main quarters=14
+2026-12-13 21:56:15,217 INFO === stage figures ===
+2026-12-13 21:56:19,590 INFO figures[main_1]: wrote D:\AIFinance\results\main_1\figures
+2026-12-13 21:56:19,601 INFO SUMMARY main_1: done {'A': 14, 'B': 14} of 14; failures logged 0; LLM calls 0 (cache hits 0, live 0); total LLM time 0s; mean latency 0.0s; parse failures 0
+2026-12-13 21:56:19,602 INFO finished in 4s
+2026-12-13 21:57:29,509 INFO backtest[main_1]: wrote results/main_1 (8 strategies)
+2026-12-13 21:57:31,914 INFO figures[main_1]: wrote D:\AIFinance\results\main_1\figures
+2026-12-13 21:58:07,936 INFO backtest[main_1]: wrote results/main_1 (8 strategies)
+2026-12-13 21:58:10,411 INFO figures[main_1]: wrote D:\AIFinance\results\main_1\figures
+2026-12-13 21:58:30,314 INFO figures[main_1]: wrote D:\AIFinance\results\main_1\figures
+2026-12-13 21:58:47,660 INFO backtest[main_1]: wrote results/main_1 (8 strategies)
+2026-12-13 22:03:23,700 INFO run_id=main_1 profile=main quarters=14
+2026-12-13 22:03:28,580 INFO === stage fetch_fred ===
+2026-12-13 22:03:29,130 INFO fetch_fred SKIP CPIAUCSL (snapshot exists)
+2026-12-13 22:03:29,130 INFO fetch_fred SKIP UNRATE (snapshot exists)
+2026-12-13 22:03:29,131 INFO fetch_fred SKIP T10YIE (snapshot exists)
+2026-12-13 22:03:29,186 WARNING quarter 2025Q4 has only 2 CPI months in FRED (averaged over available months)
+2026-12-13 22:03:29,186 WARNING quarter 2026Q4 has only 2 CPI months in FRED (averaged over available months)
+2026-12-13 22:03:29,186 INFO SKIP {'fetched': 0, 'skipped': 3}
+2026-12-13 22:03:29,186 INFO === stage fetch_guardian ===
+2026-12-13 22:03:29,569 INFO SKIP {'fetched': 0, 'skipped': 56, 'manifest_reconciled': 0}
+2026-12-13 22:03:29,570 INFO === stage build_inputs ===
+2026-12-13 22:03:38,289 INFO build_inputs[main] inflation: retrieved 1400, after US filter 981, given to agent 210 (min per quarter 15)
+2026-12-13 22:03:38,290 INFO build_inputs[main] unemployment: retrieved 1400, after US filter 983, given to agent 210 (min per quarter 15)
+2026-12-13 22:03:38,290 INFO DONE (rebuilt deterministically)
+2026-12-13 22:03:38,291 INFO === stage leakage_probe ===
+2026-12-13 22:03:38,298 INFO leakage_probe SKIP (exists)
+2026-12-13 22:03:38,298 INFO === stage run_sentiment ===
+2026-12-13 22:03:38,306 INFO run_sentiment[main_1]: 0 of 28 agent-quarters to do
+2026-12-13 22:03:38,306 INFO SKIP {'done': 0, 'skipped': 28, 'failed': 0}
+2026-12-13 22:03:38,306 INFO === stage run_fundamentals ===
+2026-12-13 22:03:38,312 INFO run_fundamentals[main_1]: done A=14, B=14 of 14 quarters per config
+2026-12-13 22:03:38,318 INFO SKIP {'done': 0, 'skipped': 28, 'failed': 0}
+2026-12-13 22:03:38,318 INFO === stage lexicon ===
+2026-12-13 22:04:12,253 INFO lexicon_score: 28 agent-quarters scored (finbert=True)
+2026-12-13 22:04:12,276 INFO === stage backtest ===
+2026-12-13 22:04:13,699 INFO backtest[main_1]: wrote results/main_1 (8 strategies)
+2026-12-13 22:04:13,709 INFO === stage figures ===
+2026-12-13 22:04:16,793 INFO figures[main_1]: wrote D:\AIFinance\results\main_1\figures
+2026-12-13 22:04:16,804 INFO SUMMARY main_1: done {'A': 14, 'B': 14} of 14; failures logged 0; LLM calls 0 (cache hits 0, live 0); total LLM time 0s; mean latency 0.0s; parse failures 0
+2026-12-13 22:04:16,808 INFO finished in 53s

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q4",
+    "agent": "debate_inflation",
+    "config": "B",
+    "prompt_file": "prompts/debate_inflation_v1.txt",
+    "prompt_sha256": "10bfaba17f10a352c95a8e4d7b28f85e201c38f60014997f382d6343a525e20a",
+    "input_file": null,
+    "cache_keys": [
+      "bf4398a5b55a6ad063786faf929130d055fec164f27c7a431a7da56002928016"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:49:05Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 464,
+      "completion_tokens": 81
+    },
+    "latency_s": 21.1,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q4",
+    "agent": "inflation_sentiment",
+    "agree": false,
+    "objection": "Under-weights the impact of the Inflation Sentiment Agent's rising price pressures, giving too much weight to the Unemployment Sentiment Agent's labour market indicators and the decline in monthly CPI readings.",
+    "revised_inflation_pressure": -0.2
+  }
+}

@@ -20,6 +20,7 @@ from common import (OUTPUTS, PROCESSED, RESULTS, atomic_write_json, get_logger, 
                     setup_logging, study_quarters)
 
 MODEL_NAME = {"main": "Llama 3.2 3B", "clean": "Llama 2 7B, pre-2023 cutoff", "big": "Llama 3.1 8B"}
+SHORT = {"main": "Llama 3.2", "clean": "Llama 2", "big": "Llama 3.1"}
 CFG_NAME = {"A": "A. Sentiment-only", "B": "B. Combined"}
 
 
@@ -121,16 +122,22 @@ def backtest(run_id: str, profile: str, quarters: list[str]) -> None:
         s = base.merge(sent, on="quarter")
         comp = w["inflation_pressure"] * s.infl_pressure + w["implied_inflation_pressure"] * s.implied_pressure
         strategies["rule_sentiment"] = s.assign(composite=comp, pred_up=comp > 0, prob_up=np.nan, alloc_up=comp > 0)
-        strategies["infl_signal"] = s.assign(pred_up=s.infl_pressure > 0, prob_up=np.nan, alloc_up=s.infl_pressure > 0)
-        strategies["unemp_signal"] = s.assign(pred_up=s.implied_pressure > 0, prob_up=np.nan,
-                                              alloc_up=s.implied_pressure > 0)
+        # the sentiment agents' own categorical calls ('direction' field) ...
+        strategies["infl_signal"] = s.assign(pred_up=s.infl_direction == "up", prob_up=np.nan,
+                                             alloc_up=s.infl_direction == "up")
+        strategies["unemp_signal"] = s.assign(pred_up=s.unemp_direction == "up", prob_up=np.nan,
+                                              alloc_up=s.unemp_direction == "up")
+        # ... and the sign of their numeric scores (the two can disagree inside a small model)
+        strategies["infl_score_sign"] = s.assign(pred_up=s.infl_pressure > 0, prob_up=np.nan,
+                                                 alloc_up=s.infl_pressure > 0)
 
-    labels = {"A": f"A. Sentiment-only ({model})", "B": f"B. Combined ({model})",
-              "persistence": "Persistence (up if last change > 0)",
-              "majority": f"Majority class (always {'up' if majority_up else 'down'})",
-              "rule_sentiment": "Rule-based sentiment (0.6*infl + 0.4*labour)",
-              "infl_signal": "Inflation sentiment agent alone (sign)",
-              "unemp_signal": "Unemployment sentiment agent alone (sign)"}
+    labels = {"A": f"A. Sentiment-only ({SHORT[profile]})", "B": f"B. Combined ({SHORT[profile]})",
+              "persistence": "Persistence",
+              "majority": f"Majority (always {'up' if majority_up else 'down'})",
+              "rule_sentiment": "Rule-based sentiment score",
+              "infl_signal": "Inflation agent alone",
+              "unemp_signal": "Unemployment agent alone",
+              "infl_score_sign": "Inflation score sign"}
 
     metrics, details, forecasts = [], [], []
     for key, df in strategies.items():
@@ -208,8 +215,9 @@ def rq2_tables(run_id, profile, base, sent, strategies, outdir, quarters) -> Non
                 columns={"forecast": f"{c}_forecast", "pred_up": f"{c}_pred_up"})
             df = df.merge(s, on="quarter", how="left")
             df[f"{c}_correct"] = df[f"{c}_pred_up"] == df.actual_up
-    df["infl_sentiment_up"] = df.infl_pressure > 0
+    df["infl_sentiment_up"] = df.infl_direction == "up"          # the agent's own directional call
     df["sign_divergence"] = df.infl_sentiment_up != df.actual_up
+    df["score_dir_mismatch"] = (df.infl_pressure > 0) != df.infl_sentiment_up
     df["z_infl_pressure"] = _z(df.infl_pressure)
     df["z_d_pi_next"] = _z(df.d_pi_next)
     df["magnitude_divergence"] = (df.z_infl_pressure - df.z_d_pi_next).abs()
@@ -251,6 +259,61 @@ def rq2_tables(run_id, profile, base, sent, strategies, outdir, quarters) -> Non
                      "spearman_rho": sr, "spearman_p": sp})
     pd.DataFrame(rows).to_csv(outdir / "rq2_stats.csv", index=False, lineterminator="\n", float_format="%.3f")
     df.to_csv(outdir / "sentiment_signals.csv", index=False, lineterminator="\n", float_format="%.4f")
+    diagnostics(run_id, profile, df, strategies, outdir)
+
+
+def diagnostics(run_id, profile, df, strategies, outdir) -> None:
+    """Behavioural diagnostics of the agents (used in the essay's analysis)."""
+    n = len(df)
+    rows = {"n_quarters": n,
+            "infl_agent_up_calls": int((df.infl_direction == "up").sum()),
+            "infl_agent_direction_correct": int((df.infl_sentiment_up == df.actual_up).sum()),
+            "infl_score_vs_direction_mismatch": int(df.score_dir_mismatch.sum()),
+            "unemp_agent_up_calls": int((df.unemp_direction == "up").sum()),
+            "labour_tight_at_minus1": int((df.labour_tight <= -0.999).sum()),
+            "labour_tight_at_plus1": int((df.labour_tight >= 0.999).sum()),
+            "actual_up_quarters": int(df.actual_up.sum())}
+    for c in ("A", "B"):
+        if c in strategies:
+            s = strategies[c]
+            rows[f"{c}_up_forecasts"] = int(s.pred_up.sum())
+            rows[f"{c}_mean_prob_up"] = round(float(s.prob_up.mean()), 3)
+            rows[f"{c}_overrides_infl_agent_direction"] = int(
+                (s.set_index("quarter").pred_up != df.set_index("quarter").loc[s.quarter, "infl_sentiment_up"]).sum())
+            if c == "B":
+                rows["B_corr_prob_up_with_d_pi"] = round(float(np.corrcoef(s.prob_up, s.d_pi)[0, 1]), 3)
+                rows["B_corr_prob_up_with_infl_pressure"] = round(float(np.corrcoef(
+                    s.prob_up, df.set_index("quarter").loc[s.quarter, "infl_pressure"])[0, 1]), 3)
+            # debate effect: did the final differ from the draft?
+            flips, weights = 0, []
+            for q in s.quarter:
+                dp = OUTPUTS / run_id / f"config_{c}" / q / "fundamentals_draft.json"
+                fp = OUTPUTS / run_id / f"config_{c}" / q / "final.json"
+                if dp.exists() and fp.exists():
+                    flips += int(read_json(dp)["output"]["forecast"] != read_json(fp)["output"]["forecast"])
+                    o = read_json(fp)["output"]
+                    if "weight_on_data" in o:
+                        weights.append((o["weight_on_sentiment"], o["weight_on_data"]))
+            rows[f"{c}_draft_to_final_flips"] = flips
+            # debate effect on the Inflation Sentiment Agent's own score
+            shifts, sflips, agrees = [], 0, 0
+            for q in s.quarter:
+                dp = OUTPUTS / run_id / f"config_{c}" / q / "debate_inflation.json"
+                if dp.exists():
+                    d0 = df.set_index("quarter").loc[q, "infl_pressure"]
+                    dd = read_json(dp)["output"]
+                    shifts.append(dd["revised_inflation_pressure"] - d0)
+                    sflips += int((d0 > 0) != (dd["revised_inflation_pressure"] > 0))
+                    agrees += int(dd["agree"])
+            if shifts:
+                rows[f"{c}_debate_infl_mean_shift"] = round(float(np.mean(shifts)), 3)
+                rows[f"{c}_debate_infl_sign_flips"] = sflips
+                rows[f"{c}_debate_infl_agrees"] = agrees
+            if weights:
+                rows["B_mean_weight_on_sentiment"] = round(float(np.mean([w[0] for w in weights])), 3)
+                rows["B_mean_weight_on_data"] = round(float(np.mean([w[1] for w in weights])), 3)
+    pd.DataFrame({"metric": list(rows), "value": list(rows.values())}).to_csv(
+        outdir / "agent_diagnostics.csv", index=False, lineterminator="\n")
 
 
 def main(argv=None):

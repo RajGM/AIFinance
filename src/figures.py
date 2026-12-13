@@ -40,13 +40,13 @@ def make_figures(run_id: str, clean_run_id: str = "clean_1") -> None:
     ax2.plot(x, rq2.labour_tight, color="tab:green", ls=":", marker="^", ms=4, label="Labour-tightness score (right)")
     ax2.axhline(0, color="grey", lw=0.6)
     ax2.set_ylim(-1.05, 1.05)
-    ax2.set_ylabel("Agent score (-1 easing/loosening ... +1 rising/tightening)")
+    ax2.set_ylabel("Agent score (-1 to +1)")
     h1, l1 = ax.get_legend_handles_labels()
     h2, l2 = ax2.get_legend_handles_labels()
     h1.append(plt.Rectangle((0, 0), 1, 1, color="red", alpha=0.12))
     l1.append("Config A wrong")
-    ax.legend(h1 + h2, l1 + l2, fontsize=7, loc="upper right", ncol=2)
-    fig.tight_layout()
+    fig.legend(h1 + h2, l1 + l2, fontsize=7, loc="lower center", ncol=4, frameon=False)
+    fig.tight_layout(rect=(0, 0.07, 1, 1))
     fig.savefig(figdir / "fig_sentiment_vs_cpi.png", dpi=200)
     plt.close(fig)
 
@@ -70,7 +70,7 @@ def make_figures(run_id: str, clean_run_id: str = "clean_1") -> None:
     cols = ["tab:blue", "tab:orange", "tab:purple", "grey", "grey", "grey"][: len(sel)]
     axa.bar(names, [s[1] for s in sel], color=cols)
     axa.axhline(0.5, color="red", ls="--", lw=1)
-    axa.text(len(sel) - 0.5, 0.51, "coin flip", color="red", fontsize=7, ha="right")
+    axa.text(-0.45, 0.515, "coin flip", color="red", fontsize=7, ha="left")
     for i, s in enumerate(sel):
         axa.text(i, s[1] + 0.01, f"{s[1]:.0%}\n(p={s[4]:.2f})", ha="center", fontsize=7)
     axa.set_ylim(0, 1.1)

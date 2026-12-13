@@ -1,0 +1,252 @@
+% =====================================================================
+%  AI in Finance -- Assessment essay (max 1,200 words, body text)
+%  Numbers come from numbers.tex and tables/*.tex, generated from the
+%  results files by scripts/export_to_overleaf.py (run from D:\AIFinance).
+% =====================================================================
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs,array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage{xcolor}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,calc}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parskip}{4pt}
+
+\newcommand{\fillin}[1]{\textcolor{red}{[#1]}}
+\input{numbers}   % auto-generated result macros (\AccA, \AccB, ...)
+
+% Placeholder figure if the PNG has not been exported yet
+\newcommand{\figorbox}[2]{%
+  \IfFileExists{#1}{\includegraphics[width=#2]{#1}}%
+  {\fbox{\parbox[c][4cm][c]{#2}{\centering\textcolor{red}{Figure not yet exported:\\\texttt{\detokenize{#1}}}}}}}
+
+\title{\textbf{Reading the Room on Prices:}\\
+A Three-Agent LLM System for Forecasting the Direction of US Inflation}
+\author{Blind Grading Number: 5129R\\ AI in Finance -- MPhil in Human-Inspired AI, University of Cambridge}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+\vspace{-1em}
+\begin{center}\small Word count (body text, excluding title, tables, figures, captions and references): about 1{,}150\end{center}
+
+% ---------------------------------------------------------------------
+\section{Context and Goals}
+The direction of inflation drives asset allocation: it moves real returns on
+nominal bonds, inflation-linked bonds, commodities and equity discount rates.
+Official CPI is lagged and revised; news is continuous and may carry
+expectations before they reach prices \citep{shapiro2017}.
+Multi-agent LLM systems such as AlphaAgents \citep{zhao2025alphaagents}
+promise to turn such text into decisions.
+
+This report builds a three-agent system that forecasts, for each quarter
+from 2023Q1 to 2026Q2, whether US year-on-year CPI inflation will be higher
+or lower next quarter. \textbf{RQ1:} does combining news sentiment with
+official data outperform sentiment alone, and why? \textbf{RQ2:} when does
+sentiment diverge most from FRED data, and what does this imply for relying
+on AI-generated sentiment?
+
+% ---------------------------------------------------------------------
+\section{Baseline System Design}
+\paragraph{Data.} Table~\ref{tab:data} lists the sources. Monthly CPI and
+unemployment are averaged within each quarter; inflation is
+$\pi_t = 100\,(\bar P_t/\bar P_{t-4}-1)$ and the target is
+$\mathbb{1}[\pi_{t+1}>\pi_t]$, giving \NForecasts{} forecasts. Per quarter, the
+Guardian is queried separately for inflation and labour-market coverage
+(100 most relevant articles each). A US filter (business, US-news, world or
+money sections plus a US marker such as ``Fed'') kept \NArticlesTotal{} of
+2,800 (\NArticlesMin{}--\NArticlesMax{} per quarter and agent). Each agent
+reads the top \NArticlesCap{} (headline, standfirst, first 150 words), dated
+no later than the end of quarter $t$.
+
+\begin{table}[h]
+\centering\small
+\caption{Data sources (snapshot fetched 13 December 2026; included in the archive).}
+\label{tab:data}
+\begin{tabular}{@{}L{2.6cm}L{3.8cm}L{3.4cm}L{5.2cm}@{}}
+\toprule
+Source & Series / query & Use & Main limitation \\
+\midrule
+FRED & CPIAUCSL (monthly, SA) & Quarterly YoY inflation; target & Revised after release (final vintage used, not real time); October 2025 CPI missing, so 2025Q4 averages two months \\
+FRED & UNRATE (monthly) & Labour-market level and change & Survey-based; small month-to-month noise \\
+FRED & T10YIE (daily) & Stylised back-test only & Breakeven also embeds risk and liquidity premia \\
+Guardian Open Platform & Inflation / CPI query; labour-market query; US filter & Sentiment agents' only evidence & UK outlet: thinner, uneven US coverage; relevance ranking \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Agents and workflow.} Following AlphaAgents' split, two
+\emph{Sentiment Agents} read their quarter's articles and return a JSON
+signal: a score in $[-1,1]$ for inflation pressure (or labour tightness and
+its implied price pressure), a direction, confidence and cited article IDs.
+The \emph{Economic Fundamentals Agent} receives both signals; in the
+\emph{combined} configuration only, it also gets a FRED table ($\pi_t$,
+$\pi_{t-1}$, the last three monthly prints, unemployment and its change). It
+drafts a forecast, each Sentiment Agent may object once, and it issues the
+final direction, probability and allocation (Figure~\ref{fig:system}).
+Prompts use the Persona and Cognitive Verifier patterns
+\citep{white2023prompt}.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[font=\small, node distance=0.6cm and 0.9cm,
+  box/.style={draw, rounded corners, align=center, minimum height=0.9cm, inner sep=4pt},
+  data/.style={draw, align=center, fill=gray!12, minimum height=0.8cm, inner sep=4pt},
+  arr/.style={-{Stealth[length=2mm]}}]
+\node[data] (g1) {Guardian\\inflation news};
+\node[data, below=of g1] (g2) {Guardian\\labour news};
+\node[box, right=of g1, fill=blue!8] (s1) {Inflation\\Sentiment Agent};
+\node[box, right=of g2, fill=blue!8] (s2) {Unemployment\\Sentiment Agent};
+\node[box, right=1.8cm of $(s1.east)!0.5!(s2.east)$, anchor=west, fill=orange!12] (f) {Economic\\Fundamentals Agent};
+\node[data, above=0.6cm of f] (fred) {FRED CPI \& UNRATE\\(combined config only)};
+\node[box, right=of f, fill=green!10] (out) {Forecast $\uparrow/\downarrow$\\+ allocation};
+\draw[arr] (g1) -- (s1); \draw[arr] (g2) -- (s2);
+\draw[arr] (s1) -- (f); \draw[arr] (s2) -- (f);
+\draw[arr, dashed] (fred) -- (f);
+\draw[arr] (f) -- (out);
+\draw[arr, dotted, bend left=35] (f.south) to node[below right, font=\footnotesize, pos=0.4]{one debate round} (s2.south east);
+\end{tikzpicture}
+\caption{Agent roles and workflow (hand-off, one debate round, final decision).}
+\label{fig:system}
+\end{figure}
+
+\paragraph{Implementation and evaluation.} Agents run on Llama~3.2~3B served
+locally by Ollama (temperature 0, seed 42, schema-validated JSON; one run)
+through a Python orchestrator that caches and logs every call. To limit look-ahead bias, agents see only the supplied
+articles, a probe asks each model for historical CPI, and sentiment-only is
+re-run on Llama~2~7B, whose training data end before the sample
+\citep{touvron2023llama2}. Forecasts are scored on directional accuracy
+against persistence and majority baselines, and by the Sharpe ratio of a
+stylised long/short trade in the 10-year breakeven rate.
+
+% ---------------------------------------------------------------------
+\section{Results}
+Table~\ref{tab:metrics} reports accuracy over \NForecasts{} quarters.
+Sentiment-only (A) was correct in \CorrectA{} (\AccA), combined (B) in
+\CorrectB{} (\AccB); persistence scored \AccPersist{} and always predicting
+the majority direction (down) \AccMajority{}. B merely matches the majority
+rule: it forecast ``down'' in all 14 quarters, and its probability of ``up''
+is uncorrelated with the inflation change just printed ($r=-0.03$). No
+difference is significant (binomial $p$ = \BinomB{} for B). The notable
+result is the Inflation Sentiment Agent alone: its up/down call was right in
+\AgreeQuarters{} quarters (71\%, $p=0.18$, Sharpe 0.63), including the 2025Q2
+and 2026Q1 rises, yet the Fundamentals Agent overrode it in 4 (A) and 3 (B)
+quarters. Llama~2 reached \AccClean{}. B scored \AccPre{} before and \AccPost{}
+after Llama~3.2's training cutoff ($n=4$, 10): no sign that memory helped; in
+the probe, Llama~3.2 answered 2 of 4 CPI questions (mean error 2.7\,pp) and
+Llama~2 all four (1.5\,pp, despite its cutoff), so recall was unreliable
+rather than leaked.
+
+\begin{table}[h]
+\centering\small
+\caption{Directional accuracy, \NForecasts{} forecasts (2023Q1--2026Q2).
+Sharpe: stylised long/short breakeven strategy, annualised, no costs.}
+\label{tab:metrics}
+\input{tables/metrics}
+\end{table}
+
+Figure~\ref{fig:sentiment} and Table~\ref{tab:rq2} compare sentiment with
+FRED quarter by quarter. The largest divergences (gap between standardised
+sentiment score and next-quarter change) were \TopDivergence{}: sentiment
+read a tight labour market just before inflation fell 1.7\,pp (2023Q1), and
+said ``down'' while inflation ticked up by at most 0.07\,pp (2023Q4, 2024Q3,
+2024Q4). Sentiment neither led nor followed the data: its correlation with the
+next change is 0.21 ($p=0.47$), with the change just printed 0.26 ($p=0.36$).
+
+\begin{figure}[h]
+\centering
+\figorbox{figures/fig_sentiment_vs_cpi.png}{0.88\textwidth}
+\caption{YoY CPI inflation (left axis) against inflation and labour-market
+sentiment scores (right axis). Shaded quarters: sentiment-only forecast wrong.}
+\label{fig:sentiment}
+\end{figure}
+
+\begin{table}[h]
+\centering\footnotesize
+\caption{Quarter-by-quarter comparison of sentiment signals with FRED data
+($\Delta\pi_{t+1}$ in pp; ``Infl.\ call'' is the Inflation Agent's own up/down
+direction; A, B final forecasts; Diverg.\ = standardised gap; bold = three largest).}
+\label{tab:rq2}
+\input{tables/rq2}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\figorbox{figures/fig_accuracy_sharpe.png}{0.85\textwidth}
+\caption{Accuracy (left, with binomial $p$) and stylised Sharpe ratio (right).}
+\label{fig:acc}
+\end{figure}
+
+% ---------------------------------------------------------------------
+\section{Analysis}
+
+\paragraph{RQ1: why combining did not help.}
+The year-on-year rate moves mostly through base effects (which months leave
+the twelve-month window), so last quarter's change says little about the next:
+persistence was the worst rule (\AccPersist{}). A 3B model reading $\pi_t$ and
+$\pi_{t-1}$ cannot see this and fell back on a disinflation prior (inflation
+fell in 9 of 14 quarters). B reports weighting data at 0.43, yet its probability ignores it, even in
+2026Q2 after a 1.1\,pp jump: stated weights are not revealed weights. B's
+\AccB{} is the base rate, not skill, so official data added no measurable gain.
+
+More striking is where information was lost. The Inflation Sentiment Agent
+saw rising price pressure from tariffs and wage costs in 2025Q2, 2025Q4 and
+2026Q1, and was right twice (inflation rose 0.44 and 1.10\,pp). But in the
+debate round it revised its score down by 0.30 (A) and 0.21 (B) on average and
+flipped its sign in 10 and 9 of 14 quarters, conforming to a ``down'' draft.
+Aggregation, not the news, destroyed value: herding inside the system. The Unemployment Agent added nothing: it scored the market as
+loosening ($-1$) in 13 of 14 quarters, and its apparent correlation with the
+next change ($r=-0.73$) comes from one point (2023Q1; rank correlation
+$-0.45$, $p=0.11$), consistent with a flat, lagged Phillips curve.
+
+\paragraph{RQ2: why sentiment and data diverge.}
+First, a noise floor: three of the Inflation Agent's four misses were moves of
+0.07\,pp or less, within rounding and revision error, so ``divergence'' there
+reflects measurement, not misreading: official CPI is averaged and revised,
+while news captures perceived price pressure. Second, levels versus rates: in
+2023Q1 coverage described a tight labour market and a tightening Fed, but the
+rate was about to fall as 2022's energy spike left the window, which news
+rarely mentions. Third, news reacts rather than leads: scores correlate no
+better with the next change than with the last. Fourth, tone is not direction
+\citep{loughran2011}: VADER \citep{hutto2014vader} and FinBERT
+\citep{araci2019finbert} tone on the same headlines correlate with the LLM
+score at $-0.50$ and $+0.50$ ($p\approx0.07$), and in 7 of 14 quarters the
+model's numeric score and its own up/down label disagreed in sign. Fifth, a UK
+outlet gives uneven US coverage (\NArticlesMin{}--\NArticlesMax{} articles per
+quarter and agent).
+
+\paragraph{Implications for AI-generated sentiment.}
+First, treat it as a complement validated against official data, as
+\citet{shapiro2017} validated their index against surveys: its only real
+successes were at policy and supply shocks (2025Q2, 2026Q1). Second, results
+are model-specific (Llama~2 had the opposite bias: labour agent ``up'' in all
+14 quarters) and a modern LLM may overstate real-time skill through
+look-ahead bias \citep{he2025chrono}. Third, governance: the failure above was
+visible only because every call was logged. \citet{ccaf2026} find 81\% of
+financial firms use AI but only 40\% at advanced maturity, with regulators
+behind (20\%). If many firms feed the same news to similar models, conformity
+like that seen inside this system could appear across firms, a risk
+supervisors are not yet equipped to monitor.
+
+% ---------------------------------------------------------------------
+\section{Conclusion}
+Combining official data with sentiment (\AccB) did not beat always predicting
+``down'' or the Inflation Agent's own call (71\%): debate and aggregation in a
+small model, not the news, destroyed the signal, and sentiment diverged from
+FRED most where moves were tiny or driven by base effects. With
+\NForecasts{} quarters, no difference is statistically decisive. Next: real-time
+(ALFRED) vintages, more US sources, a point-in-time model, repeated seeds, and
+a simple vote instead of debate.
+
+% ---------------------------------------------------------------------
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

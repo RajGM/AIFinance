@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q3",
+    "agent": "debate_inflation",
+    "config": "B",
+    "prompt_file": "prompts/debate_inflation_v1.txt",
+    "prompt_sha256": "10bfaba17f10a352c95a8e4d7b28f85e201c38f60014997f382d6343a525e20a",
+    "input_file": null,
+    "cache_keys": [
+      "d6542b5e8dc72929b906c3a262fc7befc5acd50ba5ac10d514f650bf1d142586"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:47:20Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 478,
+      "completion_tokens": 77
+    },
+    "latency_s": 21.02,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q3",
+    "agent": "inflation_sentiment",
+    "agree": true,
+    "objection": "The draft under-weights the data's weight, which is 23% compared to the sentiment agents' 77% weight. This may not accurately reflect the overall market sentiment.",
+    "revised_inflation_pressure": 0.1
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run_id": "main_1",
+    "profile": "main",
+    "model": "llama3.2:3b",
+    "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "quarter": "2025Q3",
+    "agent": "fundamentals_final",
+    "config": "B",
+    "prompt_file": "prompts/fundamentals_B_v1.txt",
+    "prompt_sha256": "f545bb3ec0a56e046c8f04563eb1daa031d205f3eabbced0e6a430edb0edbbfa",
+    "input_file": "data/processed/agent_inputs/main/2025Q3_fundamentals.json",
+    "cache_keys": [
+      "7cebb6f1f50f99e8799d8ba803204b40c6576d779ac0b9cd0d7e80bc26bb7461"
+    ],
+    "calls_log": "logs/main_1/calls.jsonl (lines with these cache_keys)",
+    "timestamp": "2026-12-13T21:48:07Z",
+    "attempts": 1,
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 1168,
+      "completion_tokens": 138
+    },
+    "latency_s": 23.85,
+    "cache_hit": false
+  },
+  "output": {
+    "quarter": "2025Q3",
+    "forecast": "down",
+    "probability_up": 0.45,
+    "weight_on_sentiment": 0.55,
+    "weight_on_data": 0.45,
+    "allocation": "nominal_duration",
+    "rationale": "Taking into account the objections from the sentiment agents, I have adjusted the weights to better reflect the overall market sentiment. The inflation sentiment agent's revised inflation pressure is lower, and the unemployment sentiment agent's revised implied inflation pressure is also lower. The data's weight has been increased to 45% to reflect the moderate increase in the inflation rate this quarter. The forecast remains",
+    "debate_round": true
+  }
+}

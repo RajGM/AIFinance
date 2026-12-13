@@ -1,0 +1,13 @@
+metric,value
+n_quarters,14.0
+infl_agent_up_calls,7.0
+infl_agent_direction_correct,8.0
+infl_score_vs_direction_mismatch,6.0
+unemp_agent_up_calls,14.0
+labour_tight_at_minus1,0.0
+labour_tight_at_plus1,0.0
+actual_up_quarters,5.0
+A_up_forecasts,12.0
+A_mean_prob_up,0.75
+A_overrides_infl_agent_direction,5.0
+A_draft_to_final_flips,0.0
